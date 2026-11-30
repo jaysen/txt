@@ -13,12 +13,12 @@ Spend time on and thinking about:
 
 See also:
 - [Online-things](Online-things.md)
-- [Projects](wiki/Projects/_index.md)
+- [Projects](wiki/Projects/Project%20home%20page.md)
 
 
 ## Content
 
-- [Wiki](wiki/_index.md) - linked wiki pages
+- [Wiki](wiki/wiki%20home.md) - linked wiki pages
 - [Blog](blog/blog%20home.md) - weblogging
 - [Notes](notes/home.md) - nothing yet
 - [Posts](posts/posts%20home.md) - Toots, tweets, threads, micro-blogs - all can get duplicated here.

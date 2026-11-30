@@ -23,5 +23,5 @@ Spends time on and thinking about:
 - [Go game](Go%20game)
 
 See also:
-- [Projects](wiki/Projects/_index.md)
+- [Projects](wiki/Projects/Project%20home%20page.md)
 - [Online-things](Online-things.md)

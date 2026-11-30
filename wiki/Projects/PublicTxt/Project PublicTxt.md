@@ -19,25 +19,24 @@ PublicTxt is an experiment in using Git repositories as an interoperability laye
 
 The core idea is simple: Desktop and Web applications that sync between local and multiple Git repositories to store and share knowledge, subscribe to repositories and aggregate content from different sources, collaborate through user friendly abstractions over Git's branching and merging workflows, and publish everything to the web using static site generation.
 
-The experiment is in early stages. Links to software repositories for tooling that works with these plain-text repositories to follow.
 
 ## Linked Repositories
-- [PublicTxt-Pages](Projects/PublicTxt-Pages/PublicTxt-Pages.md) **Static-site generator with dynamic client-side layer - Python preprocessing, Hugo build, Pagefind search & JS faceted browse for PublicTxt/Obsidian repos.**
+- [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) **Static-site generator with dynamic client-side layer**
 	- Uses Hugo for static site generation
-	- Pagefind for search - Pagefind is a fully static search library that aims to perform well on large sites, while using as little of your users’ bandwidth as possible, and without hosting any infrastructure.
+	- Pagefind search & JS faceted browse for PublicTxt/Obsidian repos
 	- Python for pre-processing
 - [WikiTool](https://github.com/jaysen/WikiTool) In-progress. **Multiplatform .NET Tool for handling multiple wikis**
 	- Core Wiki Libraries
 	- Converts between Wiki formats and Wiki-Syntax
 	- Copy between wikis based on search, tag expressions (tag1 + tag2 - tag3), attributes.
-	- see [WikiTool](Projects/WikiTool.md) 
+	- see [WikiTool](projects/WikiTool.md) 
 - [PublicTxt.net](https://github.com/publictxt/publictxt.net) An **in-progress .NET implementation** with:
 	- Core libraries, and feature based services  
 	- Git and Database Infrastructure projects  
 	- [Avalonia](../../Computer-Science/Software%20Dev/Avalonia.md) Desktop & Blazor Web Apps
-- [Obsidian Plugins for PublicTxt](Projects/PublicTxt-Obsidian/Obsidian%20Plugins%20for%20PublicTxt.md)
-	- [Obsidian Search Facets Plugin](../Obsidian%20Plugins/Obsidian%20Search%20Facets%20Plugin.md)
-	- 
+- [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) **Obsidian Plugins for Project PublicTxt**
+	- [Obsidian Search Facets Plugin](../Obsidian%20Plugins/Obsidian%20Search%20Facets%20Plugin.md) - Facet search - duplicating the search of [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) in Obsidian
+	- [Obsidian PublicTxt Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) - Adds collaborative features - to 'connect' [Obsidian.md](wiki/Computer-Science/Software/Obsidian/Obsidian.md.md) wikis to other [PublicTxt Wikis](PublicTxt%20Wikis)
 
 ## Core Features
 

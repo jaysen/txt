@@ -14,21 +14,22 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: blog/2026/20261126-Learning Elixir by building a Discovery Node for PublicTxt.md
 fork_branch: main
-fork_commit: 2321fc0fbcf84d882e51899e3e514890f8ca5450
-fork_blob: c28998a9b175543f6fce077e25ed2700ee88dcac
-fork_date: 2026-11-30T19:44:58+02:00
+fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
+fork_blob: 5fbe4896e0f732fb5d911a410d9ef4a02ccf68f1
+fork_date: 2026-11-30T23:31:36+02:00
 ---
+# 20261126-Learning Elixir by building a Discovery Node for PublicTxt
 ## Why Elixir now
 
-[PublicTxt](../../community/publictext/wiki/publictxt/PublicTxt.md) v1 (personal storage and publishing) is now working for me day to day, through [my Obsidian Plugins for PublicTxt](../../community/publictext/wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) and [PublicTxt-Pages](../../community/publictext/wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md) for publishing. Community aggregation has already started: the [Obsidian-PublicTxt-Remotes Plugin](../../wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian-PublicTxt-Remotes.md) pulls in content from subscribed repos on one machine, and community features in [PublicTxt-Pages](../../community/publictext/wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages.md) are coming along. The next step is a hosted aggregator that follows repos at scale.
+[PublicTxt](../../wiki/Projects/PublicTxt/PublicTxt.md) v1 (personal storage and publishing) is now working for me day to day, through [my Obsidian Plugins for PublicTxt](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) and [PublicTxt Pages](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md) for publishing. Community aggregation has already started: the [Obsidian-PublicTxt-Remotes Plugin](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) pulls in content from subscribed repos on one machine, and community features in PublicTxt-Pages are coming along. The next step is a hosted aggregator that follows repos at scale.
 
-That's also my excuse to learn [Elixir](../../wiki/Computer-Science/Languages/Erlang/Elixir.md) properly, not through toy exercises but through a project that needs what Elixir/Erlang is good at: lots of small, independent, long-lived things that sometimes fail. I started [PublicTxt](../../community/publictext/wiki/publictxt/PublicTxt.md) in [.NET](../../community/publictext/wiki/publictxt/projects/PublicTxt.net.md) because it was the tool at hand. The aggregator's shape is very [Erlang](../../wiki/Computer-Science/Languages/Erlang/Erlang.md)/[Elixir](../../wiki/Computer-Science/Languages/Erlang/Elixir.md)
+That's also my excuse to learn [Elixir](../../wiki/Computer-Science/Languages/Elixir.md) properly, not through toy exercises but through a project that needs what Elixir/Erlang is good at: lots of small, independent, long-lived things that sometimes fail. I started [PublicTxt](../../wiki/Projects/PublicTxt/PublicTxt.md) in [.NET](../../wiki/Projects/PublicTxt/projects/PublicTxt.net.md) because it was the tool at hand. The aggregator's shape is very [Erlang](../../wiki/Computer-Science/Languages/Erlang.md)/[Elixir](../../wiki/Computer-Science/Languages/Elixir.md)
 
 ## The problem
 
-PublicTxt is a decentralised, Git-backed knowledge platform. Each person keeps their notes and bookmarks as plain Markdown in their own Git repo. [CuratedCommons](../../community/publictext/wiki/publictxt/projects/CuratedCommons.md) is the curation layer on top: social bookmarking across many repos.
+PublicTxt is a decentralised, Git-backed knowledge platform. Each person keeps their notes and bookmarks as plain Markdown in their own Git repo. [CuratedCommons](../../wiki/Projects/PublicTxt/projects/CuratedCommons.md) is the curation layer on top: social bookmarking across many repos.
 
-The stack is free. But following hundreds or thousands of repos, keeping an index fresh and pushing updates to readers is work someone has to run. That's where [PublicTxt-Web](../../wiki/publictxt/projects/PublicTxt-Web.md) comes in: a hosted service that aggregates, indexes and, potentially, offers convenient paid hosting, without locking anyone in.
+The stack is free. But following hundreds or thousands of repos, keeping an index fresh and pushing updates to readers is work someone has to run. That's where [PublicTxt Web](../../wiki/Projects/PublicTxt/projects/publictxt-web/PublicTxt%20Web.md) comes in: a hosted service that aggregates, indexes and, potentially, offers convenient paid hosting, without locking anyone in.
 
 ## The shape of the solution
 
@@ -60,7 +61,7 @@ That makes each server just one node. Nodes can follow each other's index repos 
 
 Inclusion is opt-in, plus a list of already-public repos I trust. Public isn't quite the same as consent to aggregation, so nodes should honour an opt-out flag and respect licences. Indexing links and tags is a lighter touch than republishing content.
 
-The trust list itself lives in Git, so others can follow my curation, which makes it [CuratedCommons](../../community/publictext/wiki/publictxt/projects/CuratedCommons.md) for repos. To stop trust from sprawling, following is limited to a hop or two.
+The trust list itself lives in Git, so others can follow my curation, which makes it [CuratedCommons](../../wiki/Projects/PublicTxt/projects/CuratedCommons.md) for repos. To stop trust from sprawling, following is limited to a hop or two.
 
 ## What's next
 
@@ -68,7 +69,7 @@ Theory's done. The first piece of code is a single follower: one Elixir [GenServ
 
 ### An Elixir prototype evaluation sprint
 
-- **Goal:** learn OTP hands-on, test whether Elixir suits [PublicTxt-Web](../../wiki/publictxt/projects/PublicTxt-Web.md), and check how reliable Claude's Elixir output is.
+- **Goal:** learn OTP hands-on, test whether Elixir suits [PublicTxt Web](../../wiki/Projects/PublicTxt/projects/publictxt-web/PublicTxt%20Web.md), and check how reliable Claude's Elixir output is.
 - **Time-box:** about 5 days.
 - **How:** build it with Claude Code one module at a time, and read and question each module before moving on.
 

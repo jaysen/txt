@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/IDEAS.md
 mirror_branch: main
-mirror_commit: 890ad86461e71095b129d0a418c5b55c9a94a7de
-mirror_blob: d5a016af31bbd4a71b2395434aa9326859fc337d
-mirror_date: 2026-11-26T14:15:28+02:00
+mirror_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
+mirror_blob: fce024320f52ce23950bef1aa2da59d1034f04a1
+mirror_date: 2026-11-30T23:33:27+02:00
 ---
 # Ideas (out of scope)
 
@@ -22,8 +22,8 @@ Parked so they don't leak into the spec or the build plan. Each has a trigger fo
 | TerminusDB or another graph backend | The SQLite projection is too slow for a real query |
 | Consensus and reputation | There is multi-author curation to rank |
 | Immutable public records or a ledger | A concrete use case needs more than signed commits |
-| Avalonia desktop app, Blazor web app ([PublicTxt.net](projects/PublicTxt.net.md)) | A workflow can't be done with Obsidian, the CLI and the static site (ADR-0008) |
-| [PublicTxt Web](ideas/PublicTxt-Web%20idea.md): a hosted service, sites at `yoursite.publictext.net` | Someone who won't use Git wants to contribute (ADR-0008) |
+| Avalonia desktop app, Blazor web app ([PublicTxt.net](../projects/PublicTxt.net.md)) | A workflow can't be done with Obsidian, the CLI and the static site (ADR-0008) |
+| [PublicTxt Web](../projects/publictxt-web/PublicTxt%20Web%20Hosting.md): a hosted service, sites at `yoursite.publictext.net` | Someone who won't use Git wants to contribute (ADR-0008) |
 | [Git features](ideas/git-features.md): user views across repos, namespaces, wiki bridges | Follows and forks are used across several real repos |
 | Default to `[[wikilinks]]` instead of Markdown links | PublicTxt-Pages converts wikilinks at sync ([plan](https://github.com/publictxt/publictxt-pages/blob/main/docs/plans/wikilinks.md)) and spec §13 q8 is settled |
 | Public, semi-public and private content | Someone needs to follow a private repo |
