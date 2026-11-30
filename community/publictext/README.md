@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: README.md
 mirror_branch: main
-mirror_commit: aabc3d3a6894705bdff4aee00aafbc7c5834354a
-mirror_blob: 263e22c8a51518a17d8cd0f854c3929e3f4863e5
-mirror_date: 2026-11-26T17:10:22+02:00
+mirror_commit: 2321fc0fbcf84d882e51899e3e514890f8ca5450
+mirror_blob: a2e1a9e633bf78744669842369bcb4039e22d2a4
+mirror_date: 2026-11-30T19:39:48+02:00
 ---
 # PublicTxt
 
@@ -171,7 +171,7 @@ Deferred until the v1 aggregation-and-publish story works and is used. Each has 
 - **Desktop and web apps** that hide Git, with a local cache for fast search.
 - **MetaWeb:** a browser extension showing Git-stored notes on web pages; W3C Web Annotation export.
 - **Federation:** ActivityPub; Git commits as public records.
-- **Richer data:** RDF semantic edges, weighted links, a [TerminusDB](TerminusDB) graph backend, consensus and reputation.
+- **Richer data:** RDF semantic edges, weighted links, a [TerminusDB](https://terminusdb.com/) graph backend, consensus and reputation.
 
 ## This repository
 

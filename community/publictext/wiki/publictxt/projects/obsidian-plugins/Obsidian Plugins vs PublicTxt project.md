@@ -3,11 +3,11 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/projects/obsidian-plugins/Obsidian Plugins vs PublicTxt project.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
-mirror_blob: 3dfefefdab2ec2eadecb87d14c3d090ed540fd89
-mirror_date: 2026-11-25T23:46:09+02:00
+mirror_commit: 2321fc0fbcf84d882e51899e3e514890f8ca5450
+mirror_blob: 06ed02c1f9daf397823394f12c70482b415efd7e
+mirror_date: 2026-11-30T19:39:48+02:00
 ---
-Q: what about implementing as a set of [Obsidian](../../../Computer-Science/Software/Obsidian/Obsidian.md.md) plugins ? how does that weigh up against the [PublicTxt](../../PublicTxt.md) idea
+Q: what about implementing as a set of [Obsidian](../../../Computer-Science/Software/Obsidian/Obsidian.md) plugins ? how does that weigh up against the [PublicTxt](../../PublicTxt.md) idea
 
 A: It's a genuinely interesting alternative. Here's how it weighs up:
 

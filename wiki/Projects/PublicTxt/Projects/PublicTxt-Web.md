@@ -10,4 +10,4 @@ fork_date: 2026-11-26T17:33:35+02:00
 
 see [PublicTxt-Web idea](../../../../../wiki/Projects/PublicTxt/Ideas/PublicTxt-Web%20idea.md)
 
-[PublicTxt.net](wiki/publictxt/projects/PublicTxt.net.md) and [Erlang](../../../../community/publictext/wiki/Computer-Science/Languages/Erlang/Erlang.md) Discovery Node
+[PublicTxt.net](wiki/publictxt/projects/PublicTxt.net.md) and [Erlang](../../../Computer-Science/Languages/Erlang.md) Discovery Node

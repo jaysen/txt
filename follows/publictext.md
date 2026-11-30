@@ -27,13 +27,12 @@ url: https://github.com/publictxt/publictext
 - [20260228-bad-date](../community/publictext/wiki/publictxt/docs/spec/fixtures/003-dates/repo/blog/2026/02/20260228-bad-date.md)
 - [20260509-title](../community/publictext/wiki/publictxt/docs/spec/fixtures/003-dates/repo/blog/20260509-title.md)
 - [20260915-launch-notes](../community/publictext/wiki/publictxt/docs/spec/fixtures/003-dates/repo/blog/2026/10/20260915-launch-notes.md)
+- [20260917 PublicTxt Static Site Generation using Hugo](../community/publictext/blog/2026/20260917%20PublicTxt%20Static%20Site%20Generation%20using%20Hugo.md)
 - [20261001-override](../community/publictext/wiki/publictxt/docs/spec/fixtures/003-dates/repo/blog/2026/10/20261001-override.md)
-- [20261126](../community/publictext/blog/2026/20261126.md)
+- [20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath](../community/publictext/blog/2026/20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath.md)
 - [Agora](../community/publictext/wiki/publictxt/related/Agora.md)
 - [Concept A](../community/publictext/wiki/publictxt/docs/spec/fixtures/005-existing-vault/repo/Zettels/Concept%20A.md)
 - [CuratedCommons](../community/publictext/wiki/publictxt/projects/CuratedCommons.md)
-- [Erlang backpressure](../community/publictext/wiki/Computer-Science/Languages/Erlang/Erlang%20backpressure.md)
-- [Erlang](../community/publictext/wiki/Computer-Science/Languages/Erlang/Erlang.md)
 - [Home](../community/publictext/wiki/publictxt/docs/spec/fixtures/005-existing-vault/repo/Home.md)
 - [IDEAS](../community/publictext/wiki/publictxt/docs/IDEAS.md)
 - [Index](../community/publictext/wiki/publictxt/docs/spec/fixtures/005-existing-vault/repo/Templates/Index.md)
@@ -88,6 +87,6 @@ url: https://github.com/publictxt/publictext
 
 ## Forked pages
 
-- [20261126-Learning Erlang by building a Discovery Node for PublicTxt](../blog/2026/20261126-Learning%20Erlang%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)
+- [20261126-Learning Elixir by building a Discovery Node for PublicTxt](../blog/2026/20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)
 - [PublicTxt-Web idea](../wiki/Projects/PublicTxt/Ideas/PublicTxt-Web%20idea.md)
 - [PublicTxt-Web](../wiki/Projects/PublicTxt/Projects/PublicTxt-Web.md)

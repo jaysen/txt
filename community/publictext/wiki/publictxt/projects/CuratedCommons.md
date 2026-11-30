@@ -6,9 +6,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/projects/CuratedCommons.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
-mirror_blob: 812b3671770729a74f60d5ee7401e36ea96eba49
-mirror_date: 2026-11-25T23:46:08+02:00
+mirror_commit: 2321fc0fbcf84d882e51899e3e514890f8ca5450
+mirror_blob: 53d106593edb0bdabac7409026914f594befb65b
+mirror_date: 2026-11-30T19:39:48+02:00
 ---
 _A PublicTxt project post_ - an extension of [Project PublicTxt](../PublicTxt.md) - using human computation to collectively curate the internet and all things.
 #publictxt #km #knowledge-management #social-software #social-bookmarking #metaweb
