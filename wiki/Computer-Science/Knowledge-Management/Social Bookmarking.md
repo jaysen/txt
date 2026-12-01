@@ -12,7 +12,7 @@ Social bookmarking is an online practice where users save, organise, annotate, a
 A key feature is **Collaborative Tagging**, where users assign descriptive keywords (tags) to create shared [Folksonomies](Folksonomies.md) instead of strict directories
 
 ## projects
-- [Project PublicTxt](../../../Projects/PublicTxt/Project%20PublicTxt.md)
+- [PublicTxt](../../Projects/PublicTxt/PublicTxt.md)
 - [CuratedCommons](../../Projects/PublicTxt/projects/CuratedCommons.md)
 ## software / web apps
 - [Hypothes.is](hypothes.is.md)

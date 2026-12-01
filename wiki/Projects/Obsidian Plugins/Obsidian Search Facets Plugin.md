@@ -7,7 +7,7 @@ aliases:
 
 **Superceded by [Obsidian PublicTxt Facets Plugin](../PublicTxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)**
 
-[Obsidian.md](../../../Computer-Science/Software/Obsidian/Obsidian.md.md) Plugin for [Project PublicTxt](../../../../Projects/PublicTxt/Project%20PublicTxt.md) Facet search - duplicating the search of [PublicTxt Pages](../PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md)
+[Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) Plugin for [PublicTxt](../PublicTxt/PublicTxt.md) Facet search - duplicating the search of [PublicTxt Pages](../PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 
 
 The search page of a [PublicTxt-Hugo](https://github.com/publictxt/txt-hugo) site, inside the vault it is published from: one text box, a **Type** facet, a **Tags** facet with live counts, and page cards. Pick any combination of tags, with or without a search term, and see every page that matches all of them. The same model the site uses (sections as types, front matter tags plus inline `#hashtags` as one tag set) is what you browse while writing.

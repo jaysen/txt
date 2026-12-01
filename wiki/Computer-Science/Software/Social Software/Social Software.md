@@ -36,7 +36,7 @@ tags:
 
 ## working on
 
-- [Project PublicTxt](../../../Projects/PublicTxt/Project%20PublicTxt.md)
+- [PublicTxt](../../../Projects/PublicTxt/PublicTxt.md)
 - [CuratedCommons](../../../Projects/PublicTxt/projects/CuratedCommons.md)
 
 

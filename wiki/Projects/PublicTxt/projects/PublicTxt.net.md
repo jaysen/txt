@@ -13,7 +13,7 @@ fork_date: 2026-11-30T23:42:25+02:00
 ---
 # PublicTxt.net
 
-In progress. A .NET implementation of [PublicTxt](../../../../wiki/Projects/PublicTxt/PublicTxt.md): a library that reads, writes and syncs PublicTxt repositories with Git, and the services and clients built on it.
+In progress. A .NET implementation of [PublicTxt](../PublicTxt.md): a library that reads, writes and syncs PublicTxt repositories with Git, and the services and clients built on it.
 
 The desktop and web apps are deferred until a workflow can't be done with Obsidian, a CLI and the static site ([ADR-0008](../../../../community/publictext/wiki/publictxt/docs/adr/0008-obsidian-is-the-editor.md)). The library is what the planned `ptx` CLI (validate, publish, follow, aggregate) needs.
 

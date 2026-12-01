@@ -15,7 +15,7 @@ fork_date: 2026-11-30T23:42:26+02:00
 ---
 # PublicTxt Web
 
-Web-facing parts of [PublicTxt](../../../../../wiki/Projects/PublicTxt/PublicTxt.md): services and clients that work with many PublicTxt repos at once, and an optional route in for people who don't use Git.
+Web-facing parts of [PublicTxt](../../PublicTxt.md): services and clients that work with many PublicTxt repos at once, and an optional route in for people who don't use Git.
 
 PublicTxt v1 (personal storage and publishing) works with Obsidian, the plugins and PublicTxt-Pages. PublicTxt Web adds what one person's machine can't do well: following repos at scale, discovery across the network, and contributing from a browser.
 

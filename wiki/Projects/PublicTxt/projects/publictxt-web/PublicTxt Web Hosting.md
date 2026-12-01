@@ -19,7 +19,7 @@ fork_date: 2026-11-30T23:42:26+02:00
 
 Part of [PublicTxt Web](PublicTxt%20Web.md).
 
-A hosted service, possibly paid, that gives anyone a [PublicTxt](../../../../../wiki/Projects/PublicTxt/PublicTxt.md) site at `yoursite.publictext.net` (or similar). It's built on the [PublicTxt Web Client](PublicTxt%20Web%20Client.md) and a [PublicTxt Aggregator](PublicTxt%20Aggregator.md), so people can take part without touching Git.
+A hosted service, possibly paid, that gives anyone a [PublicTxt](../../PublicTxt.md) site at `yoursite.publictext.net` (or similar). It's built on the [PublicTxt Web Client](PublicTxt%20Web%20Client.md) and a [PublicTxt Aggregator](PublicTxt%20Aggregator.md), so people can take part without touching Git.
 
 The stack stays free. Hosting sells convenience: no Git, no setup, a domain and an aggregator someone else runs.
 

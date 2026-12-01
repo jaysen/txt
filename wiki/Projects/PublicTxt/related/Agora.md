@@ -11,14 +11,13 @@ tags:
   - freeculture
   - social-software
   - decentralised
-  - sticky
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/related/Agora.md
 fork_branch: main
-fork_commit: aabc3d3a6894705bdff4aee00aafbc7c5834354a
-fork_blob: a72371d7fd8959bf1ad44feb77699464491321aa
-fork_date: 2026-11-30T23:42:26+02:00
+fork_commit: 7fcfb2fe7833de814a83aa23c17e02592785057c
+fork_blob: 3038a746781b64d362ec5091ef60447eac492609
+fork_date: 2026-12-01T00:24:25+02:00
 ---
  - [Agora](https://anagora.org)
 - [about Agora](https://flancia.org/agora/)
