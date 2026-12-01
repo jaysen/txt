@@ -7,7 +7,7 @@ fork_commit: 2321fc0fbcf84d882e51899e3e514890f8ca5450
 fork_blob: 06ed02c1f9daf397823394f12c70482b415efd7e
 fork_date: 2026-11-30T23:42:25+02:00
 ---
-Q: what about implementing as a set of [Obsidian](../../../Computer-Science/Software/Obsidian/Obsidian.md) plugins ? how does that weigh up against the [PublicTxt](../../../../../wiki/Projects/PublicTxt/PublicTxt.md) idea
+Q: what about implementing as a set of [Obsidian](../../../Computer-Science/Software/Obsidian/Obsidian.md) plugins ? how does that weigh up against the [PublicTxt](../../PublicTxt.md) idea
 
 A: It's a genuinely interesting alternative. Here's how it weighs up:
 

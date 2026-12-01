@@ -7,6 +7,7 @@ aliases:
 tags:
   - software
   - social-software
+is-folder-index: true
 ---
 # Social Software
 #social-software 

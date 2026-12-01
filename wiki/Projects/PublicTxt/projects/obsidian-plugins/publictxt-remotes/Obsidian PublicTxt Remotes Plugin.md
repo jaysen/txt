@@ -16,7 +16,7 @@ fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
 fork_blob: 355fee34a71f8b7df03607672e821858856a021e
 fork_date: 2026-11-30T23:42:25+02:00
 ---
-**Adds collaborative features to 'connect' [Obsidian.md](wiki/Computer-Science/Software/Obsidian/Obsidian.md.md) wikis to other PublicTxt Wikis. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
+**Adds collaborative features to 'connect' [Obsidian](../../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other PublicTxt Wikis. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
 
 An Obsidian plugin that follows other people's PublicTxt repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
 

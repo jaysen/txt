@@ -9,7 +9,7 @@ is-folder-index: true
 Contract work and public software
 
 ## working on ...
-- [Project PublicTxt](PublicTxt/Project%20PublicTxt.md)
+- [PublicTxt](PublicTxt/PublicTxt.md)
 	- [PublicTxt Pages](PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 	- [Obsidian Search Facets Plugin](Obsidian%20Plugins/Obsidian%20Search%20Facets%20Plugin.md)
 	- [publictext.net](../../bookmarks/sites/publictext.net/publictext.net.md)

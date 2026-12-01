@@ -21,6 +21,7 @@ fork_date: 2026-11-30T23:42:24+02:00
 ## [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 
 ### Features
+- [ ] Back-links feature
 - [x] Sticky Tag
 - [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
@@ -41,7 +42,10 @@ fork_date: 2026-11-30T23:42:24+02:00
 - [x] Handle narrow sidebar better - buttons get squished if anything is selected
 
 ### Features
-- [ ] Fork and Mirrors from local vaults can have [Obsidian](Obsidian.md) links to the page in that vault
+
+- [ ] Ensure no cyclic Forks/Mirrors in filters
+- [ ] Compare All Forked - showing changes in local fork compared to the source.
+- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault.
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
@@ -56,6 +60,7 @@ fork_date: 2026-11-30T23:42:24+02:00
 - [ ] Push to Remotes 
 	- Push to repos you have access to
 	- create a Pull Request if you don't have access
+- [ ] General Compare component
 
 ### Refactor
 - [ ] `src/ui/check-view.ts` is 324 lines, just over the ~300 guideline.
