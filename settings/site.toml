@@ -19,6 +19,11 @@ title = "jaysen naidoo's public-Txt"
   [params.footer]
     text = "[PublicTxt](https://github.com/publictxt/publictext), plain-text knowledge, published with [publictxt-pages](https://github.com/publictxt/publictxt-pages)"
 
+  # The content's licence: footer line + <link rel="license">. Unset = none.
+  [params.license]
+    name = "CC BY-SA 4.0"
+    url = "https://creativecommons.org/licenses/by-sa/4.0/"
+
   [params.categories]
     enabled = false
     #list = ["Project", "Personal", "Tech", "Politics", "Science", "CompSci", "Content", "Other"]
