@@ -3,7 +3,7 @@
 # default whole. Meant for title and [params]; the deploy workflow's HUGO_*
 # env vars (baseURL, editURL) override this file.
 
-title = "jaysen naidoo's public-Txt"
+title = "jaysen naidoo's public-txt"
 
 [params]
   shortTitle = "jaysen - txt"

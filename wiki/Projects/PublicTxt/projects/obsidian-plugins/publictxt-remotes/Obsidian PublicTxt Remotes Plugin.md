@@ -12,11 +12,11 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian PublicTxt Remotes Plugin.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: 355fee34a71f8b7df03607672e821858856a021e
-fork_date: 2026-11-30T23:42:25+02:00
+fork_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
+fork_blob: af188852fd79e462675d80e8e8f53a62324e2392
+fork_date: 2026-12-04T20:19:33+02:00
 ---
-**Adds collaborative features to 'connect' [Obsidian](../../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other PublicTxt Wikis. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
+**Adds collaborative features to 'connect' [Obsidian.md](../../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other PublicTxt Wikis. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
 
 An Obsidian plugin that follows other people's PublicTxt repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
 
@@ -59,6 +59,7 @@ In the [repository](https://github.com/publictxt/obsidian-publictxt-remotes)'s `
 
 - Merge a fork (`git merge-file` on `fork_blob`)
 - propose changes upstream, - converting links back; 
+
 - offer to fork or mirror the pages a dangling link names; warn when a local copy is ahead of its origin; mirror attachments; update mirrors at each check; per-source link style.
 
 ## Links

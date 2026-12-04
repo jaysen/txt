@@ -11,17 +11,15 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian PublicTxt Facets Plugin.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: 5f22c828f3452df0a7b331ad280e28b7e2845511
-fork_date: 2026-11-30T23:42:25+02:00
+fork_commit: 2410ce9813f3902351b2cd4434e6b842315ad181
+fork_blob: 2d92165073e31714df479234757e9d9814bc28c7
+fork_date: 2026-12-04T20:00:58+02:00
 ---
-***An Obsidian plugin that brings [PublicTxt Pages](../../PublicTxt-Pages/PublicTxt%20Pages.md)' browse lists into Obsidian. Works in any vault: nothing requires PublicTxt conventions.***
+***An Obsidian plugin that brings [PublicTxt Pages](../../PublicTxt-Pages/PublicTxt%20Pages.md)' faceted search and browsing into Obsidian. Works in any vault: nothing requires PublicTxt conventions.***
 
 An Obsidian plugin for browsing a vault by **facets**: chip facets with live counts (collection, category, tags, rating), a sort menu, and a list of page cards. It shares the core concepts and
 features of [PublicTxt Pages](../../PublicTxt-Pages/PublicTxt%20Pages.md)' browse lists and search page, so it suits a PublicTxt repository,
 but it is a general facet browser and works in any vault.
-
-It starts as **facets only, with no full-text search**. Text search may come later 
 
 - **Chips** for each collection, category and tag: click to include, ✕ to exclude.
 - **All or any** when a facet has two or more values included.
@@ -32,11 +30,6 @@ It starts as **facets only, with no full-text search**. Text search may come lat
 It reads the same conventions as the site (top-level folders as collections, front matter tags and inline hashtags as one tag set), so while you write, it shows roughly what the site will list. It's meant to be the browsing part of PublicTxt's aggregate view, though it doesn't aggregate anything itself.
 
 It is not a replacement for core search (no query syntax, and no text search yet), never changes the vault, and shares the site's concepts, not its code or styling. Its niche among Obsidian plugins is combinable, counted, read-only filtering with cards; Facet Folders, the nearest, is a tree navigator without combined filters or counts.
-
-## Who it is for
-
-- People who write a PublicTxt repository in Obsidian and publish it with PublicTxt-Pages.
-- Anyone who wants faceted browsing of tags and folders, with cards. Nothing requires PublicTxt conventions. Each one is a default that a plain vault can live without or turn off.
 
 ## Documentation
 
