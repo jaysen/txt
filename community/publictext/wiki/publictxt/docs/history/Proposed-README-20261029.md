@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/history/Proposed-README-20261029.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: 8ed73a4dc24f2d832440ef437e224e4284ebaba9
-mirror_date: 2026-11-25T23:46:06+02:00
+mirror_date: 2026-12-04T21:15:09+02:00
 ---
 # PublicTxt
 
@@ -101,7 +101,7 @@ Open design questions are tracked in [spec §13](../spec/publictxt-spec.md#13-op
 |---|---|---|
 | [WikiTool](https://github.com/jaysen/WikiTool) | .NET wiki libraries; converts between wiki syntaxes (incl. Obsidian ↔ Markdown links); copy by search, tag expressions, attributes | In progress |
 | [PublicTxt.net](https://github.com/publictxt/publictxt.net) | .NET implementation: core, syntax, Git and data layers; Avalonia and Blazor apps later | In progress |
-| [CuratedCommons](https://github.com/publictxt/curated-commons) | Curation and bookmarking layer over PublicTxt repos ([details](../../projects/CuratedCommons.md)) | Specification |
+| [CuratedCommons](https://github.com/publictxt/curated-commons) | Curation and bookmarking layer over PublicTxt repos ([details](../../../../../../wiki/Projects/PublicTxt/projects/CuratedCommons.md)) | Specification |
 
 ## License
 
@@ -109,4 +109,4 @@ GPLv3 - see [LICENSE](LICENSE).
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](../../../../../../CONTRIBUTING.md).

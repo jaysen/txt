@@ -16,7 +16,7 @@ mirror_date: 2026-11-30T19:44:45+02:00
 
 #dev #publictxt #project
 
-Static site generation for [Project PublicTxt](../../wiki/publictxt/PublicTxt.md) using [Hugo](https://gohugo.io/)
+Static site generation for [Project PublicTxt](../../../../wiki/Projects/PublicTxt/PublicTxt.md) using [Hugo](https://gohugo.io/)
 
 - Static site interface for browsing/searching an public repository (PublicTxt or otherwise).
 - Uses [Hugo](https://gohugo.io/) for static site generation

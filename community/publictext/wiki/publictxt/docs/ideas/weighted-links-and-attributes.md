@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/ideas/weighted-links-and-attributes.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: 9c1ef2fbdbe4d5e545ef4d18e598bc23336bc248
-mirror_date: 2026-11-25T23:46:07+02:00
+mirror_date: 2026-12-04T21:15:10+02:00
 ---
 # Weighted links and attributes
 

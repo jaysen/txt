@@ -25,7 +25,7 @@ v1 success looks like:
 
 - **Plain text.** Markdown with YAML front matter and inline `#tags`, compatible with Obsidian Properties.
 - **Zero-cost storage and hosting** — free Git hosting for storage, distribution and static sites.
-- **Static website generation** — [PublicTxt Pages](wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md): push and you're live, with full-text search and facets. See [Publishing](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/Publishing.md).
+- **Static website generation** — [PublicTxt Pages](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md): push and you're live, with full-text search and facets. See [Publishing](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/Publishing.md).
 - **Selective aggregation** — pull chosen content from other repositories into a local aggregate. In progress: [Obsidian PublicTxt Remotes](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) follows repos and forks their pages.
 	- **Follow, then filter.** You follow whole repositories and filter when reading.
 	- **Mirror** the pages you want at hand into `community/`
@@ -52,7 +52,7 @@ v1 success looks like:
 
 ### PublicTxt-Pages
 
-[PublicTxt Pages](wiki/publictxt/projects/publictxt-pages/PublicTxt%20Pages.md): zero-backend static site for a PublicTxt repository, or any Obsidian or Markdown wiki.
+[PublicTxt Pages](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md): zero-backend static site for a PublicTxt repository, or any Obsidian or Markdown wiki.
 
 - Builds with Hugo; deploys to GitHub Pages or any static host.
 - Works on plain Obsidian vaults that use relative Markdown links, with no conversion step.
@@ -108,7 +108,7 @@ see [publictxt/curated-commons GitHub repo](https://github.com/publictxt/curated
 
 ## Repository layout
 
-The spec follows the PublicTxt-Pages layout ([ADR-0013](wiki/publictxt/docs/adr/0013-spec-follows-pages-layout.md)); details in [Repository structure](wiki/publictxt/Repository-Structure.md) and spec §4.
+The spec follows the PublicTxt-Pages layout ([ADR-0013](wiki/publictxt/docs/adr/0013-spec-follows-pages-layout.md)); details in [Repository structure](../../wiki/Projects/PublicTxt/Repository-Structure.md) and spec §4.
 
 ```txt
 publictxt.yaml          manifest: spec version, author, ignore
@@ -162,7 +162,7 @@ bookmark: https://git-scm.com/book/en/v2
 
 ## Later
 
-Deferred until the v1 aggregation-and-publish story works and is used. Each has a trigger in [IDEAS.md](wiki/publictxt/docs/IDEAS.md); the [Roadmap](wiki/publictxt/Roadmap.md) has the order.
+Deferred until the v1 aggregation-and-publish story works and is used. Each has a trigger in [IDEAS.md](wiki/publictxt/docs/IDEAS.md); the [Roadmap](../../wiki/Projects/PublicTxt/Roadmap.md) has the order.
 
 - **Visibility:** public, semi-public and private content. Private content needs private repos; how they fit into following is undecided.
 - **Community:** profiles, groups, discussion and moderation. (`community/` now holds mirrors of followed repos' pages; where these live is open.)
@@ -189,7 +189,7 @@ GPLv3: https://www.gnu.org/licenses/gpl-3.0.en.html. See [LICENSE](LICENSE).
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+See [CONTRIBUTING.md](../../CONTRIBUTING.md).
 
 
 ## Related Projects

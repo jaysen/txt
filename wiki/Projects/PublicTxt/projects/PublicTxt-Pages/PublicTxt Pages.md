@@ -20,7 +20,7 @@ A zero-backend static site for browsing and searching a PublicTxt repository, or
 - **Works on plain Obsidian vaults** — relative Markdown links build as a working site with no conversion step.
 - **Full-text search and facets** — [Pagefind](https://pagefind.app/) search; filter lists and results by collection and tags, including combinations, with include / exclude chips. Pages from repos you follow filter by source, source rating and copy (forked or mirrored).
 - **Hashtags** — inline `#hashtags` merge with front matter `tags`; nested tags (`dev/web`) too.
-- **Collections** — top-level folders (wiki, blog, posts, notes, bookmarks) plus `collections:` and `bookmark:` front matter. See [Repository structure](../../../../../community/publictext/wiki/publictxt/Repository-Structure.md).
+- **Collections** — top-level folders (wiki, blog, posts, notes, bookmarks) plus `collections:` and `bookmark:` front matter. See [Repository structure](../../Repository-Structure.md).
 - **Dates from the path and Git** — `created` / `updated` derived, no front matter needed.
 - **Navigation** — sections, tag cloud, folder trees for the wiki, timelines for the blog.
 
@@ -52,7 +52,7 @@ This repository's own setup: [Publishing](Publishing.md).
 - From SPEC.md's list: backlinks, related pages by tag co-occurrence, category pages, `author` and `source_repo` filters once there is multi-author content. Multi-repo fan-in is left to PublicTxt's aggregation, not the site.
 
 ## Issues
-see [PublicTxt-Pages Issues](../publictxt-pages%201/PublicTxt-Pages%20Issues.md)
+see [PublicTxt-Pages Issues](../../../../../community/publictext/wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages%20Issues.md)
 
 
 Upstream list: [docs/wiki/issues.md](https://github.com/publictxt/publictxt-pages/blob/main/docs/wiki/issues.md).

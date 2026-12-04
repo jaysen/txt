@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/adr/0012-fork-provenance-in-front-matter.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: bcd980a795eee8865213cb7a9eb3f22f6aacc102
-mirror_date: 2026-11-25T23:46:06+02:00
+mirror_date: 2026-12-04T21:15:09+02:00
 ---
 # 0012. A fork records its provenance in its own front matter
 

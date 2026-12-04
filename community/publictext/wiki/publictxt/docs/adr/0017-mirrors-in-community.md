@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/adr/0017-mirrors-in-community.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: 7efccf5957656c16356a38877e81182bcd4eaa7a
-mirror_date: 2026-11-25T23:46:06+02:00
+mirror_date: 2026-12-04T21:15:09+02:00
 ---
 # 0017. Mirrors: followed repos' pages, as written, under `community/`
 

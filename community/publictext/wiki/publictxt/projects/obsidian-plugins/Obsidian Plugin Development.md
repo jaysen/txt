@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/projects/obsidian-plugins/Obsidian Plugin Development.md
 mirror_branch: main
-mirror_commit: 2410ce9813f3902351b2cd4434e6b842315ad181
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: 4d6c5d2619a4d2d0765a14473321875546805a1d
-mirror_date: 2026-12-04T20:14:53+02:00
+mirror_date: 2026-12-04T21:16:52+02:00
 ---
 #obsidian #plugin #dev 
 

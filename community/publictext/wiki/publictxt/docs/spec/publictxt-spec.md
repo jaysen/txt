@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/spec/publictxt-spec.md
 mirror_branch: main
-mirror_commit: 2410ce9813f3902351b2cd4434e6b842315ad181
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: 7d9e8dcdd4078c40402e0b08e15b9cd4e583403e
-mirror_date: 2026-12-04T19:59:46+02:00
+mirror_date: 2026-12-04T21:15:10+02:00
 ---
 # PublicTxt Format Specification
 

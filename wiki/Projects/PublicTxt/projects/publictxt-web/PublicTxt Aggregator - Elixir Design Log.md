@@ -17,7 +17,7 @@ fork_date: 2026-12-04T20:17:07+02:00
 # PublicTxt Aggregator - Elixir Design Log
 ## Context
 
-A design for a hosted aggregation service for [PublicTxt Web](PublicTxt%20Web.md) (publictext.net), built in [Elixir](../../../Computer-Science/Languages/Elixir.md) on the BEAM ([Erlang](../../../Computer-Science/Languages/Erlang.md)/OTP). It's also a learning vehicle for OTP. The [PublicTxt](../../PublicTxt.md) stack stays free; the hosted service adds convenience (aggregation, discovery, optional paid hosting) - see [PublicTxt Web Hosting](PublicTxt%20Web%20Hosting.md)
+A design for a hosted aggregation service for [PublicTxt Web](PublicTxt%20Web.md) (publictext.net), built in [Elixir](../../../../Computer-Science/Languages/Elixir.md) on the BEAM ([Erlang](../../../../Computer-Science/Languages/Erlang.md)/OTP). It's also a learning vehicle for OTP. The [PublicTxt](../../PublicTxt.md) stack stays free; the hosted service adds convenience (aggregation, discovery, optional paid hosting) - see [PublicTxt Web Hosting](PublicTxt%20Web%20Hosting.md)
 
 ## Why Elixir
 

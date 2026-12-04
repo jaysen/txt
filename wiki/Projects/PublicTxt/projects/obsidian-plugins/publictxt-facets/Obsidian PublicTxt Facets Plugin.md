@@ -54,4 +54,4 @@ In the [repository](https://github.com/publictxt/obsidian-publictxt-facets)'s `d
 ## Links
 
 - [Repository](https://github.com/publictxt/obsidian-publictxt-facets)
-- Mirrored docs: [intent](../../../../../community/publictxt-facets/docs/intent.md), [spec](../../../../../community/publictxt-facets/docs/spec.md), [naming](../../../../../community/publictxt-facets/docs/naming.md)
+- Mirrored docs: [intent](../../../../../../community/publictext/community/publictxt-facets/docs/intent.md), [spec](../../../../../../community/publictext/community/publictxt-pages/docs/SPEC.md), [naming](../../../../../../community/publictext/community/publictxt-facets/docs/naming.md)

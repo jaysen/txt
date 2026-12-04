@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/adr/0003-git-is-the-source-of-truth.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: 66ed078d5a036b0f865c4a3eb2e7b5ecbffe35e8
-mirror_date: 2026-11-25T23:46:06+02:00
+mirror_date: 2026-12-04T21:15:09+02:00
 ---
 # 0003. Git is the only source of truth; derived data is never committed
 

@@ -8,9 +8,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/licensing.md
 mirror_branch: main
-mirror_commit: 2410ce9813f3902351b2cd4434e6b842315ad181
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: 51b6164e915586c645c2623ba8059e3d358ebf22
-mirror_date: 2026-12-04T20:00:12+02:00
+mirror_date: 2026-12-04T21:15:10+02:00
 ---
 # Licensing content in PublicTxt
 
@@ -51,11 +51,11 @@ If an author has licensed their work CC BY-SA, asking them again before mirrorin
 
 Telling an author is different, and worth having. Follows, mirrors and forks are already public and link to their sources. [Webmention](https://www.w3.org/TR/webmention/) could tell an author who builds on their work without asking anything of them ([spec §5.6](spec/publictxt-spec.md#56-notifying-the-source)).
 
-This is separate from the [aggregator's](../projects/publictxt-web/PublicTxt%20Aggregator.md) opt-out flag. That covers whether a service indexes a repo, not whether a reader may copy a page.
+This is separate from the [aggregator's](../../../../../wiki/Projects/PublicTxt/projects/publictxt-web/PublicTxt%20Aggregator.md) opt-out flag. That covers whether a service indexes a repo, not whether a reader may copy a page.
 
 ## How the Agora handles it
 
-The [Agora](../related/Agora.md) mostly leaves the question open. Its [README](https://github.com/flancian/agora/blob/master/README.md) calls it a "Free Knowledge Commons", but neither that nor its [contract](https://raw.githubusercontent.com/flancian/agora/master/CONTRACT.md) names a content licence or says anything about attribution. The contract covers conduct: "be honest", "follow the principle of charity". Each garden keeps its own licence; Flancian's is CC BY-SA 4.0. Gardens join by consent: you register your repo and agree to the contract. That contract is a code of conduct, not a grant of reuse rights.
+The [Agora](../../../../../wiki/Projects/PublicTxt/related/Agora.md) mostly leaves the question open. Its [README](https://github.com/flancian/agora/blob/master/README.md) calls it a "Free Knowledge Commons", but neither that nor its [contract](https://raw.githubusercontent.com/flancian/agora/master/CONTRACT.md) names a content licence or says anything about attribution. The contract covers conduct: "be honest", "follow the principle of charity". Each garden keeps its own licence; Flancian's is CC BY-SA 4.0. Gardens join by consent: you register your repo and agree to the contract. That contract is a code of conduct, not a grant of reuse rights.
 
 It can leave the question open because it doesn't copy anything. An Agora node shows each garden's note in place, under that user's name. That is presentation, not adaptation, so the layout does the crediting. PublicTxt copies (a mirror) and adapts (a fork), so it needs a licence model the Agora can do without.
 

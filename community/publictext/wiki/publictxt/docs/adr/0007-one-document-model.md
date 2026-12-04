@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/adr/0007-one-document-model.md
 mirror_branch: main
-mirror_commit: 4a7bca560ddc5e103536577b04cb9780b24ec70a
+mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 mirror_blob: b6de31bc9a38644a529cdeeef9136674d9318db3
-mirror_date: 2026-11-25T23:46:06+02:00
+mirror_date: 2026-12-04T21:15:09+02:00
 ---
 # 0007. One document model; features are document types
 

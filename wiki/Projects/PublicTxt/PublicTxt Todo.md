@@ -10,9 +10,9 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: a3abbd1cd81a64f45cd0e7fec008e19cf636644c
-fork_date: 2026-11-30T23:42:24+02:00
+fork_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
+fork_blob: a2d61109440f562788c5c2ad080a92c6d5f941e1
+fork_date: 2026-12-04T20:39:00+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -22,11 +22,17 @@ fork_date: 2026-11-30T23:42:24+02:00
 
 ### Features
 - [ ] Back-links feature
-- [x] Sticky Tag
-- [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
+- [ ] [Subscribe to Tags via RSS](projects/PublicTxt-Pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
+- [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
+- [x] [PublicTxt Content Licensing](PublicTxt%20Content%20Licensing.md) - add License to footer
+- [x] Sticky Tag
 
 ----
+## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
+- Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
+	- can reuse UI in facets for Remote Check view (possibly)
+
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
@@ -40,16 +46,16 @@ fork_date: 2026-11-30T23:42:24+02:00
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
 - [x] Handle narrow sidebar better - buttons get squished if anything is selected
+- [ ] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
-
-- [ ] Ensure no cyclic Forks/Mirrors in filters
-- [ ] Compare All Forked - showing changes in local fork compared to the source.
-- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault.
+- [ ] Preview Remote pages
+- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
 	- [ ] Tag Ratings 
+- [ ] Proper Diff Compares (?)
 - [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
@@ -60,7 +66,6 @@ fork_date: 2026-11-30T23:42:24+02:00
 - [ ] Push to Remotes 
 	- Push to repos you have access to
 	- create a Pull Request if you don't have access
-- [ ] General Compare component
 
 ### Refactor
 - [ ] `src/ui/check-view.ts` is 324 lines, just over the ~300 guideline.
