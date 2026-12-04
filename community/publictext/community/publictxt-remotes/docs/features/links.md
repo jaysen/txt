@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/links.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: d762eacc107900998d720d5a955cd05e2ad51829
-mirror_date: 2026-12-04T21:04:05+02:00
+mirror_commit: 3373f2714ea05bde88b779172d8b2ae9298a2fad
+mirror_blob: e6c69e318a5689bd601bce5df77dfbb647bb2475
+mirror_date: 2026-12-04T23:36:52+02:00
 ---
 # Links
 
@@ -13,7 +13,7 @@ Links copied from a source were written for upstream, and any note's may not be 
 writes them. Two things can be done about them, apart or together (**Fix**):
 
 - **Converting** writes them as the vault writes links: wikilinks or Markdown links (**Use
-  [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)**). Markdown links get a relative path to the note, which publictxt-pages needs
+  [[Wikilinks]]**). Markdown links get a relative path to the note, which publictxt-pages needs
   for now; wikilinks the shortest.
 - **Matching** points the broken ones at notes of the vault.
 
@@ -70,9 +70,24 @@ meant. A link that works is never touched.
   | Match | **Match links in this note** (`match-links`) | **Match link under cursor** (`match-link-at-cursor`) |
   | Both | **Fix links in this note (convert and match)** (`fix-links`) | **Fix link under cursor (convert and match)** (`fix-link-at-cursor`) |
 
-  Converting goes either way, as **Use [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)** says, and the notice names which. Matching
+  Converting goes either way, as **Use [[Wikilinks]]** says, and the notice names which. Matching
   says how many were matched, and how many have no note of their name. Fixing matches the broken
   links and converts the rest.
+
+## Every fork or mirror
+
+**Fix links in all forks (convert and match)** (`fix-fork-links`) fixes, as **Fix links in this
+note** does, every note that is a fork ([fork.md](fork.md)); **Fix links in all mirrors (convert
+and match)** (`fix-mirror-links`) every mirror ([mirror.md](mirror.md)). Neither touches the
+other kind. Each asks first, naming how many (for mirrors, that the next update writes their
+links back as upstream wrote them), then does each note in turn behind a progress notice,
+carrying on past one it can't do. A modal reports it: one line for them all (links fixed, in
+how many notes, how many by matching; broken links left; notes left), then each note with
+something to say, by path, which opens it: links fixed, the broken links no note has the name
+of, as written, or why it was left. Notes with nothing to fix aren't listed. **Open in tab** moves
+the report to a tab of its own (`publictxt-link-report`), kept with the workspace until closed;
+notes opened from it open in a new tab, beside it. Nothing is written to the vault. A fork for review
+has its links in a fence, so none.
 
 A note is written once (`vault.process`), only if a link changed, and not at all if a cached link
 position no longer matches the text. The link under the cursor is rewritten in the editor, so it
@@ -84,3 +99,4 @@ don't count as edits ([fork-update.md](fork-update.md)).
 
 Pure: `src/links/links.ts`, `src/copy/link-text.ts`. Vault: `src/links/rewrite-run.ts` (what a link becomes),
 `src/links/run.ts` (the note, after a fork), `src/links/cursor-run.ts` (the link under the cursor).
+Every fork or mirror: `src/links/report.ts` (pure), `src/links/all-run.ts`, `src/ui/link-report.ts`.

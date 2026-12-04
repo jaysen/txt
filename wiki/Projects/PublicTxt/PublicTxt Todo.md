@@ -10,9 +10,9 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-fork_blob: a2d61109440f562788c5c2ad080a92c6d5f941e1
-fork_date: 2026-12-04T20:39:00+02:00
+fork_commit: 579a83a1d334ab72bb244f58512a12d7da55c695
+fork_blob: 4ed4042d14f301d08565ff7494f62fd02b432109
+fork_date: 2026-12-04T23:28:53+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -46,16 +46,16 @@ fork_date: 2026-12-04T20:39:00+02:00
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
 - [x] Handle narrow sidebar better - buttons get squished if anything is selected
-- [ ] Upstream font size doesn't match - so harder to compare than required
+- [x] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
-- [ ] Preview Remote pages
+- [x] Proper Diff Compares (?)
+- [x] Preview Remote pages
 - [ ] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
 	- [ ] Tag Ratings 
-- [ ] Proper Diff Compares (?)
 - [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)

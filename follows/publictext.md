@@ -24,6 +24,7 @@ url: https://github.com/publictxt/publictext
 - [0018-local-copy-of-a-hosted-follow](../community/publictext/wiki/publictxt/docs/adr/0018-local-copy-of-a-hosted-follow.md)
 - [20260917 PublicTxt Static Site Generation using Hugo](../community/publictext/blog/2026/20260917%20PublicTxt%20Static%20Site%20Generation%20using%20Hugo.md)
 - [20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath](../community/publictext/blog/2026/20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath.md)
+- [CodeMirror](../community/publictext/wiki/Computer-Science/Software/Obsidian/CodeMirror.md)
 - [IDEAS](../community/publictext/wiki/publictxt/docs/IDEAS.md)
 - [Obsidian Plugin Development](../community/publictext/wiki/publictxt/projects/obsidian-plugins/Obsidian%20Plugin%20Development.md)
 - [Proposed-README-20261029](../community/publictext/wiki/publictxt/docs/history/Proposed-README-20261029.md)
@@ -76,6 +77,7 @@ url: https://github.com/publictxt/publictext
 ## Forked pages
 
 - [20261126-Learning Elixir by building a Discovery Node for PublicTxt](../blog/2026/20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)
+- [20261204-A-git-style-diff-view-for-PublicTxt-Remotes](../blog/2026/20261204-A-git-style-diff-view-for-PublicTxt-Remotes.md)
 - [20261204](../blog/2026/20261204.md)
 - [Agora](../wiki/Projects/PublicTxt/related/Agora.md)
 - [CuratedCommons](../wiki/Projects/PublicTxt/projects/CuratedCommons.md)

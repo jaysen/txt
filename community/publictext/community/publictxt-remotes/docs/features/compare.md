@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/compare.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 79de3c47621ba4faa4c2373746e38f722f6872b0
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: 3373f2714ea05bde88b779172d8b2ae9298a2fad
+mirror_blob: a0df0a19c2920657a1f9794d7c679c4aa90e0170
+mirror_date: 2026-12-04T23:36:52+02:00
 ---
 # Compare
 
@@ -34,8 +34,31 @@ endings, and links showing the same words to the same subpath (`matchesExceptLin
 a link, or Obsidian updating one whose target moved, is no edit); or the parsed front matter
 differs, `fork_*` and `mirror_*` aside (parsed, because Obsidian rewrites the YAML).
 
-Below the header: upstream rendered, front matter hidden; **Show source** toggles raw text.
+Below the header, a switch: **Changes** (the default), **Rendered** (front matter hidden) or
+**Source** (raw text).
 Rendered safely, with alerts, and cut when too long, as a preview is ([preview.md](preview.md#safety)).
+
+## Changes
+
+A diff as a git client shows one: old and new line numbers, removed lines red and added green, the
+words that changed in them marked stronger, three unchanged lines around each change, longer
+unchanged stretches folded (selecting one shows it). **+12 −3** beside the switch. Text only,
+never rendered: nothing in it runs or loads. Two comparisons, the first shown first:
+
+- **Upstream changes**: the forked (or mirrored) version to this one. Not offered when the copy is
+  from this version, or the forked version is gone upstream.
+- **Yours → upstream**: the note as saved now to this version, what **Overwrite** would do. The
+  plugin's `fork_*` and `mirror_*` keys are left out of its front matter (`withoutProvenance()`),
+  and front matter left empty goes. Drawn again, where it was scrolled to, as the note is saved.
+
+The diff: Myers' O(ND) algorithm in linear space, regions on a stack, so a long file can't
+overflow the call stack; a region needing over 4,000 edits is shown replaced whole, so very
+different texts stay fast. Lines only added or removed slide to where they read best, as git's
+do: ending on a blank line, so a paragraph added is that paragraph. Within a block of changed
+lines, words are diffed the same way: not marked when under 35% of the text is in common
+(rewritten, marks would be noise) or past 8,000 words; a gap of spaces or one punctuation mark
+between two changed words is part of the change. Line endings and a last line break don't count.
+Over 2,000,000 characters together (`DIFF_LIMIT`) it isn't diffed: **Source** shows the text.
 
 ## Actions
 
@@ -47,8 +70,9 @@ Rendered safely, with alerts, and cut when too long, as a preview is ([preview.m
 
 ## Code
 
-Pure: `src/compare/compare.ts` (what a compare is of, the header's sentences), `src/copy/edited.ts`.
+Pure: `src/compare/compare.ts` (what a compare is of, the header's sentences), `src/copy/edited.ts`,
+`src/compare/myers.ts`, `diff.ts` (lines, sliding, folding), `words.ts` (words that changed).
 Vault: `src/compare/run.ts` (opening it, reading what it shows). Its entry points: `compareChange()`
 there (check view), `src/fork/compare-run.ts` (command), `src/ui/preview-view.ts`. Its actions: `src/fork/update-run.ts`,
-`src/mirror/update-run.ts`. UI: `src/ui/upstream-view.ts` on `src/ui/file-view.ts` (shared with
-the Preview view). `compare/` imports neither `fork/` nor `mirror/`: the view joins them.
+`src/mirror/update-run.ts`. UI: `src/ui/upstream-view.ts` (its comparisons) on `src/ui/file-view.ts` (shared with
+the Preview view: the switch, drawing changes), `src/ui/diff-view.ts` (a diff's DOM). `compare/` imports neither `fork/` nor `mirror/`: the view joins them.
