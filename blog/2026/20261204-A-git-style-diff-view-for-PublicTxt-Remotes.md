@@ -6,7 +6,6 @@ tags:
   - design
   - dev
   - ai
-  - sticky
 created: 2026-12-04
 updated: 2026-12-04
 fork_remote: publictext
