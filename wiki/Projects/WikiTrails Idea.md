@@ -1,6 +1,6 @@
 ---
 type: idea
-date: 2026-12-06T17:00+02:00
+date: 2026-12-12
 status: sketch
 related:
   - wiki-trails handoff
