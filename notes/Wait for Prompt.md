@@ -18,7 +18,7 @@ collections:
    - It could run on hardware other than a brain
 
 3. **"Wait for prompt" hypothesis**
-   - An [LLM](LLM) needs input to do anything. There is no background 'thinking'. If you don't prompt the inference machine, it does nothing.
+   - An [LLM](../wiki/Computer-Science/AI/LLM.md) needs input to do anything. There is no background 'thinking'. If you don't prompt the inference machine, it does nothing.
    - Proposal: maybe all consciousness is like this, and senses are just prompts. 
    - Question: would a computed mind do anything without input?
 
