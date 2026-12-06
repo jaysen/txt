@@ -1,14 +1,4 @@
 ---
-type: chapter
-chapter: 1
-status: second draft
-updated: 2026-12-06
-clues_planted:
-  - 1
-  - 2
-  - 3
-  - 5
-  - 6
 tags:
   - fiction
   - project
@@ -17,6 +7,14 @@ tags:
   - sticky
 ---
 
+2nd draft - [Afterlife - Story](Afterlife%20-%20Story.md)
+```yaml
+type: chapter
+chapter: 1
+status: second draft
+updated: 2026-12-06
+clues_planted: [1, 2, 3, 5, 6]
+```
 
 # 1. The Last Argument
 
