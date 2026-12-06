@@ -16,7 +16,7 @@ updated: 2026-12-06
 clues_planted: [1, 2, 3, 5, 6]
 ```
 
-# 1. The Last Argument
+# Afterlife Chapter 1. The Last Argument
 
 There were forty-eight tiles in the ceiling of Room 6. Daniel Roux had counted them on his first night in the hospice, and again every night after, because counting was what his mind did when his body stopped cooperating. Six across, eight down. One of them had a water stain shaped like Lesotho.
 
