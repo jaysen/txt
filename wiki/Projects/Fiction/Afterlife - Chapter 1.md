@@ -7,6 +7,8 @@ tags:
   - sticky
 ---
 
+written mainly by a variety of LLM models
+
 2nd draft - [Afterlife - Story](Afterlife%20-%20Story.md)
 ```yaml
 type: chapter
