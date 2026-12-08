@@ -1,7 +1,5 @@
 #fiction #project #ai-assisted
 
-written mainly by a variety of LLM models
-
-- [Afterlife - Chapter 1](Afterlife%20-%20Chapter%201.md)
+- [Afterlife - Chapter 01-the-last-argument](Afterlife%20-%20Chapter%201.md)
 	- No spoilers here. yet...
-- using a [fiction workflow](fiction%20workflow) that will become an [AI Skill](../../Computer-Science/AI/AI%20Skill.md) 
+- Testing and dogfooding using a [fiction workflow](fiction%20workflow.md) that will become an [AI Skill](../../Computer-Science/AI/AI%20Skill.md) 

@@ -11,6 +11,7 @@ tags:
 rating: "4"
 ---
 see the [WikiTrails Idea](../WikiTrails%20Idea.md)
+
 # Wiki trails: Obsidian plugin
 
 A trail is an ordered path through notes in an Obsidian vault. Each step links to a note, and transition prose between the steps explains why one note led to the next. The full design is in `docs/design.md`; read it before you change behaviour.

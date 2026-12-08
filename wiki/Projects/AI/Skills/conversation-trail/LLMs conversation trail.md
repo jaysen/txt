@@ -1,4 +1,4 @@
-working on an [AI Skill](../../../../Computer-Science/AI/AI%20Skill.md) 
+working on an [AI Skill](../../../../Computer-Science/AI/AI%20Skill.md) for the [LLMs conversation trail](LLMs%20conversation%20trail.md) idea
 
 
 # Node format

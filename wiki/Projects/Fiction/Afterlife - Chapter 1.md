@@ -1,4 +1,10 @@
 ---
+fork_remote: afterlife-story
+fork_path: chapters/01-the-last-argument.md
+fork_branch: main
+fork_commit: 79fa2cb696e3c956a6680261be3e23b91dcc1d9d
+fork_blob: af5f96e067b8f8319b64a2efd4ff49ed4768d394
+fork_date: 2026-12-08T11:07:45+02:00
 tags:
   - fiction
   - project
@@ -7,9 +13,6 @@ tags:
   - sticky
 ---
 
-written mainly by a variety of LLM models
-
-2nd draft - [Afterlife - Story](Afterlife%20-%20Story.md)
 ```yaml
 type: chapter
 chapter: 1
@@ -18,7 +21,12 @@ updated: 2026-12-06
 clues_planted: [1, 2, 3, 5, 6]
 ```
 
-# Afterlife Chapter 1. The Last Argument
+2nd draft of Chapter 1 of the [Afterlife - Story](Afterlife%20-%20Story.md)
+
+Written mainly by a variety of LLM models.
+Directed by myself, using an in-progress [fiction workflow](fiction%20workflow.md)
+
+# 1. The Last Argument
 
 There were forty-eight tiles in the ceiling of Room 6. Daniel Roux had counted them on his first night in the hospice, and again every night after, because counting was what his mind did when his body stopped cooperating. Six across, eight down. One of them had a water stain shaped like Lesotho.
 
