@@ -1,9 +1,8 @@
 ---
 type: idea
-date: 2026-12-12
+date: 2026-12-08
 status: sketch
 related:
-  - wiki-trails handoff
   - conversation-trails handoff
   - docs/design.md
 tags:
@@ -12,11 +11,19 @@ tags:
   - wiki
   - pkm
   - publictxt
+mirror_remote: obsidian-wikitrails
+mirror_repo: https://github.com/jaysen/obsidian-wikitrails
+mirror_path: docs/idea.md
+mirror_branch: main
+mirror_commit: 832593ce870ce0f05b31d0152ab0f0649e3f793d
+mirror_blob: 90181c99e1c56eaaa7dbefcbc9859499849ea5fb
+mirror_date: 2026-12-09T18:47:14+02:00
 ---
-see also [Obsidian WikiTrails Plugin](Obsidian%20Plugins/Obsidian%20WikiTrails%20Plugin.md)
 # Wiki trails: the idea
 
-**Pages hold conclusions. Trails hold the reasoning between them.**
+Why this exists. How the plugin works is in [design.md](design.md); parked ideas and open questions are in [ideas.md](ideas.md).
+
+**Pages hold conclusions. Trails hold the reasoning between them.** _(Working line; not settled.)_
 
 A wiki trail is a recorded path through a set of pages. Each step points to a page. Between the steps, a short piece of prose called a *transition* says why one page led to the next. A trail is an object in its own right: you can name it, share it, fork it and cite it.
 
@@ -60,13 +67,9 @@ A wiki trail is a recorded path through a set of pages. Each step points to a pa
 
 ## Open questions
 
-1. **Granularity:** does a step point to a whole page, or to a passage within one?
-2. **Rot:** what happens to a trail when the pages it points to change or disappear? Should it cache an excerpt?
-3. **Forking and merging:** if two people extend the same trail, is that a merge or two trails linked to each other?
-4. **Privacy:** a trail reveals the reader more than the pages do. What should the defaults be?
-5. **The hard test:** what does a trail give you that a note full of links doesn't? And why did Memex-style trails never really get built?
+These are tracked in [ideas.md](ideas.md).
 
 ## Related
 
 - **Conversation trails:** an LLM conversation kept as an open, inspectable record. A conversation is a raw source for a trail, and distilling it produces one.
-- **First implementation:** an Obsidian plugin in which a trail is a plain Markdown note. See `docs/design.md`.
+- **First implementation:** an Obsidian plugin in which a trail is a plain Markdown note. See [design.md](design.md).
