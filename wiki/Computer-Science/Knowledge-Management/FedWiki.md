@@ -9,7 +9,7 @@ category:
   - CompSci
   - Tech
 ---
-Federated Wiki (FedWiki) is a decentralized, open-source collaborative knowledge tool created by [Ward Cunningham](wiki/World/People/Ward%20Cunningham.md) in 2011 that lets individual users host their own separate sites and "fork" pages from one another.
+Federated Wiki (FedWiki) is a decentralized, open-source collaborative knowledge tool created by [Ward Cunningham](../../World/People/Ward%20Cunningham.md) in 2011 that lets individual users host their own separate sites and "fork" pages from one another.
 
 ## about
 - How it works

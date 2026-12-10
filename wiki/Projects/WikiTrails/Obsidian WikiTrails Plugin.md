@@ -11,7 +11,7 @@ tags:
 rating: "4"
 bookmark: https://github.com/jaysen/obsidian-wikitrails
 ---
-see the [WikiTrails Idea](../WikiTrails/WikiTrails%20Idea.md)
+see the [WikiTrails Idea](WikiTrails%20Idea.md)
 repo at https://github.com/jaysen/obsidian-wikitrails
 
 # Wiki trails
@@ -93,9 +93,9 @@ npm run lint   # ESLint, with Obsidian's rules
 
 ### A GitHub Action lints every commit.
 
-- Why this exists: [docs/idea.md](docs/idea.md)
-- Design decisions: [docs/design.md](docs/design.md)
-- Parked ideas and open questions: [docs/ideas.md](docs/ideas.md)
-- Plan: [docs/plan.md](docs/plan.md)
-- Releasing, funding URLs and the template's other notes: [docs/Obsidian-template-readme.md](docs/Obsidian-template-readme.md)
+- Why this exists: [docs/idea.md](../../../community/obsidian-wikitrails/docs/idea.md)
+- Design decisions: [docs/design.md](../../../community/obsidian-wikitrails/docs/design.md)
+- Parked ideas and open questions: [docs/ideas.md](../../../community/obsidian-wikitrails/docs/ideas.md)
+- Plan: [docs/plan.md](../../../community/obsidian-wikitrails/docs/plan.md)
+- Releasing, funding URLs and the template's other notes: [docs/Obsidian-template-readme.md](../../../community/obsidian-wikitrails/docs/Obsidian-template-readme.md)
 - Obsidian API: <https://docs.obsidian.md>

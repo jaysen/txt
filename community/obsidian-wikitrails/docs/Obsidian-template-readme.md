@@ -9,7 +9,7 @@ mirror_date: 2026-12-09T18:47:14+02:00
 ---
 # Obsidian Sample Plugin
 
-> Kept for reference: the README from the Obsidian sample plugin template. The project README is [../README.md](../README.md).
+> Kept for reference: the README from the Obsidian sample plugin template. The project README is [../README.md](../../../README.md).
 
 This is a sample plugin for Obsidian (https://obsidian.md).
 

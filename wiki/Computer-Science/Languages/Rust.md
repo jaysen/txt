@@ -40,7 +40,7 @@ You can experiment with Rust directly in your browser using the [Rust Playground
 
 
 ## Learning
-- [[Rust Fundamentals Pluralsight]]
+- [Rust Fundamentals Pluralsight](Rust%20Fundamentals%20Pluralsight.md)
 
 ### Youtube Playlists / Courses
 - [Intro to Rust](https://www.youtube.com/watch?v=EYqceb2AnkU&list=PLJbE2Yu2zumDF6BX6_RdPisRVHgzV02NW)

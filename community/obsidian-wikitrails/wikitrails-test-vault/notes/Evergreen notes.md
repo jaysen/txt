@@ -13,4 +13,4 @@ Andy Matuschak's term for notes written to evolve, accumulate and be linked over
 
 Notes should be atomic, concept-oriented and densely linked. ^core
 
-Related: [[Working with the garage door up]].
+Related: [Working with the garage door up](Working%20with%20the%20garage%20door%20up.md).

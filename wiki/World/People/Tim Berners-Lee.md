@@ -4,4 +4,4 @@ category:
   - Tech
 ---
 - Inventor of the **World Wide Web**
-- [_index](../Projects/Solid-Project/_index.md)
+- [_index](../../Social/_index.md)

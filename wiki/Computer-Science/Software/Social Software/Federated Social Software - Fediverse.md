@@ -12,7 +12,7 @@ Instead of a single company owning and controlling a massive platform like X, Fa
 
 ## How It Works
 
-• Shared Protocols: Different platforms communicate using open web standards, most notably [ActivityPub](wiki/Computer-Science/ActivityPub.md)] (a W3C standard).
+• Shared Protocols: Different platforms communicate using open web standards, most notably [ActivityPub](../../ActivityPub.md)] (a W3C standard).
 • User Handles: Fediverse usernames look similar to email addresses (e.g., @username@servername.com), letting you cross server boundaries.
 • No Central Authority: No single corporation runs the network. Individual servers "instances") are hosted and moderated by separate people, communities, or organisations with their own local rules. If a server misbehaves or hosts spam, other servers can "defederate" (cut off communication) with it.
 
@@ -23,7 +23,7 @@ Different apps focus on different types of media, all while remaining interopera
 • **Image Sharing**: Pixelfed (alternative to Instagram)
 • **Video Sharing**: PeerTube (alternative to YouTube), Loops (alternative to TikTok)
 • **Social News / Discussion**: Lemmy, Mbin (alternatives to Reddit)
-• **Long-form / Blogging**: WordPress (with [ActivityPub](wiki/Computer-Science/ActivityPub.md) plugins), Ghost
+• **Long-form / Blogging**: WordPress (with [ActivityPub](../../ActivityPub.md) plugins), Ghost
 • **Corporate Integration**: Meta's Threads allows public user profiles to connect and share into the broader Fediverse via ActivityPub.
 
 ## Key Benefits

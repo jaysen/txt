@@ -5,7 +5,7 @@ category:
 ---
 
 - [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md)
-- [Hugo](Hugo.md)
+- [Hugo](Tools/Hugo.md)
   - [Pagefind](Tools/Pagefind.md)
 - [ActivityPub](../../Computer-Science/ActivityPub.md)
 - Terminus Db

@@ -8,7 +8,7 @@ That points to a gap in most note tools. Wikis, vaults and the web keep the page
 
 ## A trail is just a note
 
-I'm building an [Obsidian WikiTrails Plugin](wiki/Projects/WikiTrails/Obsidian%20WikiTrails%20Plugin.md), for recording those paths and keeping the trail in view
+I'm building an [Obsidian WikiTrails Plugin](../../wiki/Projects/WikiTrails/Obsidian%20WikiTrails%20Plugin.md), for recording those paths and keeping the trail in view
 
 . A trail is an ordinary Markdown note. Each top-level bullet that starts with a link is a stop, and the writing around the stops says why one led to the next:
 

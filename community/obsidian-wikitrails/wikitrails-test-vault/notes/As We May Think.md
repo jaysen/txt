@@ -13,7 +13,7 @@ Essay by Vannevar Bush, published in *The Atlantic* in July 1945.
 
 ## The Memex
 
-A desk that stores a person's books, records and letters on microfilm, so they can be looked up quickly. See [[Memex]].
+A desk that stores a person's books, records and letters on microfilm, so they can be looked up quickly. See [Memex](Memex.md).
 
 ## Associative trails
 

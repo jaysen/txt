@@ -24,5 +24,5 @@ We gaze down at the bottom-up logic of cities, Google, and even our very own bra
 
 
 ----
-one of :: [Radiolab Podcasts](Radiolab%20Podcasts.md) 
+one of :: [Radiolab Podcasts](../Radiolab%20Podcasts.md) 
 - Rebroadcasted : https://www.radiolab.org/podcast/276577-rebroadcast-emergence

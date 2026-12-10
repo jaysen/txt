@@ -13,7 +13,7 @@ category:
   - Content
   - Science
 ---
-[Lex Fridman Podcast](wiki/Content/Podcasts/Lex%20Fridman%20Podcast.md) Interview with [Joscha Bach](../../../World/People/Joscha%20Bach.md)
+[Lex Fridman Podcast](../Lex%20Fridman%20Podcast.md) Interview with [Joscha Bach](../../../World/People/Joscha%20Bach.md)
 
 ![](https://www.youtube.com/watch?v=rIpUf-Vy2JA)
 ## Log
@@ -21,7 +21,7 @@ Listened first on 2021/08/22
 
 ## Notes
 - We are software running on a ape's brain
-- [Consciousness](wiki/Science/brain/Consciousness.md) control system for attention.
+- [Consciousness](../../../Science/brain/Consciousness.md) control system for attention.
 
 I like this guy. 
 Later in the interview he argues against lex's capitalist bias nicely ??

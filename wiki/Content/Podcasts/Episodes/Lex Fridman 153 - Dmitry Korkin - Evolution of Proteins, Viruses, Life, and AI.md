@@ -12,7 +12,7 @@ category:
   - Content
   - Science
 ---
-[Lex Fridman Podcast](wiki/Content/Podcasts/Lex%20Fridman%20Podcast.md) interview with Dmityr Korkin, on [Proteins](Proteins) [Evolution](wiki/Science/Evolution.md) [AI](AI)
+[Lex Fridman Podcast](../Lex%20Fridman%20Podcast.md) interview with Dmityr Korkin, on [Proteins](Proteins) [Evolution](../../../Science/Evolution.md) [AI](AI)
 Dmitry Korkin is a professor of bioinformatics and computational biology at WPI
 
 ## EPISODE LINKS:

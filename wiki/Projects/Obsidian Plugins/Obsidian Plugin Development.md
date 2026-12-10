@@ -21,7 +21,7 @@ How to develop [Obsidian Community Plugins](https://community.obsidian.md)
 - **`app.workspace`**: leaves, views, active file, layout events.
 - **`app.fileManager`**: rename/delete that keeps links intact, plus `processFrontMatter`.
 - **UI**: `addCommand`, `addRibbonIcon`, `addSettingTab`, `Modal`, `Notice`, `SuggestModal`/`FuzzySuggestModal`, `ItemView` (custom panes), `registerView`.
-- **Editor**: `editorCallback` commands; [CodeMirror](CodeMirror.md) 6 extensions via `registerEditorExtension` for decorations/live preview.
+- **Editor**: `editorCallback` commands; [CodeMirror](../../../community/publictext/wiki/Computer-Science/Software/Obsidian/CodeMirror.md) 6 extensions via `registerEditorExtension` for decorations/live preview.
 - **Markdown**: `registerMarkdownPostProcessor`, `registerMarkdownCodeBlockProcessor` for rendering.
 
 ### Lifecycle and hygiene (where people go wrong)

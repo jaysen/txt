@@ -8,8 +8,8 @@ collections:
 
 ## Consciousness as a running loop: how the argument developed
 
-1. **Starting point: [Michael-Graziano](Michael-Graziano)'s [Attention Schema Theory of Consciousness](wiki/Science/brain/Attention%20Schema%20Theory%20of%20Consciousness.md)
-   - [Consciousness](wiki/Science/brain/Consciousness.md) is a simplified model of our own attention
+1. **Starting point: [Michael-Graziano](Michael-Graziano)'s [Attention Schema Theory of Consciousness](../wiki/Science/brain/Attention%20Schema%20Theory%20of%20Consciousness.md)
+   - [Consciousness](../wiki/Science/brain/Consciousness.md) is a simplified model of our own attention
    - Function: plan and control attention, filter out subconscious processing
    - Evolutionarily plausible, likely emerged early
    - Fits with global workspace ideas

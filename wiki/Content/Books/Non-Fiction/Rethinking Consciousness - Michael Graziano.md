@@ -41,6 +41,6 @@ by [Michael S A Graziano](Michael S A Graziano)
 - rating: 4.5
 
 ## Notes
-- [Consciousness](wiki/Science/brain/Consciousness.md)
+- [Consciousness](../../../Science/brain/Consciousness.md)
 - [Attention Schema Theory of Consciousness](../../../Science/brain/Attention%20Schema%20Theory%20of%20Consciousness.md)
 

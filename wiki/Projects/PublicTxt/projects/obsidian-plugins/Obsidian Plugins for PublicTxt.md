@@ -26,7 +26,7 @@ fork_date: 2026-12-04T20:05:13+02:00
 
 See also [Obsidian Plugins vs PublicTxt project](Obsidian%20Plugins%20vs%20PublicTxt%20project.md).
 
-Developing them: [Obsidian Plugin Development](../../../Obsidian%20Plugins/Obsidian%20Plugin%20Development.md), [CodeMirror](../../../Computer-Science/Software/Obsidian/CodeMirror.md).
+Developing them: [Obsidian Plugin Development](../../../Obsidian%20Plugins/Obsidian%20Plugin%20Development.md), [CodeMirror](../../../../../community/publictext/wiki/Computer-Science/Software/Obsidian/CodeMirror.md).
 
 
 ## Combined Plugin - Planned

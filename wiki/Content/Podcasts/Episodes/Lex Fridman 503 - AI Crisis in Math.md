@@ -14,12 +14,12 @@ bookmark: https://www.youtube.com/watch?v=ZAzWPE9CItg
 Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of other problems. Ankur Moitra is a mathematician at MIT (visiting the Institute for Advanced Study in Princeton) working in theoretical computer science, who can speak to the unique games conjecture, complexity theory and the mathematics of how AI learns. Steven Brunton is a mathematician and fluid dynamics expert at UW, who can speak to Navier-Stokes, turbulence and machine learning for fluid dynamics. Alex Kontorovich is a mathematician at Rutgers specializing in number theory, who can speak to the Riemann hypothesis, Lean and machine-checked proofs.
 
 web: [episode](https://www.youtube.com/watch?v=ZAzWPE9CItg)
-channel: [Lex Fridman Podcast](wiki/Content/Podcasts/Lex%20Fridman%20Podcast.md)
+channel: [Lex Fridman Podcast](../Lex%20Fridman%20Podcast.md)
 
 ## Log
-created: [20261027](blog/2026/20261027.md) - 21:06 
-Started: [20261027](blog/2026/20261027.md)
-Ended: [20261028](blog/2026/20261028.md)
+created: [20261027](../../../../blog/2026/20261027.md) - 21:06 
+Started: [20261027](../../../../blog/2026/20261027.md)
+Ended: [20261028](../../../../blog/2026/20261028.md)
 
 ## Outline: 
 - [0:00](https://www.youtube.com/watch?v=ZAzWPE9CItg) Introduction 

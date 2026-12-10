@@ -29,7 +29,7 @@ But does our understanding of evolution bear this out? Evolution doesn't necessa
   
 If I'm right, this means that the testability of his theory is open to question - that if anyone finds a shift in fundamental values that allows for more blackholes, the whole theory is not necessarily proven wrong. That's more sad than it sounds, because without testability, its just another beautiful idea.  
   
-(UPDATE: in the comments to this blog, someone pointed out that Smolin addresses this in his book, '[The Life of the Cosmos - Lee Smolin](../../The%20Life%20of%20the%20Cosmos%20-%20Lee%20Smolin.md)')  
+(UPDATE: in the comments to this blog, someone pointed out that Smolin addresses this in his book, '[The Life of the Cosmos - Lee Smolin](../../wiki/Content/Books/Non-Fiction/The%20Life%20of%20the%20Cosmos%20-%20Lee%20Smolin.md)')  
   
 ...  
 Something else that might be worth considering is the possibility of other 'reproduction events' that weren't thought of when he wrote this - like maybe the "Brane collisions" that possibly create universes in some of the newer forms of the superstring/m-theory/membrane theories

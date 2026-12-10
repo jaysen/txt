@@ -20,4 +20,4 @@ We have used the name ‘Wu Ming Foundation’ since the very early days of the 
 - [Wu Ming on Wikipedia](https://en.wikipedia.org/wiki/Wu_Ming)
 
 ---
-also see [Luther Blissett](Luther%20Blissett.md), and [Q - Luther Blissett](wiki/Content/Books/Fiction/Q%20-%20Luther%20Blissett.md)
+also see [Luther Blissett](Luther%20Blissett.md), and [Q - Luther Blissett](../../Content/Books/Fiction/Q%20-%20Luther%20Blissett.md)

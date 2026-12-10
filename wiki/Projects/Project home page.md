@@ -31,4 +31,4 @@ Contract work and public software
 
 ----
 ## thinking about ...
-- [SnapCipher](wiki/Projects/SnapCipher.md)
+- [SnapCipher](SnapCipher.md)

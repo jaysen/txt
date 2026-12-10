@@ -8,7 +8,7 @@ mirror_blob: dfe53a8a3b6235b1f717ad5d27e34f42fe7c7f17
 mirror_date: 2026-12-04T23:38:10+02:00
 ---
 ### CM6 = CodeMirror 6
-- The text editor library [Obsidian](Obsidian.md) uses for its **Edit mode** (Source + Live Preview). Replaced CM5 in Obsidian 0.14+.
+- The text editor library [Obsidian](../../../../../../wiki/Computer-Science/Software/Obsidian/Obsidian.md) uses for its **Edit mode** (Source + Live Preview). Replaced CM5 in Obsidian 0.14+.
 - Modular, functional, immutable-state design. Fits your FP leanings.
 - Reading mode is **not** CM6. It’s rendered HTML (use post-processors there).
 

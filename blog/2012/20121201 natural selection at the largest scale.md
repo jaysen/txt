@@ -20,4 +20,4 @@ rating: 3
   
 Evolution / Natural Selection at the largest scale we could possibly ever know about - and the idea might of course be forever non-testable.  
   
-There's an earlier post on this here - [natural selection of universes](../../blog/2006/natural%20selection%20of%20universes.md)
+There's an earlier post on this here - [natural selection of universes](../2006/natural%20selection%20of%20universes.md)

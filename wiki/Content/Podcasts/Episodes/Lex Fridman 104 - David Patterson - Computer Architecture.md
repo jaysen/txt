@@ -14,7 +14,7 @@ category:
 
 
 ## Notes
-- [[RISC-V]] vs [[ARM]] vs [[x86]] 
+- [RISC-V](RISC-V.md) vs [ARM](ARM.md) vs [x86](x86.md) 
     - Simple
     - Optional Expandable instruction set
 - Machine learning benchmarks . MLPerf

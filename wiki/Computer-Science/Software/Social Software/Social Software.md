@@ -13,7 +13,7 @@ is-folder-index: true
 #social-software 
 
 ## Federated Social Software - Fediverse
-- [ActivityPub](../../../Computer-Science/ActivityPub.md) and the #fediverse 
+- [ActivityPub](../../ActivityPub.md) and the #fediverse 
 - [Mastodon](Mastodon.md)
 - [Social Bookmarking - Lemmy](Lemmy.md)
 - PixelFed

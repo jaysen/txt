@@ -11,8 +11,8 @@ mirror_date: 2026-12-09T18:47:14+02:00
 
 Earlier attempts at recorded paths through linked material.
 
-- [[As We May Think]]: Vannevar Bush's Memex and its associative trails (1945).
-- [[Ted Nelson]]: hypertext and [[Transclusion]].
-- [[Federated Wiki]]: pages that carry their fork history between sites.
-- [[Evergreen notes]] and [[Working with the garage door up]]: Andy Matuschak.
-- [[Guided tours]]: walkthroughs in documentation and code editors.
+- [As We May Think](As%20We%20May%20Think.md): Vannevar Bush's Memex and its associative trails (1945).
+- [Ted Nelson](Ted%20Nelson.md): hypertext and [Transclusion](Transclusion.md).
+- [Federated Wiki](Federated%20Wiki.md): pages that carry their fork history between sites.
+- [Evergreen notes](Evergreen%20notes.md) and [Working with the garage door up](Working%20with%20the%20garage%20door%20up.md): Andy Matuschak.
+- [Guided tours](Guided%20tours.md): walkthroughs in documentation and code editors.
