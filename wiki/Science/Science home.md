@@ -1,0 +1,3 @@
+---
+is-folder-index: true
+---

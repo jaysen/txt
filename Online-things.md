@@ -30,7 +30,7 @@ category:
 ## content
 
 - [Podcast listing](wiki/Content/Podcasts/Podcasts.md) (incomplete)
-- [Books Page](wiki/Content/Books/_index.md)
+- [Books Page](wiki/Content/Books/Books%20home.md)
 
 ## contact
 

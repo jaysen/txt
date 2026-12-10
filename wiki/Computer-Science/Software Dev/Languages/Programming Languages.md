@@ -1,3 +1,9 @@
+---
+tags:
+  - lang
+  - compsci
+is-folder-index: true
+---
 - [CSharp](CSharp)
 - [Python](Python.md)
 - [FSharp](FSharp)

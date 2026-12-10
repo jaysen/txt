@@ -13,7 +13,7 @@ From a long finely evolved line, 4 billion years old, like all other living thin
 - [Projects](wiki/Projects/Project%20home%20page.md)
 - [Bio](Jaysen%20Naidoo.md)
 - [Some of my online things](Online-things.md)
-- [Podcasts](wiki/Content/Podcasts/_index.md)
-- [Books page](wiki/Content/Books/_index.md)
+- [Podcasts](wiki/Content/Podcasts/Podcasts.md)
+- [Books page](wiki/Content/Books/Books%20home.md)
 
 Find out more about [PublicTxt](wiki/Projects/PublicTxt/PublicTxt.md), and the [static-to-dynamic site generator](wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md) creating this site automatically from an [Obsidian](wiki/Computer-Science/Software/Obsidian/Obsidian.md) wiki, and publishing it easily using an Obsidian plugin (no host or database required).

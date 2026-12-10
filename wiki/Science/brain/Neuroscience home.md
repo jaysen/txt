@@ -1,10 +1,13 @@
 ---
 category:
   - Science
+tags:
+  - brain
+  - sci
+aliases:
+  - Brain home
+is-folder-index: true
 ---
-# Neuroscience / Brain
-#brain 
-
 - [Neocortex](Neocortex.md)
 	- [Hierarchical Temporal Memory](Hierarchical%20Temporal%20Memory.md)
 	- [Sparsely Distributed Representations](Sparsely%20Distributed%20Representations.md)

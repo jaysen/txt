@@ -1,4 +1,10 @@
-# Social and Political home page
+---
+is-folder-index: true
+tags:
+  - "#social"
+  - "#political"
+---
+
 
 Nothing much here yet - migration in progress
 
@@ -9,6 +15,5 @@ Nothing much here yet - migration in progress
 - [20260504-economic-democracy-vs-capitalism](../../posts/20260504-economic-democracy-vs-capitalism.md)
 - [20250612-Gaza-and-how-the-west-was-won](../../blog/2025/20250612-Gaza-and-how-the-west-was-won.md)
 
-#social 
 
 ---

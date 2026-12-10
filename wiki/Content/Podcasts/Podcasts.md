@@ -7,9 +7,9 @@ tags:
   - podcast
 aliases:
   - Podcast
+  - Podcast home
+is-folder-index: true
 ---
-# Podcasts listing
-#podcast 
 
 ## Podcast Channels:
 
