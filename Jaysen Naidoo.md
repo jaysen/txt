@@ -17,7 +17,7 @@ Spends time on and thinking about:
 - [free-Software](wiki/Computer-Science/Free-Software.md), free-culture and info-politics; 
 - [Social Software](wiki/Computer-Science/Software/Social%20Software/Social%20Software.md) and public information infrastructure;
 - the human project and the political
-- armchair [Science home](wiki/Science/Science%20home.md) - [evolution](wiki/Science/Evolution.md); life; [neuroscience](wiki/Science/brain/Neuroscience%20home.md); [Cosmology home](wiki/Science/cosmology/Cosmology%20home.md); [physics](wiki/Science/Physics.md); [complexity](wiki/Science/Complexity.md).
+- armchair [Science home](wiki/Science/Science%20home.md) - [evolution](wiki/Science/Evolution.md); life; [neuroscience](wiki/Science/brain/Neuroscience%20home.md); [Cosmology home](wiki/Science/cosmology/Cosmology%20home.md); [physics](wiki/Science/Physics.md); [complexity](wiki/Science/Complexity%20Science.md).
 - new-work and worker owned co-ops;
 - [Chess](wiki/World/Games/Chess.md)
 - [Go game](Go%20game)

@@ -39,7 +39,7 @@ Ended: [20261028](../../../../blog/2026/20261028.md)
 - [3:17:45](https://www.youtube.com/watch?v=ZAzWPE9CItg&t=11865s) - Advice for young people
 
 ## Notes
-- [Riemann hypothesis](Riemann%20hypothesis), [Riemann Zeta function](Riemann%20Zeta%20function)
+- [Riemann hypothesis](../../../Math/Riemann%20hypothesis.md), [Riemann Zeta function](Riemann%20Zeta%20function)
 - Zone of Proximal Development
 	- Lev Vygotsky's term for the gap between what a learner can do alone and _with guidance_ in [Learning with AI](../../../Computer-Science/AI/Learning%20with%20AI.md)
 
