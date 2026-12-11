@@ -11,13 +11,12 @@ status: done
 channel: "[[Lex Fridman Podcast]]"
 bookmark: https://www.youtube.com/watch?v=ZAzWPE9CItg
 ---
-Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of other problems. Ankur Moitra is a mathematician at MIT (visiting the Institute for Advanced Study in Princeton) working in theoretical computer science, who can speak to the unique games conjecture, complexity theory and the mathematics of how AI learns. Steven Brunton is a mathematician and fluid dynamics expert at UW, who can speak to Navier-Stokes, turbulence and machine learning for fluid dynamics. Alex Kontorovich is a mathematician at Rutgers specializing in number theory, who can speak to the Riemann hypothesis, Lean and machine-checked proofs.
+Ankur Moitra, Steven Brunton and Alex Kontorovich are three mathematicians who can speak to this incredible moment in the history of mathematics, when AI solved some of its hardest problems: Navier-Stokes, the quasi-Riemann hypothesis, the unique games conjecture and hundreds of other problems. Ankur Moitra is a mathematician at MIT (visiting the Institute for Advanced Study in Princeton) working in theoretical computer science, who can speak to the unique games conjecture, complexity theory and the mathematics of how AI learns. Steven Brunton is a mathematician and fluid dynamics expert at UW, who can speak to Navier-Stokes, turbulence and machine learning for fluid dynamics. Alex Kontorovich is a mathematician at Rutgers specializing in number theory, who can speak to the [Riemann hypothesis](../../../Math/Riemann%20hypothesis.md), [Lean language](../../../Computer-Science/Software%20Dev/Languages/Lean%20language.md) and machine-checked proofs.
 
 web: [episode](https://www.youtube.com/watch?v=ZAzWPE9CItg)
 channel: [Lex Fridman Podcast](../Lex%20Fridman%20Podcast.md)
 
 ## Log
-created: [20261027](../../../../blog/2026/20261027.md) - 21:06 
 Started: [20261027](../../../../blog/2026/20261027.md)
 Ended: [20261028](../../../../blog/2026/20261028.md)
 
@@ -39,6 +38,7 @@ Ended: [20261028](../../../../blog/2026/20261028.md)
 - [3:17:45](https://www.youtube.com/watch?v=ZAzWPE9CItg&t=11865s) - Advice for young people
 
 ## Notes
+- [AI and Maths](../../../Computer-Science/AI/AI%20and%20Maths.md)
 - [Riemann hypothesis](../../../Math/Riemann%20hypothesis.md), [Riemann Zeta function](Riemann%20Zeta%20function)
 - Zone of Proximal Development
 	- Lev Vygotsky's term for the gap between what a learner can do alone and _with guidance_ in [Learning with AI](../../../Computer-Science/AI/Learning%20with%20AI.md)
