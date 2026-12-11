@@ -21,9 +21,9 @@ fork_date: 2026-12-04T23:28:53+02:00
 ## [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 
 ### Features
-- [ ] Back-links feature
 - [ ] [Subscribe to Tags via RSS](projects/PublicTxt-Pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
+- [x] Back-links feature
 - [x] [PublicTxt-Pages Community Facets](PublicTxt-Pages%20Community%20Facets.md)
 - [x] [PublicTxt Content Licensing](PublicTxt%20Content%20Licensing.md) - add License to footer
 - [x] Sticky Tag
