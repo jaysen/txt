@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-pages/docs/user/site.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 363569435fee412bbcf3b56aa128a21e71a19f82
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: 374a08bb24535c2445281451c4d400c303b055fd
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # The published site
 
@@ -118,18 +118,22 @@ Right column, top: **this page's details** —
 - collections, created and updated dates, categories, rating stars, tags
 - the bookmark link, if any; "Posted on" links to where it was cross-posted
 - for a [mirror or a fork](writing.md#follows-and-forks), its source and a link to the original
+- how many pages link here, a jump to **Links to this page** below
 
 Below that, **where it sits**:
 
 - **Timeline** — the page's section, by date, with titles; its year and month open, the
   page marked; year and month labels link to the list at that date. Pages in
   [`timelineCollections`](configuration.md#timeline-and-folder-tree) (default `blog`,
-  `posts`) share one timeline, with a chip per collection — and per `timelineTags` tag —
-  to narrow it.
+  `posts`) share one timeline, with a chip per collection to narrow it.
 - **Folder tree** — for tree sections (default `wiki`, `community`): folders then pages, A→Z, open
   along the page's path. Reference material is read by place, not date.
 
 Root-level pages get neither.
+
+At the foot of the page, above the footer: **Links to this page** — every page on the site that
+links to or embeds this one with a `.md` link, by title, with a count; click its heading
+to fold it away. Section pages don't show it.
 
 Footer: your content licence, if set ([`params.license`](configuration.md)) — on a
 mirror, its source's; **Improve

@@ -3,9 +3,9 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: docs/features/timeline-sidebar.md
 mirror_branch: main
-mirror_commit: 832593ce870ce0f05b31d0152ab0f0649e3f793d
-mirror_blob: 75f32b61d654e06000ab872255f44a55ff0ce98b
-mirror_date: 2026-12-09T18:47:14+02:00
+mirror_commit: a7d2e173b1fbadbb1939dfe30b5e770b268f9372
+mirror_blob: f22d91a47ae825ef4a96f878a243ebd685ed8e77
+mirror_date: 2026-12-12T14:01:39+02:00
 ---
 # Timeline sidebar
 
@@ -23,7 +23,7 @@ Top row:
 |---|---|
 | Trail dropdown | Picks the active trail from the active trail, the open note (if it's a trail) and the trails through the open note |
 | `3/7` | Current node and node count. On a context-note it shows the jump: `3→4/7`, `→1/7` in the intro, `7→/7` in the outro. `–/7` before the walk starts |
-| Aa | **Display**: the timeline style (Rail or Cards), Focus on or off (on by default; steps grow the closer they are to the current one), then Small, Medium or Large for nodes, node-context and context-notes. Each size is the same in every group (13, 15 or 18px) |
+| Aa | **Display**: the timeline style (Rail or Cards), Focus on or off (on by default; steps grow the closer they are to the current one), then Small, Medium or Large for nodes, node-context and context-notes. Each size is the same in every group (13, 15 or 18px). Saved as plugin settings (`src/settings.ts`), so they outlast the sidebar tab |
 
 Nav toolbar, below it:
 
@@ -53,7 +53,7 @@ The trail body in order, on a vertical rail.
 - **`>`** on a block shows its nested bullets, or the rest of a long line. Context-notes get it when they have nested bullets or are longer than 60 characters.
 - **Headings** are shown at their heading size, with the rail running through. The collapse chevron sits on the rail. A collapsed heading shows how many nodes it hides.
 - **Links inside context** open like links in a note, and show a page preview on hover. Nodes show a preview too.
-- **Scrolling** follows the walk: each move scrolls the current step into view. Re-renders after edits keep the scroll position.
+- **Scrolling** follows the walk: each move scrolls the current step into view, with room around it (`scroll-margin-block` on `.wt-row.is-current` in `styles.css`) so its neighbours show. It places the step again once the rows' Markdown has rendered, since that grows them. Re-renders after edits keep the scroll position.
 
 ## Other trails through this note
 

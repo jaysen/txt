@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/fork.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 6677b5714a8ab3ebde5e3b64e0adb83432ceb721
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: c6ab687c3646651d106705cb6357245a30817cdc
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Fork
 
@@ -108,6 +108,6 @@ user's: Compare, overwrite and write alongside don't touch them, and nothing tra
 
 ## Code
 
-Pure: `src/fork/destination.ts`, `fork.ts`, `src/copy/copy.ts`, `attachments.ts`, `src/sources/fork-meta.ts`,
-`src/check/selection.ts`. Vault: `src/fork/run.ts`, `attachments-run.ts`, `command.ts`, `src/copy/run.ts`,
-`src/sources/forks.ts`. UI: `src/ui/fork-modal.ts`, `fork-preview.ts`, `folder-suggest.ts`.
+Pure: `src/core/fork/destination.ts`, `fork.ts`, `src/core/copy/copy.ts`, `attachments.ts`, `src/core/sources/fork-meta.ts`,
+`src/core/check/selection.ts`. Vault: `src/vault/fork/fork.ts`, `attachments.ts`, `src/vault/copy/copy.ts`,
+`src/vault/sources/forks.ts`. UI: `src/ui/fork-modal.ts`, `fork-preview.ts`, `folder-suggest.ts`, `pick-source.ts` (commands).

@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/lists.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 185c92980c81cc7f4ac5457c469efcf2960c72f3
-mirror_date: 2026-12-04T21:04:05+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: b34d46ec0c7aafa7510cf314a899da0dee414386
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Mirror and fork lists
 
@@ -42,4 +42,4 @@ settings.
 
 ## Code
 
-Pure: `src/fork/fork-list.ts`. Vault: `src/fork/fork-lists.ts`.
+Pure: `src/core/fork/fork-list.ts`. Vault: `src/vault/fork/fork-lists.ts`.

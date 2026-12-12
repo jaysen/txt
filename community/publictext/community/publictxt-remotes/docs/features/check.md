@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/check.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 5656fb52a66bd6e54583b6134761ab8bdd9e1c72
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: 4df9d2cf9ef7aff347ad9aed74a19f70c347e8cf
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Check
 
@@ -114,6 +114,6 @@ lists, persist like open folders, and don't count files a later check doesn't li
 
 ## Code
 
-Pure: `src/check/check.ts`, `file-tree.ts`, `selection.ts`, `filter.ts`. Vault: `src/check/run.ts`. UI:
+Pure: `src/core/check/check.ts`, `file-tree.ts`, `selection.ts`, `filter.ts`. Vault: `src/vault/check/check.ts`. UI:
 `src/ui/check-view.ts`, `check-source.ts`, `file-rows.ts`, `source-ui.ts`, `check-actions.ts`,
 `fork-change.ts`, `tree.ts`, `filter-panel.ts`. Preview: [preview.md](preview.md).

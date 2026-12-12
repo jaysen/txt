@@ -9,9 +9,9 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: wikitrails-test-vault/trails/How wiki trails came together.md
 mirror_branch: main
-mirror_commit: 832593ce870ce0f05b31d0152ab0f0649e3f793d
-mirror_blob: d57795d3ab294644273935d07c01bb91ddfadb48
-mirror_date: 2026-12-09T18:47:14+02:00
+mirror_commit: a7d2e173b1fbadbb1939dfe30b5e770b268f9372
+mirror_blob: f5291fafb2e1203d5e9fb0d5bb36c766ab87ab3a
+mirror_date: 2026-12-12T14:01:39+02:00
 ---
 - How the wiki trails idea came together, from a lost chat log to a plugin.
 	- the chat log is in the [Claude](Claude.md) chat history
@@ -31,6 +31,7 @@ mirror_date: 2026-12-09T18:47:14+02:00
 	- pages hold conclusions, trails hold the reasoning between them.
 	- The "publish the process" angle is from [Working with the garage door up](../notes/Working%20with%20the%20garage%20door%20up.md).
 - [Obsidian WikiTrails Plugin](../../../../wiki/Projects/WikiTrails/Obsidian%20WikiTrails%20Plugin.md) The smallest thing that works: a trail is a note, and the plugin reads it from the metadata cache.
+- test image attachment![[screenshot1.png]]
 - [WikiTrails Example](WikiTrails%20Example.md) - testing a trail with many nodes. They are themselves useful trails through this project's design space.
 - what comes next:
 	- test the examples without a plugin

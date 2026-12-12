@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/git.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 24391d43766f85f53898f47fdf7745b0ea16c8d2
-mirror_date: 2026-12-04T21:04:05+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: 73e3da73befeac3feab927ff8a994c76ad3b367d
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Git host
 
@@ -58,5 +58,5 @@ the remote for each missing object, one at a time.
 
 ## Code
 
-Pure: `src/remote/host.ts`, `git.ts`, `cat-file.ts`, `clone-files.ts`, `fetch-from.ts`. Node: `src/remote/git-process.ts`. Wiring:
-`src/remote/vault-host.ts`.
+Pure: `src/core/remote/host.ts`, `git.ts`, `cat-file.ts`, `clone-files.ts`, `fetch-from.ts`. Node: `src/vault/remote/git-process.ts`. Wiring:
+`src/vault/remote/vault-host.ts`.

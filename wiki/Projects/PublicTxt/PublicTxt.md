@@ -8,11 +8,11 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/PublicTxt.md
 fork_branch: main
-fork_commit: bf3011369190fb6ddae2a17ad94ad8349fe52a46
-fork_blob: 8b933e0c2b6a149eecc6b0df6c3b414fe0c1a37f
-fork_date: 2026-12-08T11:25:13+02:00
+fork_commit: cc9552d262da71b827aba806c6ba24a251174d16
+fork_blob: 5af4f11687bbe177775d4e87c01c372935cdce30
+fork_date: 2026-12-12T14:04:16+02:00
 ---
-# PublicTxt overview
+# Overview
 
 is an experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. By using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without a centralised platform or paid infrastructure.
 

@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/fork-update.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: d132bf2c7bbdeb072d26852f1c77e447e6e846b2
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: e9e1fc52a7737a7e6cf5dd58a6407fe35bc57bc7
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Fork update
 
@@ -61,5 +61,5 @@ left and what failed (sticky if any). The updated notes' links are converted.
 
 ## Code
 
-Pure: `src/fork/update.ts`; `isSettled()`, `latestFirst()` in `src/check/check.ts`; `selectedForks()` in `src/check/selection.ts`. Vault:
-`src/fork/update-run.ts` (the actions), `src/fork/compare-run.ts` (the command); **Compare** from the check view is `compareChange()` in `src/compare/run.ts`.
+Pure: `src/core/fork/update.ts`; `isSettled()`, `latestFirst()` in `src/core/check/check.ts`; `selectedForks()` in `src/core/check/selection.ts`. Vault:
+`src/vault/fork/update.ts` (the actions), `src/vault/fork/compare.ts` (the command); **Compare** from the check view is `compareChange()` in `src/vault/compare/compare.ts`.

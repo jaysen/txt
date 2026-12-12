@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/tags.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 174cadb6c4ea4df6c11eadf3db002726d5cdd842
-mirror_date: 2026-12-04T21:04:05+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: ae543b45b1c88d82569cd168cee7294bd522a22c
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Tags
 
@@ -138,7 +138,7 @@ Not planned. What the design leaves open:
 
 ## Code
 
-Pure: `src/tags/tags.ts` (text → tags), `filter.ts`, `tag-index.ts` (the file), `tag-indexes.ts`
+Pure: `src/core/tags/tags.ts` (text → tags), `filter.ts`, `tag-index.ts` (the file), `tag-indexes.ts`
 (getting and saving), `follow.ts` (matching changes), `combo.ts` (`follow_tags` lines),
-`src/remote/clone-files.ts`, `cat-file.ts`. Vault: `src/tags/run.ts`. UI:
+`src/core/remote/clone-files.ts`, `cat-file.ts`. Vault: `src/vault/tags/tags.ts`. UI:
 `src/ui/filter-panel.ts`, `keep-focus.ts`.

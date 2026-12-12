@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/sources.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: a7c8256dd9d7a210905f6fad981d601abb25e4dc
-mirror_date: 2026-12-04T21:04:05+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: f561e89244fc093690627ef5d9b9b060190ea398
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Sources and data
 
@@ -22,10 +22,11 @@ mirror_date: 2026-12-04T21:04:05+02:00
 | `gitPath` | `git` | The git executable, for when Obsidian lacks the shell's PATH (macOS from Finder) |
 | `localPaths` | `{}` | Remote name → absolute folder: a local source's, or a hosted source's local copy. Never in a note |
 | `checkFrom` | `{}` | Remote name → `local` / `remote` for a hosted source with a local copy. Absent: `local`. Kept only for names in `localPaths` |
+| `diffLayout` | `inline` | How the Upstream view lays out **Changes**: `inline` or `split` (**Side by side**), as last chosen there |
 | `state` | `{}` | Source key → cache (below) |
 
 `normalizeData()` turns anything loaded into valid data. A folder, here or a follow note's `folder`,
-must be a vault folder (`vaultFolderInput()`, `src/util/validate.ts`): no empty, `.` or `..` part and
+must be a vault folder (`vaultFolderInput()`, `src/core/validate.ts`): no empty, `.` or `..` part and
 no backslash, so nothing goes outside the vault. One that isn't takes the default.
 
 ### State
@@ -100,5 +101,5 @@ lists are one path per line, **Followed tags** one combo per line; **Mirror list
 
 ## Code
 
-Pure: `src/sources/schema.ts`, `repo-url.ts`, `follow-note.ts`, `edit.ts`. Vault:
-`src/sources/follows.ts`, `src/settings.ts`, `src/ui/source-modal.ts`.
+Pure: `src/settings.ts`, `src/core/sources/repo-url.ts`, `follow-note.ts`, `edit.ts`. Vault:
+`src/vault/sources/follows.ts`. UI: `src/ui/settings-tab.ts`, `source-modal.ts`.

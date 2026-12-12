@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/mirror.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: f72d569ceaaca1c55fa2c513b9704b7d7e5d6130
-mirror_date: 2026-12-04T21:04:05+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: a5dcb22af519ba06c56c26984d56e4a161bcb22f
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Mirror
 
@@ -101,6 +101,6 @@ listed until removed or forked.
 
 ## Code
 
-Pure: `src/mirror/mirror.ts`, `update.ts`, `src/copy/copy.ts`, `edited.ts`, `attachments.ts`,
-`src/sources/fork-meta.ts`. Vault: `src/mirror/run.ts`, `update-run.ts`, `attachments-run.ts`,
-`src/copy/run.ts`, `src/sources/forks.ts`.
+Pure: `src/core/mirror/mirror.ts`, `update.ts`, `src/core/copy/copy.ts`, `edited.ts`, `attachments.ts`,
+`src/core/sources/fork-meta.ts`. Vault: `src/vault/mirror/mirror.ts`, `update.ts`, `attachments.ts`,
+`src/vault/copy/copy.ts`, `src/vault/sources/forks.ts`.

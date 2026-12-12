@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-pages/docs/user/configuration.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: c37980b0eef94389148323d901ada2caa7de57df
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: f34cc7323f23b1ad3e7f30cf9147bdf205fc285f
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Configuration
 
@@ -150,10 +150,6 @@ logs, or a **folder tree** for reference material. See [The published site](site
   # Other pages get their own section's timeline. [] = every page its section's.
   timelineCollections = ["blog", "posts"]
 
-  # Tags given a chip on that shared timeline (include/exclude) — e.g. journal
-  # entries among blog posts. [] = none.
-  timelineTags = ["journal"]
-
   # Sections whose pages show a folder tree instead of the timeline.
   treeSections = ["wiki", "community"]
 ```
@@ -282,7 +278,6 @@ title = "Jo's notes"
   favicon = "media/icon.png"
   sectionOrder = ["blog", "wiki", "bookmarks", "notes"]
   timelineCollections = ["blog"]
-  timelineTags = []
   treeSections = ["wiki", "community"]
   excludeFolders = ["settings/Templates"]
   skipFiles = ["CNAME", ".gitignore", "README.md"]

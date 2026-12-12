@@ -10,9 +10,9 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: 579a83a1d334ab72bb244f58512a12d7da55c695
-fork_blob: 4ed4042d14f301d08565ff7494f62fd02b432109
-fork_date: 2026-12-04T23:28:53+02:00
+fork_commit: 10771d11685ca7a9ed8c418de5e3b93e6e37ff74
+fork_blob: cf795d52a810805f4b07a60b12b8863f8afd6462
+fork_date: 2026-12-12T14:11:39+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -30,6 +30,7 @@ fork_date: 2026-12-04T23:28:53+02:00
 
 ----
 ## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
+- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
 - Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
 	- can reuse UI in facets for Remote Check view (possibly)
 

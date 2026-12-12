@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-pages/docs/SPEC.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: c6f3af27ec68833ad6032b93cf4b2795736f0a18
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: 7c8c0262b7bf9c9d535bc6327353f053065c349d
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Spec
 
@@ -28,12 +28,12 @@ Items marked **(TBD)** are not built.
     - Blog view: timeline-like, toggling collections (a page's shared timeline already does this for `timelineCollections`).
     - Bookmarks view.
     - Wiki view: a right-column panel of categories, beside the folder tree.
-    - Panels per section, not one view each: a section lists its right-column panels in order (e.g. `panels: [tree, timeline]`), cascading from its `_index.md`. `timelineCollections`/`timelineTags` and `treeSections` would fold into it.
+    - Panels per section, not one view each: a section lists its right-column panels in order (e.g. `panels: [tree, timeline]`), cascading from its `_index.md`. `timelineCollections` and `treeSections` would fold into it.
     - Non-log timelines (wiki, notes) may want `updated`, not `created`, as their date.
 - Layout: left sidebar, content, right sidebar, centred beyond a max width. Header ☰ toggles the left sidebar. One column on phones. Works without JS.
 - Left sidebar: sections, categories, tag cloud.
 - Right sidebar — context for what's shown
-  - Page meta (collections, dates, categories, tags), then a timeline of the page's neighbours with the page marked. Scope: pages of `timelineCollections` (default blog, posts) share one, with collection chips and `timelineTags` chips to narrow it; other pages get their section's; root-level pages none.
+  - Page meta (collections, dates, categories, tags), then a timeline of the page's neighbours with the page marked. Scope: pages of `timelineCollections` (default blog, posts) share one, with collection chips to narrow it; other pages get their section's; root-level pages none.
   - Pages of `treeSections` get their section's folder tree instead — folders only, so a page filed elsewhere with `collections: wiki` isn't in it.
   - On browse lists and search: the filters, then (lists) a timeline.
   - Author (TBD) — carried in front matter, rendered nowhere.
@@ -89,6 +89,7 @@ Items marked **(TBD)** are not built.
   - `params.excludeFolders` leaves whole folders out, likewise hidden not private. Links into them dangle.
   - `![alt](youtube-url)` embeds the video; `![alt](file.mp3)` (and other common audio) a player.
   - Relative media must sit beside the note or in a top-level media folder; otherwise it's left as written, with a build warning.
+  - Backlinks: at the foot of a page's content (not a section's), a foldable "Links to this page" lists the pages whose `.md` links or embeds reach it, by title. Built at sync (`linked_from:`); kept out of its search text. Wikilinks don't count until they're converted (TBD).
   - `![](page.md)` on its own line embeds that page, one level deep; inline it's a link. `#heading` section embeds (TBD).
   - A ` ```dataview ` block `LIST FROM #tag` (optional `LIMIT n`) embeds that tag's pages. Other Dataview queries stay code; multiple tags, `WHERE`, `SORT` (TBD).
 - Date properties: convert YYYYMMDD to the required format (TBD).
@@ -164,7 +165,7 @@ All front matter optional; sync derives the rest.
 | `fork_remote`, `fork_repo`, `fork_path`, `fork_branch`, `fork_commit`, `fork_blob` | Fork provenance (PublicTxt spec §5.2) | Make a page a fork: its source, source rating and link to the original |
 | `mirror_remote`, `mirror_repo`, `mirror_path`, `mirror_branch`, `mirror_commit`, `mirror_blob` | Mirror provenance (PublicTxt spec §5.5) | Make a page a mirror, unless it is a fork: the same, shown as "From" |
 | `url`, `local`, `rating`, `folder`, `branch` in `follows/` | A follow (PublicTxt spec §3.2; `folder` is the remotes plugin's mirror folder) | `url` is written out as `follow_url`, canonical: Hugo reads `url` as the page's address |
-| `source_name`, `source_rating`, `source_follow`, `source_original`, `source_kind`, `follow_name`, `follow_url`, `in_community` | A fork's or a mirror's source (`source_kind: mirror` on a mirror); a follow's repo; a page in the community folder | Written by sync; dropped if authored |
+| `source_name`, `source_rating`, `source_follow`, `source_original`, `source_kind`, `follow_name`, `follow_url`, `in_community`, `linked_from` | A fork's or a mirror's source (`source_kind: mirror` on a mirror); a follow's repo; a page in the community folder; the pages linking to it | Written by sync; dropped if authored |
 | `source_path`           | Path in the source repo    | Written by sync; with `params.editURL`, drives the footer "Edit this page" link |
 
 Other keys pass through unchanged. `hugo.toml` maps `created` → `.Date`, `updated` → `.Lastmod`.
@@ -180,7 +181,7 @@ Per-site settings: `HUGO_*` env vars in the workflow, or the content repo's `set
 - `[[wikilink]]` conversion at sync — a repo in hand where legacy wikilinks bite.
 - `author` / `source_repo` filters — carried already, but one value per site, so the facets would hide; multi-repo or multi-author content. (`source_repo` is where a page is published from; where its text came from is its source, above.)
 - Multi-repo fan-in — aggregation is upstream PublicTxt's job; needs a defined aggregate content model.
-- Backlinks ("Linked from") — link graph is cheap at sync; keep edges out of the list index (per-page fetch), a count in it.
+- A backlink count in the list index (a "most linked" sort) — backlinks themselves are built; no consumer for the count yet.
 - Link weights, trust tiers beyond this author's own rating of a follow (the source rating) — no data source yet.
 - Related pages by tag co-occurrence — the site index already holds the data.
 - Remove Category Sidebar, linking to search until we have Category Pages

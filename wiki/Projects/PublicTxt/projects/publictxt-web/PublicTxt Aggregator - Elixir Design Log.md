@@ -10,9 +10,9 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/projects/publictxt-web/PublicTxt Aggregator - Elixir Design Log.md
 fork_branch: main
-fork_commit: 2410ce9813f3902351b2cd4434e6b842315ad181
-fork_blob: e91da883d0febadb3f772a291d67aabbc8d39937
-fork_date: 2026-12-04T20:17:07+02:00
+fork_commit: cc9552d262da71b827aba806c6ba24a251174d16
+fork_blob: b99c48f1cb3cb7dc10b87a1e0d157771e7f07a1e
+fork_date: 2026-12-12T14:05:18+02:00
 ---
 # PublicTxt Aggregator - Elixir Design Log
 ## Context

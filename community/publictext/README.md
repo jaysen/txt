@@ -3,13 +3,13 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: README.md
 mirror_branch: main
-mirror_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-mirror_blob: 8f3eb4a85834f52c083a01f369173b0106c3cf2b
-mirror_date: 2026-11-30T23:33:27+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: 5d5d35aaa9a9626b6fe3a17969e39506e1bd6ea2
+mirror_date: 2026-12-12T14:02:47+02:00
 ---
 # PublicTxt
 
-PublicTxt is an experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. Using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without relying on centralized platforms or paid infrastructure.
+An experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. Using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without relying on centralized platforms or paid infrastructure.
 
 At its core is a **format specification**: plaintext conventions that any tool can read and write. Tools built on it sync your repository, follow and aggregate other people's repositories, and publish everything to the web as a static site.
 
@@ -24,13 +24,13 @@ v1 success looks like:
 ## How it works
 
 - **Plain text.** Markdown with YAML front matter and inline `#tags`, compatible with Obsidian Properties.
-- **Zero-cost storage and hosting** — free Git hosting for storage, distribution and static sites.
-- **Static website generation** — [PublicTxt Pages](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md): push and you're live, with full-text search and facets. See [Publishing](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/Publishing.md).
-- **Selective aggregation** — pull chosen content from other repositories into a local aggregate. In progress: [Obsidian PublicTxt Remotes](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) follows repos and forks their pages.
+- **Zero-cost storage and hosting** - free Git hosting for storage, distribution and static sites.
+- **Static website generation** - [PublicTxt Pages](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md): push and you're live, with full-text search and facets. See [Publishing](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/Publishing.md).
+- **Selective aggregation** - pull chosen content from other repositories into a local aggregate. 
 	- **Follow, then filter.** You follow whole repositories and filter when reading.
 	- **Mirror** the pages you want at hand into `community/`
 	- **Fork with provenance.** A page copied from another repo records where it came from in its own front matter, so you can see when the source changes.
-- **Obsidian compatible** — a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian PublicTxt Remotes Plugin](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) handles aggregation from other wikis
+- **Obsidian compatible** - a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian PublicTxt Remotes Plugin](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)  handles aggregation from other wikis
 
 ## Status
 
@@ -85,14 +85,6 @@ see [publictxt/obsidian-publictxt-facets GitHub repo](https://github.com/publict
 
 see [publictxt/obsidian-publictxt-remotes GitHub repo](https://github.com/publictxt/obsidian-publictxt-remotes)
 
-### WikiTool
-
-[WikiTool](../../wiki/Projects/PublicTxt/projects/WikiTool.md): multiplatform .NET tool for handling multiple wikis.
-
-- Converts between wiki formats and syntaxes, including Obsidian ↔ md-wiki.
-- Copies between wikis by search, tag expressions (`tag1 + tag2 - tag3`) and attributes.
-
-see [jaysen/WikiTool GitHub repo](https://github.com/jaysen/WikiTool)
 
 ### PublicTxt.net
 

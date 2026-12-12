@@ -3,9 +3,9 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: docs/features/development.md
 mirror_branch: main
-mirror_commit: 832593ce870ce0f05b31d0152ab0f0649e3f793d
-mirror_blob: 0b6a52432350abe7832d29fd6b4d1caeea0957e3
-mirror_date: 2026-12-09T18:47:14+02:00
+mirror_commit: a7d2e173b1fbadbb1939dfe30b5e770b268f9372
+mirror_blob: 379b457e097decbd28cc348f20168cd8f37fcd3a
+mirror_date: 2026-12-12T14:01:39+02:00
 ---
 # Development
 
@@ -31,7 +31,9 @@ Edit the vault freely: the tests don't read it.
 
 ## Tests
 
-The tests in `src/trail/` run without Obsidian:
+Each test sits next to the code it tests, as `name.test.ts` beside `name.ts`. Helpers the tests share (fakes, loaders, fixtures) go in a `testing/` folder; it holds no tests. Tests run without Obsidian, so they cover pure code: `src/trail/` and `src/settings.ts`.
+
+The trail tests use:
 
 - **`testing/fake-cache.ts`** builds a `CachedMetadata` from the small subset of Markdown the fixtures use. It follows Obsidian's shapes, including the `parent` quirk described in [trail-model.md](trail-model.md), but it is not Obsidian's parser. A difference from the real cache shows up in the vault, not in the tests.
 - **`testing/fixtures/`** holds frozen copies of the three test-vault trails as first written. `testing/test-vault.ts` loads them and resolves links against a fixed list of the vault's notes.

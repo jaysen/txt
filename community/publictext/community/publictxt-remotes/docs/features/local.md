@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/local.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 59161063aa1f96b1b4ddc96daa0857a36d25c086
-mirror_date: 2026-12-04T21:04:05+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: e028321e7f141f87102a4812326120023dac4347
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Local sources and local copies
 
@@ -76,4 +76,4 @@ fetches from.
 
 ## Code
 
-Pure: `src/remote/local-repo.ts`, `snapshot.ts`, `fetch-from.ts`. Vault: `src/snapshot/run.ts`.
+Pure: `src/core/remote/local-repo.ts`, `snapshot.ts`, `fetch-from.ts`. Vault: `src/vault/snapshot/snapshot.ts`.

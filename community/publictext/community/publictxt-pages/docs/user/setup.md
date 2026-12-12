@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-pages/docs/user/setup.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 40f6097440ffb3bd38f3c204d963bb802de371d0
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: 89f39805899bbad5a84702e668521c5e38598f22
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Setup
 

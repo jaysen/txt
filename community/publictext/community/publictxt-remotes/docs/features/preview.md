@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/preview.md
 mirror_branch: main
-mirror_commit: 3373f2714ea05bde88b779172d8b2ae9298a2fad
-mirror_blob: 559ecab117486bafb527c41e43a01a4023562ba8
-mirror_date: 2026-12-04T23:36:52+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: f4b9994aae4e75d4ab1b2a1eed6cfb8f65601f51
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Preview
 
@@ -106,5 +106,5 @@ fetched whole: its size isn't known before.
 
 ## Code
 
-Pure: `src/preview/preview.ts`, `src/copy/safe.ts` (shared with copying). Vault: `src/preview/run.ts`. UI: `src/ui/preview-view.ts` on `src/ui/file-view.ts` (shared with the Upstream view), the
-row link in `src/ui/file-rows.ts`. Command: `src/fork/command.ts`.
+Pure: `src/core/preview/preview.ts`, `src/core/copy/safe.ts` (shared with copying). Vault: `src/vault/preview/preview.ts`. UI: `src/ui/preview-view.ts` on `src/ui/file-view.ts` (shared with the Upstream view), the
+row link in `src/ui/file-rows.ts`. Command: `src/ui/pick-source.ts`.

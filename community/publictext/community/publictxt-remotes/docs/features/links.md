@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/links.md
 mirror_branch: main
-mirror_commit: 3373f2714ea05bde88b779172d8b2ae9298a2fad
-mirror_blob: e6c69e318a5689bd601bce5df77dfbb647bb2475
-mirror_date: 2026-12-04T23:36:52+02:00
+mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
+mirror_blob: 94c62f224c0be2384d9e7eafa7e583bf3a3fb9f8
+mirror_date: 2026-12-12T14:03:28+02:00
 ---
 # Links
 
@@ -74,20 +74,34 @@ meant. A link that works is never touched.
   says how many were matched, and how many have no note of their name. Fixing matches the broken
   links and converts the rest.
 
-## Every fork or mirror
+## Every fork, mirror or note
 
 **Fix links in all forks (convert and match)** (`fix-fork-links`) fixes, as **Fix links in this
 note** does, every note that is a fork ([fork.md](fork.md)); **Fix links in all mirrors (convert
-and match)** (`fix-mirror-links`) every mirror ([mirror.md](mirror.md)). Neither touches the
-other kind. Each asks first, naming how many (for mirrors, that the next update writes their
-links back as upstream wrote them), then does each note in turn behind a progress notice,
-carrying on past one it can't do. A modal reports it: one line for them all (links fixed, in
-how many notes, how many by matching; broken links left; notes left), then each note with
-something to say, by path, which opens it: links fixed, the broken links no note has the name
-of, as written, or why it was left. Notes with nothing to fix aren't listed. **Open in tab** moves
-the report to a tab of its own (`publictxt-link-report`), kept with the workspace until closed;
-notes opened from it open in a new tab, beside it. Nothing is written to the vault. A fork for review
-has its links in a fence, so none.
+and match)** (`fix-mirror-links`) every mirror ([mirror.md](mirror.md)); **Fix links in all notes
+(convert and match)** (`fix-vault-links`) every note of the vault, forks and mirrors too. The fork
+and mirror commands don't touch the other kind. A fork for review has its links in a fence, so none.
+
+**Preview first.** Each command looks at every note in turn behind a progress notice, writing
+nothing, and opens what it would do in a tab (`publictxt-link-report`): one line for them all (links
+it would fix, in how many notes, how many by matching; broken links left; notes it would leave),
+then each note with something to say, by path, which opens it in a new tab, beside the preview:
+links it would fix, the broken links no note has the name of, as written, or why it would be left.
+Notes with nothing to fix aren't listed. No before and after: the vault's git history shows that.
+
+Each note it would change has a checkbox, ticked to start with; **Select all** / **Select none**
+ticks or clears them all. **Fix links in N notes**, under the summary when there are links to fix,
+fixes the notes ticked, and only those; the same tab then says what was done, as the preview did,
+the notes not ticked as the preview found them. Beside it, when
+any of them is a mirror: its next update writes its links back as upstream wrote them. A note that
+changed since the preview is fixed as it is now, or left if a cached link no longer matches.
+
+The tab is kept with the workspace until closed, one per command: running it again reuses it.
+**Fix links** and the checkboxes aren't kept: a preview restored after a restart is only to read, and says to run the
+command again.
+
+**Waiting**: for forks and mirrors, as after a fork, up to 10 s for Obsidian to read each note; for
+every note, not at all, so an unread note doesn't hold up the rest: it is left, and says so.
 
 A note is written once (`vault.process`), only if a link changed, and not at all if a cached link
 position no longer matches the text. The link under the cursor is rewritten in the editor, so it
@@ -97,6 +111,6 @@ don't count as edits ([fork-update.md](fork-update.md)).
 
 ## Code
 
-Pure: `src/links/links.ts`, `src/copy/link-text.ts`. Vault: `src/links/rewrite-run.ts` (what a link becomes),
-`src/links/run.ts` (the note, after a fork), `src/links/cursor-run.ts` (the link under the cursor).
-Every fork or mirror: `src/links/report.ts` (pure), `src/links/all-run.ts`, `src/ui/link-report.ts`.
+Pure: `src/core/links/links.ts`, `src/core/copy/link-text.ts`. Vault: `src/vault/links/rewrite.ts` (what a link becomes),
+`src/vault/links/links.ts` (the note, after a fork), `src/vault/links/cursor.ts` (the link under the cursor).
+Every fork, mirror or note: `src/core/links/report.ts` (pure), `src/vault/links/all.ts`, `src/ui/link-report.ts`.
