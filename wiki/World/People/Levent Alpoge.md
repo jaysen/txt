@@ -9,7 +9,7 @@ tags:
  - [Levent Alpöge](https://www.google.com/search?kgmid=%2Fg%2F11pzvvcwn7&q=when+was+riemann+proved+levent+alp%C3%B6ge) 
  - [AI and Math](../../Computer-Science/AI/AI%20and%20Maths.md)
  - [Riemann hypothesis](../../Math/Riemann%20hypothesis.md)
- - [20261211-The thing underneath maths](../../../blog/2026/20261211-The%20thing%20underneath%20maths.md)
+ - [20261211-something underneath maths](../../../blog/2026/20261211-something%20underneath%20maths.md)
  
 
  

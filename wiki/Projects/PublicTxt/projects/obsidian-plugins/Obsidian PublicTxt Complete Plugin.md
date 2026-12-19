@@ -11,4 +11,4 @@ fork_date: 2026-12-04T21:10:29+02:00
 
 All [PublicTxt](../../PublicTxt.md) functionality in one
 - including Git for current wiki
-- Can reuse UI/UX from [Obsidian Search Facets Plugin](../../../Obsidian%20Plugins/Obsidian%20Search%20Facets%20Plugin.md) for [Obsidian PublicTxt Remotes Plugin](publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) Check view (possibly)
+- Can reuse UI/UX from [Obsidian Search Facets Plugin](../../../Obsidian%20Plugins/Obsidian%20Search%20Facets%20Plugin.md) for [Obsidian Markdown-Remotes Plugin](publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md) Check view (possibly)

@@ -16,9 +16,9 @@ fork_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
 fork_blob: af188852fd79e462675d80e8e8f53a62324e2392
 fork_date: 2026-12-04T20:19:33+02:00
 ---
-**Adds collaborative features to 'connect' [Obsidian.md](../../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other PublicTxt Wikis. Should work well with [Obsidian PublicTxt Facets Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
+**Adds collaborative features to 'connect' [Obsidian.md](../../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other Markdown Repositories. Should work well with [Obsidian Facet Search Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
 
-An Obsidian plugin that follows other people's PublicTxt repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
+An Obsidian plugin that follows other markdown repos, shows what changed since you last looked, mirrors the pages you want at hand, and forks the ones you want to make your own. It is the pulling half of PublicTxt's aggregate view; [Obsidian PublicTxt Facets](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) is the browsing half.
 
 - **Follow notes**: one note per repo in `follows/`, named for the remote, with its `url`, `branch` and `include` in front matter and why you follow it in the body (spec §3.2).
 - **Check**: per repo, what's new since you last looked, your mirrors that are behind, and your forks whose original changed. By git blob SHA, so it's the same on every host.

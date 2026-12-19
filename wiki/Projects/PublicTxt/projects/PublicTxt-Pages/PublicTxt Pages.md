@@ -52,7 +52,7 @@ This repository's own setup: [Publishing](Publishing.md).
 - From SPEC.md's list: backlinks, related pages by tag co-occurrence, category pages, `author` and `source_repo` filters once there is multi-author content. Multi-repo fan-in is left to PublicTxt's aggregation, not the site.
 
 ## Issues
-see [PublicTxt-Pages Issues](../../../../../community/publictext/wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages%20Issues.md)
+see [PublicTxt-Pages Issues](../../../../../../../../community/publictext/wiki/publictxt/projects/publictxt-pages/PublicTxt-Pages%20Issues.md)
 
 
 Upstream list: [docs/wiki/issues.md](https://github.com/publictxt/publictxt-pages/blob/main/docs/wiki/issues.md).

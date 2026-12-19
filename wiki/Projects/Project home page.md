@@ -11,7 +11,7 @@ Contract work and public software
 ## working on ...
 - [PublicTxt](PublicTxt/PublicTxt.md) current
 	- [PublicTxt Pages](PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md)
-	- [Obsidian PublicTxt Remotes Plugin](PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)
+	- [Obsidian Markdown-Remotes Plugin](PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md)
 	- [Obsidian Search Facets Plugin](Obsidian%20Plugins/Obsidian%20Search%20Facets%20Plugin.md)
 - [Obsidian WikiTrails Plugin](WikiTrails/Obsidian%20WikiTrails%20Plugin.md)
 - see also: [My Obsidian Plugins](Obsidian%20Plugins/My%20Obsidian%20Plugins.md)

@@ -24,7 +24,7 @@ mirror_date: 2026-12-12T14:01:39+02:00
 - [Federated Wiki](Federated%20Wiki.md) Pages that carry their fork history between sites.
 - Trails need the same features as FedWiki: publish, fork, cite.
 
-# the Project
+## the project
 - [WikiTrails Idea](../../../../wiki/Projects/WikiTrails/WikiTrails%20Idea.md) It comes together:
 	- nodes are the pages on the trail
 	- context-notes are the notes around and in-between

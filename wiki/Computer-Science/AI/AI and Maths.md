@@ -7,7 +7,7 @@ tags:
   - llm
   - news
 ---
-- [20261211-The thing underneath maths](../../../blog/2026/20261211-The%20thing%20underneath%20maths.md)
+- [20261211-something underneath maths](../../../blog/2026/20261211-something%20underneath%20maths.md)
 - [Levent Alpoge](../../World/People/Levent%20Alpoge.md)
 - [Riemann hypothesis](../../Math/Riemann%20hypothesis.md)
 - [P equals NP](../../Math/P%20equals%20NP.md)

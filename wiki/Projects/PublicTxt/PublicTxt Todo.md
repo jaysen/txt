@@ -30,7 +30,7 @@ fork_date: 2026-12-12T14:11:39+02:00
 
 ----
 ## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
-- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
+- [x] [Obsidian Plugin Standard](../Obsidian%20Plugins/Obsidian%20Plugin%20Standard.md) and a [Obsidian Plugin Template](../Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
 - Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
 	- can reuse UI in facets for Remote Check view (possibly)
 
@@ -42,7 +42,7 @@ fork_date: 2026-12-12T14:11:39+02:00
 	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
 
 
-## [Obsidian PublicTxt Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)
+## [Obsidian Markdown-Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md)
 
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
@@ -52,7 +52,7 @@ fork_date: 2026-12-12T14:11:39+02:00
 ### Features
 - [x] Proper Diff Compares (?)
 - [x] Preview Remote pages
-- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
+- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../../../Software/Obsidian/Obsidian.md) links to the page in that vault
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions

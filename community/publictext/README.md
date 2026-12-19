@@ -30,7 +30,7 @@ v1 success looks like:
 	- **Follow, then filter.** You follow whole repositories and filter when reading.
 	- **Mirror** the pages you want at hand into `community/`
 	- **Fork with provenance.** A page copied from another repo records where it came from in its own front matter, so you can see when the source changes.
-- **Obsidian compatible** - a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian PublicTxt Remotes Plugin](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md)  handles aggregation from other wikis
+- **Obsidian compatible** - a PublicTxt repository is an Obsidian vault. [Obsidian PublicTxt Facets](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) brings the site's browsing into the editor, and [Obsidian Markdown-Remotes Plugin](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md)  handles aggregation from other wikis
 
 ## Status
 
@@ -71,7 +71,7 @@ see [publictxt/obsidian-publictxt-facets GitHub repo](https://github.com/publict
 
 ### Obsidian-PublicTxt-Remotes
 
-[Obsidian PublicTxt Remotes](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md): the pulling half of v1.
+[Obsidian PublicTxt Remotes](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md): the pulling half of v1.
 
 - Follow whole repos, one note per repo in `follows/`; narrow what's shown by folder (`include`).
 - See what changed since you last looked, by git blob SHA.

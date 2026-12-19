@@ -18,7 +18,7 @@ fork_date: 2026-12-04T21:17:34+02:00
 | Component | Status |
 |---|---|
 | [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) | v1.0 released |
-| [Obsidian PublicTxt Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md) | In progress — follow repos, mirror and fork pages (desktop) |
+| [Obsidian PublicTxt Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md) | In progress — follow repos, mirror and fork pages (desktop) |
 | [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) | Working — this site, [publictxt.github.io/publictext](https://publictxt.github.io/publictext/) |
 | Format specification | Draft; the [working layout](Repository-Structure.md) follows PublicTxt-Pages |
 | [WikiTool](projects/WikiTool.md) | In progress |
@@ -33,7 +33,7 @@ fork_date: 2026-12-04T21:17:34+02:00
 
 ## Next
 
-- **Obsidian PublicTxt Remotes**: first release. Then merging forks and proposing changes upstream ([Later](projects/obsidian-plugins/publictxt-remotes/Obsidian%20PublicTxt%20Remotes%20Plugin.md#later)).
+- **Obsidian PublicTxt Remotes**: first release. Then merging forks and proposing changes upstream ([Later](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md#later)).
 - **Obsidian PublicTxt Facets**: source, source rating and copy filters, so mirrored and forked pages can be told apart while browsing.
 - **PublicTxt-Pages**: `[[wikilinks]]` at sync (on hold), folder pages by any name, tag feeds ([Planned](projects/PublicTxt-Pages/PublicTxt%20Pages.md#planned)).
 
@@ -43,6 +43,6 @@ fork_date: 2026-12-04T21:17:34+02:00
 - **Community**: discussion, profiles, groups, moderation; public / semi-public / private content
 - **MetaWeb**: a browser extension showing Git-stored notes about web pages; W3C Web Annotation export
 - **Federation**: ActivityPub; Git commits as public records
-- **Richer data**: RDF semantic edges, [weighted links and attributes](../../../community/publictext/wiki/publictxt/docs/ideas/weighted-links-and-attributes.md), a TerminusDB graph backend, reputation and peer review
+- **Richer data**: RDF semantic edges, [weighted links and attributes](../../../../../../community/publictext/wiki/publictxt/docs/ideas/weighted-links-and-attributes.md), a TerminusDB graph backend, reputation and peer review
 
-Deferred until the v1 aggregation-and-publish story works and is used. Triggers for each are in [IDEAS.md](../../../community/publictext/wiki/publictxt/docs/IDEAS.md).
+Deferred until the v1 aggregation-and-publish story works and is used. Triggers for each are in [IDEAS.md](../../../../../../community/publictext/wiki/publictxt/docs/IDEAS.md).
