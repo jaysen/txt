@@ -8,11 +8,12 @@ aliases:
   - Discovery Service
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-web%2FPublicTxt%20Aggregator.md
 fork_path: wiki/publictxt/projects/publictxt-web/PublicTxt Aggregator.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: 78c5631bf5bc45fdb27ab67f1f77fa0be21b0e8a
-fork_date: 2026-11-30T23:42:26+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: 6ebdc88991493b995f9dfb40feb7fb87a5d03f8d
+fork_date: 2026-12-22T17:08:08+02:00
 ---
 # PublicTxt Aggregator
 
@@ -52,7 +53,7 @@ One process per followed repo. Failures stay local. A single writer owns the ind
 | Committer | On a timer, writes a deterministic snapshot and commits it if anything changed | No diff, no commit |
 | API / feeds | Phoenix: query API, live updates, later ActivityPub | After the core works; format-neutral JSON so any client can use it |
 
-Detail and reasoning: [PublicTxt Web - Design Log](PublicTxt%20Web%20-%20Design%20Log.md).
+Detail and reasoning: [design log](../../../../../README.md).
 
 ## Sources
 

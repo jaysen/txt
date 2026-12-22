@@ -7,11 +7,12 @@ tags:
   - web/app
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-web%2FPublicTxt%20Web.md
 fork_path: wiki/publictxt/projects/publictxt-web/PublicTxt Web.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: da397276d2cb42956c8f4feaebb26659a2ddd9d5
-fork_date: 2026-11-30T23:42:26+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: 243150dc40cf36b4e7d3ddd50c8e3e14a9c24e0c
+fork_date: 2026-12-22T17:07:07+02:00
 ---
 # PublicTxt Web
 
@@ -48,7 +49,7 @@ Author repos (Obsidian / CLI / Web Client)
 Aggregator ──commit──► Index repo (public Git) ◄──clone── other aggregators, clients, anyone
         │  API / feeds
         ▼
-Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
+Web Client  ·  PublicTxt-Pages  ·  Obsidian Markdown Remotes plugin
 ```
 
 ## What exists today vs target
@@ -56,7 +57,7 @@ Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
 | Capability | Today | Target (Web) |
 | --- | --- | --- |
 | Write and edit pages | Obsidian or any Markdown editor | Web Client editor (parked) |
-| Follow repos; mirror and fork pages | [Obsidian PublicTxt Remotes](../obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
+| Follow repos; mirror and fork pages | [Obsidian Markdown Remotes](../obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
 | Browse by facets, search | [PublicTxt Facets](../obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md), [PublicTxt Pages](../PublicTxt-Pages/PublicTxt%20Pages.md), one repo | Cross-repo search over index repos |
 | Publish | PublicTxt-Pages on GitHub Pages | Unchanged; hosting is optional |
 | Discover repos | Word of mouth, manual follow | Index repos plus trust lists, federated between publishers |

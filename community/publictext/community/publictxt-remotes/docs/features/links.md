@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Flinks.md
 mirror_path: community/publictxt-remotes/docs/features/links.md
 mirror_branch: main
-mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
-mirror_blob: bd98495541f101ff1c05847d63213b6ce9919c28
-mirror_date: 2026-12-21T23:09:35+02:00
+mirror_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+mirror_blob: 841b7460261a1d747f6284381ba58587ab0de246
+mirror_date: 2026-12-22T16:56:26+02:00
 ---
 # Links
 

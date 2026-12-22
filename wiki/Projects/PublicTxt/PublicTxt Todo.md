@@ -11,9 +11,9 @@ fork_repo: https://github.com/publictxt/publictext
 fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt%20Todo.md
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: c28d29841742d989bfbf9281214298ed5cd0d1e7
-fork_blob: 006d5292048c95ae3b6c6ec8d8b27bc0dafc11c7
-fork_date: 2026-12-22T16:51:55+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: 46a244aa586917a60be04186cf69dc7c5ba2a89d
+fork_date: 2026-12-22T16:53:11+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -22,6 +22,7 @@ fork_date: 2026-12-22T16:51:55+02:00
 ## [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 
 ### Features
+- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [Subscribe to Tags via RSS](projects/PublicTxt-Pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
 - [x] Back-links feature
@@ -31,19 +32,20 @@ fork_date: 2026-12-22T16:51:55+02:00
 
 ----
 ## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
-- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Projects/Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
+- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
 - Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
 	- can reuse UI in facets for Remote Check view (possibly)
 
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
+- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 	- [ ] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
 	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
 
 
-## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
+## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
 
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
@@ -51,9 +53,16 @@ fork_date: 2026-12-22T16:51:55+02:00
 - [x] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
+- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
+- [ ] Filter by filename 
+- [ ] Fork folder per remote
+- [ ] Option to exclude remote's community folder
+- [ ] Mirror/Fork all pages linked on a page
+- [x] Collapse Check View Sections
 - [x] Proper Diff Compares (?)
 - [x] Preview Remote pages
-- [ ] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
+- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
+	- [ ] this will need [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) ignore rule for this attribute - or we'll publish local folder details to web
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
@@ -61,7 +70,7 @@ fork_date: 2026-12-22T16:51:55+02:00
 - [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
-- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/markdown-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
+- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/publictxt-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
 - [x] Check view: each remote a collapsible section; show all, scrollable; maybe a folder view
 - [x] Fork update: update forks when changed upstream
 - [x] Forks modal: allow creating a relative folder

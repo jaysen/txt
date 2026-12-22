@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Ffork.md
 mirror_path: community/publictxt-remotes/docs/features/fork.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: c6ab687c3646651d106705cb6357245a30817cdc
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+mirror_blob: f33d78a42b96262895b91c21948f0ed39a5651d6
+mirror_date: 2026-12-22T16:56:26+02:00
 ---
 # Fork
 
@@ -27,11 +28,21 @@ Flat front matter keys, so Properties can show them. Upstream front matter is ke
 | `fork_date` | ISO datetime with offset |
 | `fork_seen` | Upstream blob dealt with without taking it, or `gone`. Absent until then |
 | `fork_review` | `true`: the text is wrapped for review ([copy-safety.md](copy-safety.md#fork-for-review)). Not provenance |
+| `fork_replaced` | A link to the newer fork that replaced this note ([One fork per file](#one-fork-per-file)) |
 
 A note is a fork when `fork_path` and `fork_blob` are valid and it has a valid `fork_remote` or
 `fork_repo`. Writing a fork sets these and removes other `fork_*` and all `mirror_*` keys, so a
 fork of a fork never keeps upstream's provenance. A fork (or mirror) belongs to a source by
 `fork_remote` (case-insensitive), else `fork_repo` (`isFrom()`).
+
+### One fork per file
+
+An upstream file has one fork. A newer one replaces it: **Write alongside**
+([fork-update.md](fork-update.md#actions)), or forking the file again. The replaced note gets
+`fork_replaced: "[[newer]]"`, a link Obsidian keeps up when the newer note moves, and stops being a
+fork: not listed, compared or updated. Its other `fork_*` keys stay, as a record. Deleting
+`fork_replaced` makes it a fork again. Notes sharing a file's keys some other way (**Make a copy**,
+a sync conflict): the latest counts (`theFork()`), the rest are left alone.
 
 ## Ways in
 
@@ -68,13 +79,13 @@ The community folder around the mirror folders is fine.
 
 **One file** also has **Name** (no `.md`): the source name, or the first free `<name> 1`, `2`, …
 with a note saying so. It follows the destination until typed in; then it must be free. Empty,
-`/` or `\` is an error. Earlier forks of the file are named.
+`/` or `\` is an error. An earlier fork of the file is named: the new one replaces it.
 
 **Convert links** and **Match links to existing pages**, applied once the forks are written:
 [links.md](links.md).
 
 **Preview**, redrawn on change: "Goes to `<path>`", or a row per file (`source → vault`, "Name
-taken." when numbered (case-insensitive), "Forked before.", "Its mirror moves."), plus folders
+taken." when numbered (case-insensitive), "Replaces an earlier fork.", "Its mirror moves."), plus folders
 to be made. An error replaces it and disables **Fork** / **Fork all**. Enter forks. Nothing is
 overwritten.
 

@@ -1,11 +1,12 @@
 ---
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-web%2FPublicTxt%20Web%20-%20Design%20Log.md
 fork_path: wiki/publictxt/projects/publictxt-web/PublicTxt Web - Design Log.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: 3abe1ce0af84e92af5516d3dc5d38b1a6542312a
-fork_date: 2026-11-30T23:42:26+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: bf6e1c3761500ed2afefe592dd835c2e7b2421c3
+fork_date: 2026-12-22T17:07:07+02:00
 ---
 Dated exploration for [PublicTxt Web](PublicTxt%20Web.md). Entries are append-only.
 

@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Fmirror.md
 mirror_path: community/publictxt-remotes/docs/features/mirror.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: a5dcb22af519ba06c56c26984d56e4a161bcb22f
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+mirror_blob: 77a574c388992d4d98da87464bd2cf31d19663de
+mirror_date: 2026-12-22T16:56:26+02:00
 ---
 # Mirror
 
@@ -81,7 +82,8 @@ A notice line says how many were copied and updated; one left or failed makes it
 
 **Update** on a file, or **Update mirrors (n)**, overwrites with upstream at the head the check
 saw and rewrites `mirror_*`, then copies its attachments. The new versions are checked first
-([copy-safety.md](copy-safety.md)). **Compare** on the check view's row, or the Preview view's **Compare mirror**, shows a version beside
+([copy-safety.md](copy-safety.md)). **Compare** on the check view's row or the Preview view (**Compare mirror** when a fork's
+**Compare** is offered too) shows a version beside
 the mirror first ([compare.md](compare.md)). Its mirrors are looked up again, so one moved by hand
 since the check is updated where it is.
 

@@ -4,26 +4,22 @@ aliases:
   - Developing with AI
 tags:
   - ai
+  - llm
   - dev
-  - compsci
+  - cs
+  - programming
 category:
-  - CompSci
-  - Tech
+  - Computer Science
 fork_remote: pwiki
+fork_source: obsidian://open?vault=pwiki&file=Dev%20with%20AI.md
 fork_path: Dev with AI.md
 fork_branch: master
-fork_commit: 295770340ba27226e1d2dfeeb06312faf1873323
-fork_blob: 7ad580adf4d29952ad5cfc015389b779bb38e08f
-fork_date: 2026-12-14T12:29:26+02:00
+fork_commit: fc98fc4a012449f5aae12be9b266bc0615befbcf
+fork_blob: d41e9de90183224acbd2fa3ba04d7d51876512ff
+fork_date: 2026-12-22T17:08:38+02:00
 ---
-Software dev with [LLMs](../../../community/pwiki/02-areas/cs/ai/LLMs.md)
+[dev](dev.md) with [LLMs](../../../community/pwiki/02-areas/cs/ai/LLMs.md)
 
-## notes to the genie
-- well chunked commits, then assess outcome after commit - consider redo/refactor with what you've learnt from implementing.
-- after feature is done, review changes with respect to maintainability and readability. 
-
-
-## notes on a process
 - a disciplined, **iterative approach**  that involves oscillating between two distinct phases:
 	*   **The Sprint (Feature Implementation):** Leveraging the "genie" (AI) to quickly build out new functionality or prototypes. During this phase, velocity is prioritised, even if the resulting code is imperfect
 	*   **The Pause (Consolidation and Refactoring):** This is the critical step for maintainability. Once a feature is shipped, the human must intentionally step in to:
@@ -36,6 +32,6 @@ Software dev with [LLMs](../../../community/pwiki/02-areas/cs/ai/LLMs.md)
 		- i don't know this language, so what are the things i need to understand?
 
 ## see also
-- [20261001 dev-ing with a genie - a Kent Beck talk](../../../blog/2026/20261001%20dev-ing%20with%20a%20genie%20-%20a%20Kent%20Beck%20talk.md)
+- [Developing with a genie - Kent Beck](Developing%20with%20a%20genie%20-%20Kent%20Beck.md)
 - [Using Simplified Technical English with LLMs](Using%20Simplified%20Technical%20English%20with%20LLMs.md)
-
+- [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)

@@ -9,11 +9,12 @@ tags:
   - paid-feature
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-web%2FPublicTxt%20Web%20Hosting.md
 fork_path: wiki/publictxt/projects/publictxt-web/PublicTxt Web Hosting.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: 9421478c71b527e07ce7ee96cafdecdbe05384ea
-fork_date: 2026-11-30T23:42:26+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: d89400bf33b5110fe0947518bc3279bfaa127a9f
+fork_date: 2026-12-22T17:07:07+02:00
 ---
 # Web Hosting
 

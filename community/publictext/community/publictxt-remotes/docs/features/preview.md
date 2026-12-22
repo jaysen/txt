@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Fpreview.md
 mirror_path: community/publictxt-remotes/docs/features/preview.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: f4b9994aae4e75d4ab1b2a1eed6cfb8f65601f51
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+mirror_blob: 06a21ce20cd608bd664200210143942a2b925c45
+mirror_date: 2026-12-22T16:56:26+02:00
 ---
 # Preview
 
@@ -32,7 +33,7 @@ that aren't in the vault don't show, and web images are links ([Safety](#safety)
 ## View
 
 Header: remote name · branch · path, and whether it is mirrored already ("Mirrored at …", ", this
-version" when it is) or forked ("Forked n times", ", the latest from this version"), from the
+version" when it is) or forked ("Forked as …", ", from this version"), from the
 metadata cache. Then:
 
 - **Mirror**, when it isn't mirrored: as **Mirror** in the check view ([mirror.md](mirror.md)), at
@@ -41,12 +42,12 @@ metadata cache. Then:
   version.
 - **Fork**: the fork modal ([fork.md](fork.md)). A mirrored file's mirror moves, as in the check
   view.
-- **Compare**, when the latest fork isn't settled for this version: the compare
+- **Compare**, when the fork isn't settled for this version: the compare
   ([compare.md](compare.md)) of this version with it. As everywhere: the copy
   where it is open, or in this pane, and the Upstream view, showing this same version, in a group
   to its right.
-- **Compare mirror**, when it is mirrored at another version: the same, with the mirror; then the
-  fork's is **Compare fork**.
+- **Compare** for the mirror, when it is mirrored at another version: the same, with the mirror.
+  With both on offer they read **Compare mirror** and **Compare fork**, as on the check view's rows.
 
 None of them asks about content that runs ([copy-safety.md](copy-safety.md)): the alert was on
 screen.

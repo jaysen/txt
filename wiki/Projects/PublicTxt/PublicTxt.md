@@ -6,11 +6,12 @@ tags:
   - docs
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt.md
 fork_path: wiki/publictxt/PublicTxt.md
 fork_branch: main
-fork_commit: cc9552d262da71b827aba806c6ba24a251174d16
-fork_blob: 5af4f11687bbe177775d4e87c01c372935cdce30
-fork_date: 2026-12-12T14:04:16+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: 44980ea258c7c226333b75d00c5cb1486d03b8dc
+fork_date: 2026-12-22T17:07:07+02:00
 ---
 # Overview
 
@@ -26,7 +27,7 @@ Desktop and web tools sync between local working copies and one or more Git repo
 - **Selective aggregation** - pull chosen content from other repositories into a local aggregate. 
 - **Obsidian compatible** - the repository works well as an Obsidian vault.
 	- [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) bring faceted browsing (like the website) into the Obsidian editor.
-	- [Obsidian PublicTxt Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) follows repos and forks their pages.
+	- [Obsidian Markdown Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) follows repos and forks their pages.
 
 
 ## Use cases

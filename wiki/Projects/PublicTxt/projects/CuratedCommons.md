@@ -4,11 +4,12 @@ category:
   - Project
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2FCuratedCommons.md
 fork_path: wiki/publictxt/projects/CuratedCommons.md
 fork_branch: main
-fork_commit: 2321fc0fbcf84d882e51899e3e514890f8ca5450
-fork_blob: 53d106593edb0bdabac7409026914f594befb65b
-fork_date: 2026-11-30T23:42:24+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: ba2a7e30221d59f611576206871d4b73fcec8b4a
+fork_date: 2026-12-22T17:07:07+02:00
 ---
 _A PublicTxt project post_ - an extension of [Project PublicTxt](../PublicTxt.md) - using human computation to collectively curate the internet and all things.
 #publictxt #km #knowledge-management #social-software #social-bookmarking #metaweb
@@ -36,7 +37,13 @@ A few things fall out of that naturally:
 - Curation becomes something you can publish and cite in its own right, not a footnote trapped in someone else's app.
 - Anyone can fork a curated collection and build their own interpretation on top, same as forking the underlying work under Creative Commons.
 
-For the actual format, I'm using the W3C Web Annotation standard extended with PublicTxt syntax - plaintext, Git-backed, and it plays nicely with tools people already use, like Obsidian. So a curated commons is about as portable and durable as the content it's annotating.
+For the actual format, I'm using PublicTxt's plain Markdown files - plaintext, Git-backed, and it plays nicely with tools people already use, like Obsidian. Export to the W3C Web Annotation standard could come later. So a curated commons is about as portable and durable as the content it's annotating.
+
+## In the browser
+
+The natural place to see curation is next to the thing being curated. So a CuratedCommons browser extension is planned for later: open a web page, and it shows the notes and bookmarks about that page from the repos you follow. The notes stay in Git, in their authors' own repos. The extension is just another way to read them.
+
+It's waiting until following works well across several real repos, since an overlay with nobody's notes in it isn't much use. It's in the [Roadmap](../Roadmap.md#later) and [IDEAS.md](../../../../community/obsidian-wikitrails/docs/ideas.md).
 
 ## Zero-Cost, Open Infrastructure
 

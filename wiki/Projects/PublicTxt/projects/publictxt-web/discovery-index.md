@@ -1,17 +1,18 @@
 ---
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-web%2Fdiscovery-index.md
 fork_path: wiki/publictxt/projects/publictxt-web/discovery-index.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: d2075f25bab3dac6ffbe4699a7da2dcb27459e3d
-fork_date: 2026-11-30T23:42:26+02:00
+fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
+fork_blob: 0e364cb0e9e96abde091169bfcefbd7137ffcdc5
+fork_date: 2026-12-22T17:07:07+02:00
 ---
 # Discovery Index Format: draft notes
 
 **Version:** 0.0.1-notes · **Date:** 2026-11-30 · Companion to the [PublicTxt Format Specification](../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) 0.1
 
-Defines the files in an [Index Repository](PublicTxt%20Index%20Repository.md) so that any aggregator can write one and any client can read and merge several. Markers follow the main spec: **[D]** decided, **[P]** proposed, **[O]** open.
+Defines the files in an [Index Repository](../wiki/publictxt/projects/publictxt-web/Index%20Repository.md) so that any aggregator can write one and any client can read and merge several. Markers follow the main spec: **[D]** decided, **[P]** proposed, **[O]** open.
 
 > Status: notes, not yet a spec. Nothing here is decided.
 
@@ -96,7 +97,7 @@ generator: publictxt-aggregator/0.1.0
 [P] One line per `resource_id`, sorted by `resource_id`. It merges every indexed document that bookmarks the resource.
 
 ```json
-{"resource_id":"sha256:ab12…","url":"https://example.com/a","seen":[{"repo":"https://github.com/jaysen/notes","path":"metaweb/example.com/a.md","title":"Example A","tags":["reading","dotnet"],"date":"2026-10-13","head":"3f2a9c1…"}],"tags":[{"match":"dotnet","repos":2},{"match":"reading","repos":1}]}
+{"resource_id":"sha256:ab12…","url":"https://example.com/a","seen":[{"repo":"https://github.com/jaysen/notes","path":"bookmarks/sites/example.com/a.md","title":"Example A","tags":["reading","dotnet"],"date":"2026-10-13","head":"3f2a9c1…"}],"tags":[{"match":"dotnet","repos":2},{"match":"reading","repos":1}]}
 ```
 
 - `url` is the normalised URL (the hash input), not each author's raw value.

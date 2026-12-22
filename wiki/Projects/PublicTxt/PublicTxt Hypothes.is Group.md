@@ -11,6 +11,6 @@ fork_date: 2026-12-22T16:51:40+02:00
 ---
 #social-bookmarking 
 
-[Hypothes.is](../Computer-Science/Software/Social%20Software/hypothes.is.md) group for this project
+[Hypothes.is](../../Computer-Science/Software/Social%20Software/hypothes.is.md) group for this project
 
 Group Activity : https://hypothes.is/groups/ZLxERyjm/publictxt

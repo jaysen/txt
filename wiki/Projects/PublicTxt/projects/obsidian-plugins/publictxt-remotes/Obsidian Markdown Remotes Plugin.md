@@ -8,13 +8,6 @@ tags:
 aliases:
   - Obsidian-PublicTxt-Remotes
   - Obsidian PublicTxt Remotes
-fork_remote: publictext
-fork_repo: https://github.com/publictxt/publictext
-fork_path: wiki/publictxt/projects/obsidian-plugins/publictxt-remotes/Obsidian PublicTxt Remotes Plugin.md
-fork_branch: main
-fork_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-fork_blob: af188852fd79e462675d80e8e8f53a62324e2392
-fork_date: 2026-12-04T20:19:33+02:00
 ---
 **Adds collaborative features to 'connect' [Obsidian.md](../../../../../Computer-Science/Software/Obsidian/Obsidian.md) wikis to other Markdown Repositories. Should work well with [Obsidian Facet Search Plugin](../publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)** 
 
