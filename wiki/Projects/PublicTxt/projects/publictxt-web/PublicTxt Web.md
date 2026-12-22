@@ -24,7 +24,7 @@ PublicTxt v1 (personal storage and publishing) works with Obsidian, the plugins 
 These apply to every component. They take precedence over any feature.
 
 - **Git is the source of truth.** Every site and index is a Git repo that anyone can clone. No component is ever the only copy. (ADR-0003, as amended for committed indexes; see [PublicTxt Aggregator](PublicTxt%20Aggregator.md).)
-- **Same format everywhere.** Pages written on the web, in Obsidian or by the CLI are the same files under the [spec](../../../../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md). Users of any tool can follow and fork each other.
+- **Same format everywhere.** Pages written on the web, in Obsidian or by the CLI are the same files under the [spec](../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md). Users of any tool can follow and fork each other.
 - **No lock-in.** Leaving means cloning and pointing a domain somewhere else. Nothing that matters lives only in a database.
 - **Paid for convenience, not content.** The free path (a Git host plus [PublicTxt Pages](../PublicTxt-Pages/PublicTxt%20Pages.md)) keeps doing everything that matters.
 - **Consent over reach.** Aggregation is opt-in, or limited to trusted public repos. Opt-out is always honoured.
@@ -56,7 +56,7 @@ Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
 | Capability | Today | Target (Web) |
 | --- | --- | --- |
 | Write and edit pages | Obsidian or any Markdown editor | Web Client editor (parked) |
-| Follow repos; mirror and fork pages | [Obsidian PublicTxt Remotes](../obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
+| Follow repos; mirror and fork pages | [Obsidian PublicTxt Remotes](../obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md), one machine | Aggregator follows at scale; clients subscribe |
 | Browse by facets, search | [PublicTxt Facets](../obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md), [PublicTxt Pages](../PublicTxt-Pages/PublicTxt%20Pages.md), one repo | Cross-repo search over index repos |
 | Publish | PublicTxt-Pages on GitHub Pages | Unchanged; hosting is optional |
 | Discover repos | Word of mouth, manual follow | Index repos plus trust lists, federated between publishers |
@@ -67,7 +67,7 @@ Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
 - **Index repo:** a public Git repo holding an index snapshot in the [Discovery Index](discovery-index.md) format. There can be many. It is usable with no aggregator running.
 - **Node:** network shorthand for one publisher: an index repo plus its trust list (usually maintained by an aggregator).
 - **Follower:** an aggregator process that tracks one source repo.
-- **Content repo:** an ordinary PublicTxt repo under the [spec](../../../../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md); the opposite of an index repo.
+- **Content repo:** an ordinary PublicTxt repo under the [spec](../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md); the opposite of an index repo.
 - **Source adapter:** code that reads a non-PublicTxt source (for example an Agora garden) into the index model.
 - **Trust list:** a Git-stored list of repos (and other index repos) a publisher follows without an explicit opt-in.
 - **Resource:** a thing being bookmarked or described, identified by `resource_id` (a hash of the normalised URL).
@@ -75,7 +75,7 @@ Web Client  ·  PublicTxt-Pages  ·  Obsidian Remotes plugin
 
 ## Related
 
-- Specs: [PublicTxt spec](../../../../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) · [Discovery Index](discovery-index.md) (draft) · `spec/consent-and-trust.md` (todo)
-- Decisions: [ADR-0003](../../../../../../../../community/publictext/wiki/publictxt/docs/adr/0003-git-is-the-source-of-truth.md) (Git as source of truth / derived data) · ADR-0008 (Obsidian first) · ADR for Elixir aggregator (todo) · ADR for committed index (todo)
-- [Design log](../../../../../../../../README.md)
-- Journal: [Learning Elixir by building a Discovery Node](../../../../../../../../blog/2026/20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)
+- Specs: [PublicTxt spec](../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) · [Discovery Index](discovery-index.md) (draft) · `spec/consent-and-trust.md` (todo)
+- Decisions: [ADR-0003](../../../../../community/publictext/wiki/publictxt/docs/adr/0003-git-is-the-source-of-truth.md) (Git as source of truth / derived data) · ADR-0008 (Obsidian first) · ADR for Elixir aggregator (todo) · ADR for committed index (todo)
+- [Design log](../../../../../README.md)
+- Journal: [Learning Elixir by building a Discovery Node](../../../../../blog/2026/20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)

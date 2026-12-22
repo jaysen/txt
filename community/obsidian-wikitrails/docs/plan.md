@@ -3,9 +3,9 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: docs/plan.md
 mirror_branch: main
-mirror_commit: 832593ce870ce0f05b31d0152ab0f0649e3f793d
-mirror_blob: 71e2ec64f9b0d72a7c16ec87837681e22e03b444
-mirror_date: 2026-12-09T18:47:14+02:00
+mirror_commit: 8b47777697b0d7274917e577d4c7d90e99d8ede0
+mirror_blob: 9245bd3ee57eb2d8644673c03a8c8bb3f11a446f
+mirror_date: 2026-12-19T17:31:52+02:00
 ---
 # Wiki trails: plan
 
@@ -38,3 +38,10 @@ Add one line for each point where the convention gets in the way. Each entry has
 ## 3. Plan the code
 
 From the friction log and the v0 scope in [design.md](design.md). The first sprint builds the sidebar from [sidebar-design-2.md](sidebar-design-2.md) (timeline) in place of the v0 node list.
+
+## 4. Open items
+
+- **Scroll mode setting** (Edge or Center): on `feat/scroll-context-setting`. Try both, keep one, drop the setting.
+- **Scroll by a share of the view:** on `backup/scroll-context-geometry`, if very tall steps need it.
+- **Rail badge grows over text** when the Focus size setting is raised: make the Rail gutter use `--wt-marker-max`.
+- **Settings tab, custom trail marker:** not needed yet.

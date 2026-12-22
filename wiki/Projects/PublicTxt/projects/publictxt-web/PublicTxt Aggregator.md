@@ -31,7 +31,7 @@ content repos ──git fetch──► Aggregator (followers → in-memory index
 ## Responsibilities
 
 - Follow source repos: fetch on a schedule (or webhook) and detect what changed.
-- Parse changed files into index records using the [spec's](../../../../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) Document model: paths, front matter, tags, links and bookmarks.
+- Parse changed files into index records using the [spec's](../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) Document model: paths, front matter, tags, links and bookmarks.
 - Merge records from many repos by `resource_id`. Shared tags emerge here.
 - Serve queries and live feeds to clients.
 - Commit snapshots in the [Discovery Index](discovery-index.md) format.

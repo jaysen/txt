@@ -14,14 +14,14 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: blog/2026/20261126-Learning Elixir by building a Discovery Node for PublicTxt.md
 fork_branch: main
-fork_commit: 2410ce9813f3902351b2cd4434e6b842315ad181
-fork_blob: 74779f402b52eae2639b5b0b9924f642c6758b54
-fork_date: 2026-12-04T20:07:47+02:00
+fork_commit: c28d29841742d989bfbf9281214298ed5cd0d1e7
+fork_blob: aa0fd963ab2250b4548d5ef6b262fa539397d8d3
+fork_date: 2026-12-22T16:42:22+02:00
 ---
 # 20261126-Learning Elixir by building a Discovery Node for PublicTxt
 ## Why Elixir now
 
-[PublicTxt](../../wiki/Projects/PublicTxt/PublicTxt.md) v1 (personal storage and publishing) is now working for me day to day, through [my Obsidian Plugins for PublicTxt](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) and [PublicTxt Pages](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md) for publishing. Community aggregation has already started: the [Obsidian-PublicTxt-Remotes Plugin](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md) pulls in content from subscribed repos on one machine, and community features in PublicTxt-Pages are coming along. The next step is a hosted aggregator that follows repos at scale.
+[PublicTxt](../../wiki/Projects/PublicTxt/PublicTxt.md) v1 (personal storage and publishing) is now working for me day to day, through [my Obsidian Plugins for PublicTxt](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md) and [PublicTxt Pages](../../wiki/Projects/PublicTxt/projects/PublicTxt-Pages/PublicTxt%20Pages.md) for publishing. Community aggregation has already started: the [Obsidian-PublicTxt-Remotes Plugin](../../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) pulls in content from subscribed repos on one machine, and community features in PublicTxt-Pages are coming along. The next step is a hosted aggregator that follows repos at scale.
 
 That's also my excuse to learn [Elixir](../../wiki/Computer-Science/Languages/Elixir.md) properly, not through toy exercises but through a project that needs what Elixir/Erlang is good at: lots of small, independent, long-lived things that sometimes fail. I started [PublicTxt](../../wiki/Projects/PublicTxt/PublicTxt.md) in [.NET](../../wiki/Projects/PublicTxt/projects/PublicTxt.net.md) because it was the tool at hand. The aggregator's shape is very [Erlang](../../wiki/Computer-Science/Languages/Erlang.md)/[Elixir](../../wiki/Computer-Science/Languages/Elixir.md)
 

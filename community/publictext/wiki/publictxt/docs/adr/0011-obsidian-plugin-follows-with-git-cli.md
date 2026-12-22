@@ -3,15 +3,15 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/adr/0011-obsidian-plugin-follows-with-git-cli.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 7f1c567ee66071f5fb5b6f961290c0c3df50241f
-mirror_date: 2026-12-04T21:15:09+02:00
+mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+mirror_blob: b4f93bd34fd67fb588d417b2bd0a60a12cf16307
+mirror_date: 2026-12-21T23:09:35+02:00
 ---
 # 0011. Follow and fork from an Obsidian plugin, desktop-only, over the git CLI
 
 - **Status:** Proposed
 - **Date:** 2026-11-03, recording the decision taken in obsidian-publictxt
-- **Note:** the plugin is now obsidian-publictxt-remotes (ADR-0015)
+- **Note:** the plugin is now obsidian-publictxt-remotes (ADR-0015), since renamed obsidian-markdown-remotes
 
 ## Context
 

@@ -3,9 +3,9 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: docs/features/development.md
 mirror_branch: main
-mirror_commit: a7d2e173b1fbadbb1939dfe30b5e770b268f9372
-mirror_blob: 379b457e097decbd28cc348f20168cd8f37fcd3a
-mirror_date: 2026-12-12T14:01:39+02:00
+mirror_commit: 8b47777697b0d7274917e577d4c7d90e99d8ede0
+mirror_blob: 00dcbdde675f8ea989d7472637a9bf4dd5138335
+mirror_date: 2026-12-19T17:31:52+02:00
 ---
 # Development
 
@@ -31,7 +31,7 @@ Edit the vault freely: the tests don't read it.
 
 ## Tests
 
-Each test sits next to the code it tests, as `name.test.ts` beside `name.ts`. Helpers the tests share (fakes, loaders, fixtures) go in a `testing/` folder; it holds no tests. Tests run without Obsidian, so they cover pure code: `src/trail/` and `src/settings.ts`.
+Each test sits next to the code it tests, as `name.test.ts` beside `name.ts`. Helpers the tests share (fakes, loaders, fixtures) go in a `testing/` folder; it holds no tests. Tests run without Obsidian, so they cover pure code: `src/core/` and `src/settings.ts`.
 
 The trail tests use:
 

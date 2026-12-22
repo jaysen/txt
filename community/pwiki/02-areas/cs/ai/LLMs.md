@@ -31,7 +31,7 @@ Key Capabilities & Limits
 [ML Transformers](ML%20Transformers.md)
 [GPT](GPT.md)
 
-[Dev with AI](../../../Dev%20with%20AI.md)
+[Dev with AI](../../../../../wiki/Computer-Science/AI/Dev%20with%20AI.md)
 
 
 ## future

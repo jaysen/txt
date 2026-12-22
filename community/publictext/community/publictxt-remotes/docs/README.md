@@ -3,12 +3,13 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/README.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: f4a934d3686fdce528fdffbd6b1732946ce28158
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+mirror_blob: 31873c598936ef0f15f181e2165afae7afe4d188
+mirror_date: 2026-12-21T23:09:35+02:00
 ---
 # Docs
 
+Design docs for Markdown Remotes: built for PublicTxt, works with any git repo of Markdown.
 Read only what the task needs.
 
 | File | Holds |

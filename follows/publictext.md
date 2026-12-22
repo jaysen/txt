@@ -81,7 +81,7 @@ url: https://github.com/publictxt/publictext
 - [20261204](../blog/2026/20261204.md)
 - [Agora](../wiki/Projects/PublicTxt/related/Agora.md)
 - [CuratedCommons](../wiki/Projects/PublicTxt/projects/CuratedCommons.md)
-- [Obsidian Markdown-Remotes Plugin](../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md)
+- [Obsidian Markdown Remotes Plugin](../wiki/Projects/PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
 - [Obsidian Plugins for PublicTxt](../wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
 - [Obsidian Plugins vs PublicTxt project](../wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20Plugins%20vs%20PublicTxt%20project.md)
 - [Obsidian PublicTxt Complete Plugin](../wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)

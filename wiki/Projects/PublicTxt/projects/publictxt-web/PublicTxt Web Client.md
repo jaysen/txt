@@ -29,7 +29,7 @@ ADR-0008: Obsidian is the editor. Custom clients wait until a workflow can't be 
 | Write and edit pages | User's repo | User's repo (commit + push) |
 | Discover repos and resources | Aggregator API, or index repos directly | — |
 
-Output must be identical to Obsidian output under the [spec](../../../../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md).
+Output must be identical to Obsidian output under the [spec](../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md).
 
 ## Candidate architectures
 

@@ -93,9 +93,9 @@ npm run lint   # ESLint, with Obsidian's rules
 
 ### A GitHub Action lints every commit.
 
-- Why this exists: [docs/idea.md](../../../../../../community/obsidian-wikitrails/docs/idea.md)
-- Design decisions: [docs/design.md](../../../../../../community/obsidian-wikitrails/docs/design.md)
-- Parked ideas and open questions: [docs/ideas.md](../../../../../../community/obsidian-wikitrails/docs/ideas.md)
-- Plan: [docs/plan.md](../../../../../../community/obsidian-wikitrails/docs/plan.md)
-- Releasing, funding URLs and the template's other notes: [docs/Obsidian-template-readme.md](../../../../../../community/obsidian-wikitrails/docs/Obsidian-template-readme.md)
+- Why this exists: [docs/idea.md](../../../community/obsidian-wikitrails/docs/idea.md)
+- Design decisions: [docs/design.md](../../../community/obsidian-wikitrails/docs/design.md)
+- Parked ideas and open questions: [docs/ideas.md](../../../community/obsidian-wikitrails/docs/ideas.md)
+- Plan: [docs/plan.md](../../../community/obsidian-wikitrails/docs/plan.md)
+- Releasing, funding URLs and the template's other notes: [docs/Obsidian-template-readme.md](../../../community/obsidian-wikitrails/docs/Obsidian-template-readme.md)
 - Obsidian API: <https://docs.obsidian.md>

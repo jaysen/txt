@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-facets/docs/spec.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 57f10433f8cd6ce9d3ffd6bbb316137a335e700b
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+mirror_blob: 88e50b303b2056ab37e67593397221423c2b1ff5
+mirror_date: 2026-12-21T11:54:04+02:00
 ---
 # PublicTxt Facets — Spec
 
@@ -40,7 +40,7 @@ A **page** is any `.md` file except:
 
 `BrowseState` is the whole view's state: `{ title, facets, rating, sort }`, where `facets`
 holds a `FilterState` (`{ inc, exc, match }`) per chip facet. The chip facets are one table,
-`FACETS` in `src/filter.ts`.
+`FACETS` in `src/core/browse-state.ts`.
 
 - **Title filter**: title contains the text, case-insensitive.
 - **Chip facets** (collection, category, tag): a chip is off, included or excluded. Click the chip
@@ -146,7 +146,7 @@ per line or comma-separated.
 Each slice is usable in the test vault (`test-vaults/txt-cpy`) before the next starts.
 
 1. ✓ Scaffold: names applied, an empty view opens, a deploy script.
-2. ✓ Page records (`src/page/`, with tests), plus a plain list sorted by Newest.
+2. ✓ Page records (`src/core/page/`, with tests), plus a plain list sorted by Newest.
 3. ✓ Cards and compact mode.
 4. ✓ Chip facets: include/exclude, all/any, counts. Title filter.
 5. ✓ Rating and the sort menu.

@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/compare.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: 1adfaffa333678dac335c9aa4ed40e60cd0e8d4d
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+mirror_blob: ecfeb05a37d317e88219f2584ff6a602da034fb4
+mirror_date: 2026-12-21T23:08:40+02:00
 ---
 # Compare
 
@@ -18,9 +18,11 @@ changed, whether the copy is edited, and what to do about it.
 the mirror with **Compare mirror**, at the preview's head) or **Compare this fork with
 upstream** (active note; reads head itself; "Nothing new upstream." only when `fork_blob` is
 head's blob, so a version merely seen is still compared). One layout, whichever way in: the note
-where it is open, or in the current pane, and the **Upstream** view (`publictxt-upstream`),
+where it is open, or in the current pane, and the **Upstream** view (`markdown-remotes-upstream`),
 read-only, in a group to its right; one Upstream pane is reused. Side by side, never two tabs of
 one group: an Upstream pane among the note's tabs moves to its right.
+
+![A mirror beside its upstream file in the Upstream view: one line changed, with Update](../images/mirror-compare-1.png)
 
 The view's header: source, branch, the note, then
 

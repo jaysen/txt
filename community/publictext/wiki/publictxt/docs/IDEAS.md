@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/IDEAS.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: fce024320f52ce23950bef1aa2da59d1034f04a1
-mirror_date: 2026-12-04T21:15:09+02:00
+mirror_commit: c28d29841742d989bfbf9281214298ed5cd0d1e7
+mirror_blob: 4d9adb6e5e76d6292674da8fc236c6d1e9220cba
+mirror_date: 2026-12-22T16:40:04+02:00
 ---
 # Ideas (out of scope)
 
@@ -13,7 +13,7 @@ Parked so they don't leak into the spec or the build plan. Each has a trigger fo
 
 | Idea | Revisit when |
 |---|---|
-| Browser extension: MetaWeb overlay on web pages | Aggregation works across at least three real repos |
+| CuratedCommons browser extension: overlay on web pages | Aggregation works across at least three real repos |
 | Emergent folksonomy from tag co-occurrence | Enough multi-author data exists; it looks broken at 1–3 repos |
 | `community/`: profiles, groups, discussion | A group needs a shared repo (spec §13) |
 | ActivityPub bridge | Someone outside Git wants to follow a repo |

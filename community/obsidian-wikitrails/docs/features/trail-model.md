@@ -3,13 +3,13 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: docs/features/trail-model.md
 mirror_branch: main
-mirror_commit: 832593ce870ce0f05b31d0152ab0f0649e3f793d
-mirror_blob: 183a45df39ffbd14b2be752e9a91f2d4dd46f552
-mirror_date: 2026-12-09T18:47:14+02:00
+mirror_commit: 8b47777697b0d7274917e577d4c7d90e99d8ede0
+mirror_blob: de72d83af5665ada01b0be5fac2ab28d910395be
+mirror_date: 2026-12-19T17:31:52+02:00
 ---
 # Trail model
 
-How a trail note becomes the data the sidebar draws. Pure logic in `src/trail/`, with no Obsidian imports at runtime, and unit-tested.
+How a trail note becomes the data the sidebar draws. Pure logic in `src/core/`, with no Obsidian imports at runtime, and unit-tested.
 
 ## Detection
 

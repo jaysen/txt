@@ -8,11 +8,12 @@ tags:
   - "#project"
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt%20Todo.md
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: 10771d11685ca7a9ed8c418de5e3b93e6e37ff74
-fork_blob: cf795d52a810805f4b07a60b12b8863f8afd6462
-fork_date: 2026-12-12T14:11:39+02:00
+fork_commit: c28d29841742d989bfbf9281214298ed5cd0d1e7
+fork_blob: 006d5292048c95ae3b6c6ec8d8b27bc0dafc11c7
+fork_date: 2026-12-22T16:51:55+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -30,7 +31,7 @@ fork_date: 2026-12-12T14:11:39+02:00
 
 ----
 ## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
-- [x] [Obsidian Plugin Standard](../Obsidian%20Plugins/Obsidian%20Plugin%20Standard.md) and a [Obsidian Plugin Template](../Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
+- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Projects/Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
 - Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
 	- can reuse UI in facets for Remote Check view (possibly)
 
@@ -42,7 +43,7 @@ fork_date: 2026-12-12T14:11:39+02:00
 	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
 
 
-## [Obsidian Markdown-Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md)
+## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
 
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
@@ -52,7 +53,7 @@ fork_date: 2026-12-12T14:11:39+02:00
 ### Features
 - [x] Proper Diff Compares (?)
 - [x] Preview Remote pages
-- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../../../Software/Obsidian/Obsidian.md) links to the page in that vault
+- [ ] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
@@ -60,7 +61,7 @@ fork_date: 2026-12-12T14:11:39+02:00
 - [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
-- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/publictxt-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
+- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/markdown-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
 - [x] Check view: each remote a collapsible section; show all, scrollable; maybe a folder view
 - [x] Fork update: update forks when changed upstream
 - [x] Forks modal: allow creating a relative folder

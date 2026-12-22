@@ -4,8 +4,8 @@ category:
   - Tech
 ---
 
-- [Obsidian](../../../../Software/Obsidian/Obsidian.md)
+- [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md)
 - [Hugo](Tools/Hugo.md)
   - [Pagefind](Tools/Pagefind.md)
-- [ActivityPub](../../../../ActivityPub.md)
+- [ActivityPub](../../Computer-Science/ActivityPub.md)
 - Terminus Db

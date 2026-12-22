@@ -1,7 +1,7 @@
 #obsidian #dev #plugin #project #list 
 
 ## PublicTxt 
-- [Obsidian Markdown-Remotes Plugin](../PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md)
+- [Obsidian Markdown Remotes Plugin](../PublicTxt/projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
 - [Obsidian PublicTxt Facets Plugin](../PublicTxt/projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ## stand-alone
@@ -15,4 +15,4 @@
 - [Obsidian Plugin Development](Obsidian%20Plugin%20Development.md)
 	- [Obsidian Plugin Template](Obsidian%20Plugin%20Template.md)
 	- [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard.md)
-- [Obsidian Plugins](../../../../Software/Obsidian/Plugins/Obsidian%20Plugins.md)
+- [Obsidian Plugins](../../Computer-Science/Software/Obsidian/Plugins/Obsidian%20Plugins.md)

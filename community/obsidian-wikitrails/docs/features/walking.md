@@ -3,13 +3,13 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: docs/features/walking.md
 mirror_branch: main
-mirror_commit: a7d2e173b1fbadbb1939dfe30b5e770b268f9372
-mirror_blob: bdcb7a7265d1b79b4b18e292d1745088efa379dd
-mirror_date: 2026-12-12T14:01:39+02:00
+mirror_commit: 8b47777697b0d7274917e577d4c7d90e99d8ede0
+mirror_blob: e6292ed9307e9ab152cc00b9387591d35ee39b98
+mirror_date: 2026-12-19T17:31:52+02:00
 ---
 # Walking a trail
 
-How the sidebar knows where you are. The rules are pure and unit-tested: steps and positions in `src/trail/walk.ts`, and where the walk is after a note opens or a trail changes in `src/trail/walk-position.ts` (`resolveWalk`). The sidebar view (`src/ui/trail-sidebar.ts`) loads the trails, keeps the state and draws.
+How the sidebar knows where you are. The rules are pure and unit-tested: steps and positions in `src/core/walk.ts`, and where the walk is after a note opens or a trail changes in `src/core/walk-position.ts` (`resolveWalk`). The sidebar view (`src/ui/trail-sidebar.ts`) loads the trails, keeps the state and draws.
 
 ## Walk state
 
@@ -46,7 +46,7 @@ After an edit, or toggling **Show nodes only**, a stored step that no longer poi
 - **A renamed or moved trail** is followed, including when a folder it's in is renamed; **a deleted trail** clears the walk.
 - **A note that stops being a trail** leaves the dropdown and the other-trails list straight away.
 
-Which notes are trails comes from the trail index (`src/ui/trail-index.ts`), the one place that watches the vault for trails. It keeps paths only; trails are read when needed, so a node's link resolving or breaking never leaves a stale copy.
+Which notes are trails comes from the trail index (`src/vault/trail-index.ts`), the one place that watches the vault for trails. It keeps paths only; trails are read when needed, so a node's link resolving or breaking never leaves a stale copy.
 
 "Trails through this note" means trail notes with a resolved link to the note that is also one of their nodes. A link elsewhere in a trail, a reference, doesn't count.
 

@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/links.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: 94c62f224c0be2384d9e7eafa7e583bf3a3fb9f8
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+mirror_blob: bd98495541f101ff1c05847d63213b6ce9919c28
+mirror_date: 2026-12-21T23:09:35+02:00
 ---
 # Links
 
@@ -13,7 +13,7 @@ Links copied from a source were written for upstream, and any note's may not be 
 writes them. Two things can be done about them, apart or together (**Fix**):
 
 - **Converting** writes them as the vault writes links: wikilinks or Markdown links (**Use
-  [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)**). Markdown links get a relative path to the note, which publictxt-pages needs
+  [Wikilinks](../../../publictxt-pages/docs/plans/wikilinks.md)**). Markdown links get a relative path to the note, which PublicTxt Pages needs
   for now; wikilinks the shortest.
 - **Matching** points the broken ones at notes of the vault.
 
@@ -83,7 +83,7 @@ and match)** (`fix-mirror-links`) every mirror ([mirror.md](mirror.md)); **Fix l
 and mirror commands don't touch the other kind. A fork for review has its links in a fence, so none.
 
 **Preview first.** Each command looks at every note in turn behind a progress notice, writing
-nothing, and opens what it would do in a tab (`publictxt-link-report`): one line for them all (links
+nothing, and opens what it would do in a tab (`markdown-remotes-link-report`): one line for them all (links
 it would fix, in how many notes, how many by matching; broken links left; notes it would leave),
 then each note with something to say, by path, which opens it in a new tab, beside the preview:
 links it would fix, the broken links no note has the name of, as written, or why it would be left.

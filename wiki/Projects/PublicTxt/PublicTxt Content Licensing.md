@@ -12,4 +12,4 @@ fork_date: 2026-12-12T14:04:27+02:00
 By default, [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) uses [Creative Commons > BY-SA](Creative%20Commons.md#BY-SA)
 
 ## discussion: 
-- see [licensing](../../../../../../community/publictext/wiki/publictxt/docs/licensing.md)
+- see [licensing](../../../community/publictext/wiki/publictxt/docs/licensing.md)

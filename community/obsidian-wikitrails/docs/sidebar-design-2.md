@@ -3,9 +3,9 @@ mirror_remote: obsidian-wikitrails
 mirror_repo: https://github.com/jaysen/obsidian-wikitrails
 mirror_path: docs/sidebar-design-2.md
 mirror_branch: main
-mirror_commit: 832593ce870ce0f05b31d0152ab0f0649e3f793d
-mirror_blob: a367fb0d9edd33435e4a02c5884f96e8ad184f28
-mirror_date: 2026-12-09T18:47:14+02:00
+mirror_commit: 8b47777697b0d7274917e577d4c7d90e99d8ede0
+mirror_blob: e283a3b9cc850731a472dda1d31a143d8737863a
+mirror_date: 2026-12-19T17:31:52+02:00
 ---
 # Sidebar design 2: timeline
 
@@ -66,7 +66,7 @@ Design 1's plain node list is the fallback: a toggle hides the context-notes for
 
 Agreed Dec 8, 2026, and built.
 
-- **Trail = blocks.** `extractTrail` (`src/trail/extract.ts`) turns a trail note into its blocks in body order: `heading`, `context` and `node`. Nodes also get their own list, in walk order. Each block holds offsets into the note's text, taken from the metadata cache; the text is sliced, never parsed.
+- **Trail = blocks.** `extractTrail` (`src/core/extract.ts`) turns a trail note into its blocks in body order: `heading`, `context` and `node`. Nodes also get their own list, in walk order. Each block holds offsets into the note's text, taken from the metadata cache; the text is sliced, never parsed.
 - **Head and children.** A node or context-note is split into its first line (`head`) and its nested bullets (`children`). The collapsed view shows the head cut to one line, using CSS; expanding shows both.
 - **Transition** = a range of blocks: everything after the previous node, up to and including the current node. With no current node, it's the intro.
 - **Walk position** = trail path + node index, not a note, so repeated notes are unambiguous. On opening a note, the walk keeps the current node, then tries the next and the previous, then the note's first appearance.

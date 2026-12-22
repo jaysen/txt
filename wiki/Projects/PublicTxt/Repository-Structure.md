@@ -13,7 +13,7 @@ fork_date: 2026-12-04T21:17:34+02:00
 ---
 # Repository structure
 
-How a PublicTxt repository is laid out, following the [PublicTxt-Pages content structure](https://github.com/publictxt/publictxt-pages/blob/main/docs/SPEC.md#content-structure). The [format specification](../../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) adopts the same layout (§4) and front matter (§5); it is the formal version of this page.
+How a PublicTxt repository is laid out, following the [PublicTxt-Pages content structure](https://github.com/publictxt/publictxt-pages/blob/main/docs/SPEC.md#content-structure). The [format specification](../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) adopts the same layout (§4) and front matter (§5); it is the formal version of this page.
 
 ```txt
 _index.md                  home page
@@ -64,4 +64,4 @@ All optional; the build derives the rest.
 - Link with relative Markdown links: `[text](../wiki/page.md)`. `[[wikilinks]]` show as plain text.
 - Put images beside the note, or in a top-level folder like `media/`.
 
-Changing a rule here? Change the [format specification](../../../../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) first (ADR-0013); PublicTxt-Pages follows.
+Changing a rule here? Change the [format specification](../../../community/publictext/wiki/publictxt/docs/spec/publictxt-spec.md) first (ADR-0013); PublicTxt-Pages follows.

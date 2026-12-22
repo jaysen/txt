@@ -11,9 +11,9 @@ fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
 fork_path: wiki/publictxt/projects/obsidian-plugins/publictxt-facets/Obsidian PublicTxt Facets Plugin.md
 fork_branch: main
-fork_commit: 2410ce9813f3902351b2cd4434e6b842315ad181
-fork_blob: 2d92165073e31714df479234757e9d9814bc28c7
-fork_date: 2026-12-04T20:00:58+02:00
+fork_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+fork_blob: 0aaea1a3550e37312568e9aaa035671ff81ae30b
+fork_date: 2026-12-21T23:12:19+02:00
 ---
 ***An Obsidian plugin that brings [PublicTxt Pages](../../PublicTxt-Pages/PublicTxt%20Pages.md)' faceted search and browsing into Obsidian. Works in any vault: nothing requires PublicTxt conventions.***
 
@@ -49,9 +49,9 @@ In the [repository](https://github.com/publictxt/obsidian-publictxt-facets)'s `d
 
 ## Planned
 
-- **Community filters**: source, source rating and copy (forked, mirrored), as on the site (spec §5.4), so pages from [Remotes](../publictxt-remotes/Obsidian%20Markdown-Remotes%20Plugin.md) can be told apart from your own.
+- **Community filters**: source, source rating and copy (forked, mirrored), as on the site (spec §5.4), so pages from [Remotes](../publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) can be told apart from your own.
 
 ## Links
 
 - [Repository](https://github.com/publictxt/obsidian-publictxt-facets)
-- Mirrored docs: [intent](../../../../../../../../../community/publictext/community/publictxt-facets/docs/intent.md), [spec](../../../../../../../../../community/publictext/community/publictxt-pages/docs/SPEC.md), [naming](../../../../../../../../../community/publictext/community/publictxt-facets/docs/naming.md)
+- Mirrored docs: [intent](../../../../../../community/publictext/community/publictxt-facets/docs/intent.md), [spec](../../../../../../community/publictext/community/publictxt-pages/docs/SPEC.md), [naming](../../../../../../community/publictext/community/publictxt-facets/docs/naming.md)

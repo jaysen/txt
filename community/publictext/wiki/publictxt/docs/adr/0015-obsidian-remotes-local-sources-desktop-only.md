@@ -3,14 +3,15 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: wiki/publictxt/docs/adr/0015-obsidian-remotes-local-sources-desktop-only.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 6c2a133e09a5f1c132ddbb108dd98e72ddf2b79a
-mirror_date: 2026-12-04T21:15:09+02:00
+mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+mirror_blob: f02dc7d926cfee4fbea895252536fde512b4671f
+mirror_date: 2026-12-21T23:09:35+02:00
 ---
 # 0015. Obsidian PublicTxt Remotes: named remotes, local sources, desktop only for good
 
 - **Status:** Proposed
 - **Date:** 2026-11-10, recording decisions taken in obsidian-publictxt-remotes
+- **Note:** since renamed **Markdown Remotes** (id `markdown-remotes`, repo publictxt/obsidian-markdown-remotes): built for PublicTxt, it works with any git repo of Markdown, so the name says what it does.
 
 ## Context
 

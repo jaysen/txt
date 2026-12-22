@@ -3,9 +3,9 @@ mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
 mirror_path: community/publictxt-remotes/docs/features/sources.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: f561e89244fc093690627ef5d9b9b060190ea398
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
+mirror_blob: e20cabf2823cdfc4562cac75cc1d345b39608040
+mirror_date: 2026-12-21T23:09:35+02:00
 ---
 # Sources and data
 
@@ -14,7 +14,7 @@ mirror_date: 2026-12-12T14:03:28+02:00
 | Field | Default | Meaning |
 |---|---|---|
 | `version` | `1` | Schema version |
-| `communityFolder` | `community` | Holds each source's mirror folder (`''`: vault root). publictxt-pages names the same folder in its own settings, set by hand |
+| `communityFolder` | `community` | Holds each source's mirror folder (`''`: vault root). PublicTxt Pages names the same folder in its own settings, set by hand |
 | `forkFolder` | `''` | Where forks go when not to their source folder (`''`: vault root) |
 | `matchFolders` | `true` | Fork modal opens on **Same folder as in the source** |
 | `listMirrors` / `listForks` | `false` | Keep a mirror / fork list in each follow note ([lists.md](lists.md)) |
