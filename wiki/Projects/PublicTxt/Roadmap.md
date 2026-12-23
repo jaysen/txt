@@ -35,7 +35,7 @@ fork_date: 2026-12-22T17:07:07+02:00
 ## Next
 
 - Polished releases of **Remotes** and **Facets**, working well together.
-- **Custom schema per repo**: definitions of folders, front matter attributes and bookmark format, so wikis that organise them differently can be followed ([design](docs/schemas/Repo%20Layout%20Schema.md)).
+- **Custom schema per repo**: definitions of folders, front matter attributes and bookmark format, so wikis that organise them differently can be followed ([design](../../../community/publictext/wiki/publictxt/docs/schemas/Repo%20Layout%20Schema.md)).
 - **Obsidian Markdown Remotes**: merging forks and proposing changes upstream ([Later](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md#later)).
 - **Obsidian PublicTxt Facets**: source, source rating and copy filters, so mirrored and forked pages can be told apart while browsing.
 - **PublicTxt-Pages**: `[[wikilinks]]` at sync (on hold), folder pages by any name, tag feeds ([Planned](projects/PublicTxt-Pages/PublicTxt%20Pages.md#planned)).

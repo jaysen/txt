@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Fcopy-safety.md
 mirror_path: community/publictxt-remotes/docs/features/copy-safety.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: e97b0454b4459c777844cd0daf7559d60bd44b95
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: ddf880c17782ccdc24b6225aae78eb4fe7db6747
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # Copy safety
 
@@ -59,6 +60,8 @@ hidden folders (`.github/`).
   checked like a new copy, whatever the old one held: simple, at the cost of a question at every
   update of a source of Dataview pages. A file left out isn't updated and stays listed. No
   **Preview** link: the page is copied already.
+- **Mirror with links** and **Fork with links** in the Preview view: asked, as only the page itself
+  was on screen.
 - **Not asked**: **Mirror** and **Fork** in the Preview view, **Overwrite** and **Write
   alongside** in the Upstream view. Its alert was on screen; asking
   again would loop preview → question → preview.

@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-facets%2Fdocs%2Fintent.md
 mirror_path: community/publictxt-facets/docs/intent.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 9e33735ec8d1b46f43a235a127cfd972b3c03d65
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: b85992752bac0a497eac6e1a72b88899c7e57e5b
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # PublicTxt Facets — Intent
 
@@ -106,7 +107,11 @@ Three things follow from that:
    community-plugin review rejects, and the GitHub workflows lint on push and build releases from
    tags.
 
-Not taken from the site for now: the year/month timeline filter, per-folder default filters
+10. **Community filters (2026-12-23)**, from the site: Source, Copy and Source rating, in a block of
+    their own. They read the keys PublicTxt Remotes writes, and don't show in a vault without them.
+
+Not taken from the site for now: hiding the community folder's pages until asked for
+(`hiddenCollections`), the year/month timeline filter, per-folder default filters
 (`filter:`), and post sources.
 
 ## Design tensions

@@ -4,9 +4,9 @@ mirror_repo: https://github.com/publictxt/publictext
 mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Ffork.md
 mirror_path: community/publictxt-remotes/docs/features/fork.md
 mirror_branch: main
-mirror_commit: 4deb830e6a4b5de3911662f3ccb8a6d3ba603211
-mirror_blob: 8eac57fd9d26dbdd94ab8cd59dd0423c8b54e05d
-mirror_date: 2026-12-23T12:45:27+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: 3a660923589dd500e124bef2ba421d99d1dcac11
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # Fork
 
@@ -48,7 +48,8 @@ a sync conflict): the latest counts (`theFork()`), the rest are left alone.
 ## Ways in
 
 **Fork** on a file in What's new, All files, or a mirror gone upstream (at the check's head);
-**Fork selected**; **Fork a file from a source**; **Fork this mirror** (active note, no fetch).
+**Fork selected**; **Fork a file from a source**; **Fork this mirror** (active note, no fetch);
+**Fork with links** in the Preview view ([preview.md](preview.md#with-links)).
 Markdown only; its attachments come with it ([Attachments](#attachments)).
 
 **A mirrored file is moved, not fetched**: `renameFile` (Obsidian updates links to it; mirrors and
@@ -73,8 +74,10 @@ One modal for one file or several.
   dropped; `.`/`..` parts or a file path are errors.
 
 Opens on **Same folder as in the source** when `matchFolders` is on and any file has a folder;
-else **Into the folder**. **Folder** starts as `forkFolder`. The modal says so until edited. The
-typed folder survives switching choices. A fork can't go in `follows/`, the clones folder, or a
+else **Into the folder**. **Folder** starts with the source’s **Fork folder** (`fork_folder` in
+its follow note). Set it when adding or editing a source. Leave it empty for the vault root.
+The old vault-wide value is ignored. Changing the default leaves existing forks in place.
+The typed folder survives switching choices. A fork can't go in `follows/`, the clones folder, or a
 source's mirror folder ([copy-safety.md](copy-safety.md#where-a-copy-may-go)): the modal says so.
 The community folder around the mirror folders is fine.
 

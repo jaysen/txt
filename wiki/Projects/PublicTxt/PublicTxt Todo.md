@@ -11,9 +11,9 @@ fork_repo: https://github.com/publictxt/publictext
 fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt%20Todo.md
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: 55204b4c1e1b3ce7811bab210a563da176652467
-fork_blob: 1ac09ac9431d1920514ce70101f4588bc3fbb03d
-fork_date: 2026-12-23T14:04:51+02:00
+fork_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+fork_blob: a64a9e89d1274ecaf555c5a36a1d8bf3d9b93c17
+fork_date: 2026-12-23T23:19:38+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -22,8 +22,10 @@ fork_date: 2026-12-23T14:04:51+02:00
 ## [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 
 ### Features
+- [x] Ratings filter by all rating pills 
+- [x] Filter Pages by filename
 - [x] Filter Tags by name
-- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
+- [ ] [Custom schema](../../../community/publictext/wiki/publictxt/docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [Subscribe to Tags via RSS](projects/PublicTxt-Pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
 - [x] Back-links feature
@@ -33,7 +35,7 @@ fork_date: 2026-12-23T14:04:51+02:00
 
 ----
 ## [Obsidian Plugins for PublicTxt](projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)
-- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
+- [x] [Obsidian Plugin Standard](Obsidian%20Plugin%20Standard) and a [Obsidian Plugin Template](../Projects/Obsidian%20Plugins/Obsidian%20Plugin%20Template.md)
 - Possible [Obsidian PublicTxt Complete Plugin](projects/obsidian-plugins/Obsidian%20PublicTxt%20Complete%20Plugin.md)
 	- can reuse UI in facets for Remote Check view (possibly)
 
@@ -41,13 +43,11 @@ fork_date: 2026-12-23T14:04:51+02:00
 
 ### Features
 - [ ] [Facets Search across Remotes](projects/obsidian-plugins/Facets%20Search%20across%20Remotes.md)
-- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
-- [ ] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
-	- [ ] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
-	- [ ] [PublicTxt Community Forks](PublicTxt%20Community%20Forks.md)
+- [ ] [Custom schema](../../../community/publictext/wiki/publictxt/docs/schemas/Repo%20Layout%20Schema.md)
+- [x] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 
 
-## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
+## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
 
 ### Fixes
 - [x] [PublicTxt Remotes Convert and Match Links](PublicTxt%20Remotes%20Convert%20and%20Match%20Links.md) - done but needs fixing (?)
@@ -57,7 +57,7 @@ fork_date: 2026-12-23T14:04:51+02:00
 ### Features
 - [x] Check View Update UI/UX
 - [x] Filter by filename . behind a button, with filter by Tag behind a button too
-- [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
+- [ ] [Custom schema](../../../community/publictext/wiki/publictxt/docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] Fork folder per remote
 - [ ] Option to exclude remote's community folder
 - [ ] Mirror/Fork all pages linked on a page
@@ -65,7 +65,7 @@ fork_date: 2026-12-23T14:04:51+02:00
 - [x] Collapse Check View Sections
 - [x] Proper Diff Compares (?)
 - [x] Preview Remote pages
-- [x] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
+- [x] Fork and Mirrors from local vaults can have [Obsidian](../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 	- [ ] this will need [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) ignore rule for this attribute - or we'll publish local folder details to web
 - [ ] Remote Tag features
 	- [x] Tag Filters
@@ -73,7 +73,7 @@ fork_date: 2026-12-23T14:04:51+02:00
 	- [ ] Tag Ratings 
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
-- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/publictxt-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
+- [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/markdown-remotes/PublicTxt%20Remotes%20Local%20Copies.md)
 - [x] Check view: each remote a collapsible section; show all, scrollable; maybe a folder view
 - [x] Fork update: update forks when changed upstream
 - [x] Forks modal: allow creating a relative folder

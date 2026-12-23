@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-pages%2Fdocs%2Fuser%2Fconfiguration.md
 mirror_path: community/publictxt-pages/docs/user/configuration.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: f34cc7323f23b1ad3e7f30cf9147bdf205fc285f
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: e153ac576fd36f23dd84980fc0e07965401c6de9
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # Configuration
 
@@ -127,7 +128,7 @@ folder (its `folder:`, else its name) instead. A link into a mirror folder that 
 no page — one not mirrored — goes to the original ([Follows and forks](writing.md#follows-and-forks)).
 
 `filter` starts the list filtered — chip filters spelled as in the list's URL
-(`tag=a&tag-not=b&collection=blog`). Set it to `""` to stop a parent folder's from
+(`tag=a&tag-not=b&collection=blog`, `rating=5&rating=4`). Set it to `""` to stop a parent folder's from
 applying. *Reset* returns to it; a link carrying any chip filter replaces it.
 
 Readers can still change the sort, the page size and the filters; these are where they start. A
@@ -190,8 +191,8 @@ whole default — list every facet you want, in display order.
   # defaults: states = ["include", "exclude"], match = ["all", "any"]
 ```
 
-The **Source** and **Copy** filters (the [Community](site.md#community) block) aren't in
-this list: Source shows whenever a list has pages from more than one source, Copy where
+The **Rating** filter isn't in this list: it shows, first, whenever a list's ratings vary.
+Nor are **Source**, **Copy** and **Source rating** (the [Community](site.md#community) block): Source shows whenever a list has pages from more than one source, Copy where
 some of its pages are forks or mirrors. `ownSource` names your own
 pages there:
 

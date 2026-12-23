@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-pages%2Fdocs%2Fuser%2Fwriting.md
 mirror_path: community/publictxt-pages/docs/user/writing.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: bc99ce2f82bed261f5fcbbb9cf5267f26b735d1e
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: f9240143edd3c7762da348ec8f68b1ea0ec055dd
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # Writing
 
@@ -143,8 +144,8 @@ rating: 4                       # 1–5
 ```
 
 Categories must be on the [configured list](configuration.md#categories) (else ignored,
-with a build warning). Ratings show as stars and drive *Top rated* sorting and a
-minimum-rating filter.
+with a build warning). Ratings show as stars and drive *Top rated* sorting and the
+[Rating filter](site.md#browse-lists-sort-and-filter).
 
 ## Sticky pages
 

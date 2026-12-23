@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-pages%2Fdocs%2Fwiki%2Ftraps.md
 mirror_path: community/publictxt-pages/docs/wiki/traps.md
 mirror_branch: main
-mirror_commit: c0cf707b70be53a1ba7588eec7a3cc9e487519e8
-mirror_blob: 1cd547f8f1b820f8998d32bd8a535d4c46a1905e
-mirror_date: 2026-12-04T21:04:04+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: acf990224c6a4e1a8466fe8818f74278206ea2a2
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # Traps
 
@@ -34,8 +35,8 @@ search. Add one to both, or search cards go without it. What's still implemented
 | stars in `page-meta.html` | `ratingHTML()` in `cards.js` |
 | unrated sort value 2.5 in `pagefind-keys.html` | `UNRATED` in `sorts.js` |
 | own pages' source rating sort value 6 in `pagefind-keys.html` | `OWN_SOURCE` in `sorts.js` |
-| `copy` `"none"` on this repo's own pages, in `pagefind-keys.html`; `unset` in `chip-facets.html` | `d.unset` dropped from chips in `search.js` |
-| `source-rating` `"none"` on this repo's own pages, in `pagefind-keys.html` | `NO_SOURCE` in `cards.js`; `sourceRatingPasses()` is the lists' rule, `pagefindFilters()` search's |
+| `copy` and `source-rating` `"none"` on this repo's own pages, in `pagefind-keys.html`; `unset` in `chip-facets.html` | `d.unset` dropped from chips in `search.js` |
+| `"unrated"` in `pagefind-keys.html` | `UNRATED_VALUE` in `facets.js`, which the lists use for a page with no `rating` |
 | `created`'s `2006-01-…` form in `list-json.html` | `monthOf()` in `timeline.js` reads its digits |
 | Pagefind `month` filter, `"2006-01"`, in `pagefind-keys.html` | `countsTree()` in `timeline.js`, `?year=&month=` → `month` in `search.js` |
 | sticky pages first: `sticky-first.html` (no-JS lists) | `stickyFirst()`, `pinsUnder()` in `sorts.js`; not search (one Pagefind sort key) |

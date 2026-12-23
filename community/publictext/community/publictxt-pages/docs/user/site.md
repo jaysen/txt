@@ -4,9 +4,9 @@ mirror_repo: https://github.com/publictxt/publictext
 mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-pages%2Fdocs%2Fuser%2Fsite.md
 mirror_path: community/publictxt-pages/docs/user/site.md
 mirror_branch: main
-mirror_commit: 55204b4c1e1b3ce7811bab210a563da176652467
-mirror_blob: a33271c1377df8b95d93882b74b93af3fd14f165
-mirror_date: 2026-12-23T14:01:58+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: a1d159fcece34aac368fef6e80e7323de215f4de
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # The published site
 
@@ -71,13 +71,19 @@ in your browser for lists and search; not part of the URL.
 - Click a chip to **include** it; click again to clear.
 - Click its **✕** to **exclude** it (shown on hover, focus, or once set).
 - Several included: **all** (pages with every one) or **any**, via the toggle.
-- More than 20 tags: the rest are behind **+N more**, or press the **magnifier** beside
-  *Tags* and type part of a name to find one. Picked tags stay in view; Esc closes the box.
-- **Rating** chips: one at a time, each meaning "this many stars or more".
+- More than 20 tags: the rest are behind **+N more**, or type part of a
+  name in **Find tags…** to narrow the chips. Picked tags stay in view; Esc clears the box.
+- **Rating** chips: one per rating in use, and Unrated. Pick any combination — ★5 and ★4
+  for "4 or more", ★3 and Unrated for what needs another look. No ✕ or toggle here.
+- **Name** box, at the top: type part of a page's title or file name, in any case; with
+  several words, all must match (`2026 hugo`). A card shows its file name when the title
+  alone doesn't match. Folders don't count. Esc clears it. Lists only, not search.
+- **Reset**, on the *Filters* title line once a filter is set: back to the list's own filters,
+  keeping the sort.
 - Each filter group folds; a folded group shows how many values are picked. Folds are
   remembered across lists and search.
 
-**Every list state is in the URL** — sort, chips, page, date. Copy the address to share
+**Every list state is in the URL** — sort, chips, name, page, date. Copy the address to share
 exactly what you see.
 
 ## The list timeline
@@ -103,8 +109,8 @@ appears under Filters, in lists and in search:
   `?copy-not=mirrored`). Your own pages are neither, so picking one leaves them out.
 - **Sort by source** — *Top rated source* / *Lowest rated source*, in the Sort menu where
   a list has mirrors or forks. Your own pages count as above any source.
-- **Source rating** — your rating of the repo (the follow's `rating`), as a minimum:
-  ★4+ shows mirrors and forks from repos you rated 4 or 5. "Unrated" is those from repos
+- **Source rating** — your rating of the repo (the follow's `rating`), in any combination,
+  as Rating: ★4 shows mirrors and forks from repos you rated 4. "Unrated" is those from repos
   you haven't rated. Your own pages have no source rating, so picking one leaves them out.
 - A mirror's or a fork's card says **from** *source* — a link to the follow's note; hover for the
   repo, your rating and the follow's description. Its page shows the source's rating too.
@@ -157,6 +163,8 @@ The **Search** page: full text over every page and section intro, with:
 - Collection, Category, Tag and Rating filters — usable with no query, to browse
 - Year and month from the timeline
 - The same sorts as browse lists
+- **Reset** on the *Filters* title line clears the filters and date, keeping your search text
+  and sort; **Clear all**, beside the search box, clears those too
 
 *Show more* loads further results, a batch at a time ([`pagerSize`](configuration.md#browse-lists)). Search runs in the browser ([Pagefind](https://pagefind.app));
 nothing is sent to a server.

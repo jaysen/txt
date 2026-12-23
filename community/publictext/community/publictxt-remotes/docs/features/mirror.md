@@ -4,9 +4,9 @@ mirror_repo: https://github.com/publictxt/publictext
 mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Fmirror.md
 mirror_path: community/publictxt-remotes/docs/features/mirror.md
 mirror_branch: main
-mirror_commit: 4deb830e6a4b5de3911662f3ccb8a6d3ba603211
-mirror_blob: 7305f1a44825dbeec6ec573211dfbf2205a9ff9f
-mirror_date: 2026-12-23T12:45:27+02:00
+mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
+mirror_blob: 63acdd1fc3b5a0fad53ff713abbd43b9d9ac4401
+mirror_date: 2026-12-23T23:19:24+02:00
 ---
 # Mirror
 
@@ -33,7 +33,8 @@ one.
 
 From the check view (**Mirror** on a file, or **Mirror selected**, which clears ticks) at the
 head the check saw, or **Mirror a file from a source** (pick source, skipped if one; fetch head;
-pick file). Markdown only; its attachments come with it ([Attachments](#attachments)). Per file
+pick file), or **Mirror with links** in the Preview view
+([preview.md](preview.md#with-links)). Markdown only; its attachments come with it ([Attachments](#attachments)). Per file
 (`planMirrors()`):
 
 - Already mirrored anywhere: left alone, but gets any attachments it lacks, from the version it
