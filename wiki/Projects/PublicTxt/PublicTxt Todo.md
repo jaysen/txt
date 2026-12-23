@@ -11,9 +11,9 @@ fork_repo: https://github.com/publictxt/publictext
 fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt%20Todo.md
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
-fork_blob: a64a9e89d1274ecaf555c5a36a1d8bf3d9b93c17
-fork_date: 2026-12-23T23:19:38+02:00
+fork_commit: 2b821c9e1e6c8a0d4df5a0a3ddc0a80713f84d8a
+fork_blob: d8f8336b785df13b98603d01f3761035ff3b0668
+fork_date: 2026-12-24T00:04:35+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -42,9 +42,12 @@ fork_date: 2026-12-23T23:19:38+02:00
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
+- [x] Ratings filter by all rating pills 
+- [x] Filter Pages by filename
+- [x] Filter Tags by name
+- [x] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 - [ ] [Facets Search across Remotes](projects/obsidian-plugins/Facets%20Search%20across%20Remotes.md)
 - [ ] [Custom schema](../../../community/publictext/wiki/publictxt/docs/schemas/Repo%20Layout%20Schema.md)
-- [x] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 
 
 ## [Obsidian Markdown Remotes Plugin](projects/obsidian-plugins/markdown-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md)
