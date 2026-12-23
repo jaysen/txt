@@ -78,6 +78,7 @@ url: https://github.com/publictxt/publictext
 - [20261126-Learning Elixir by building a Discovery Node for PublicTxt](../blog/2026/20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md)
 - [20261204-A-git-style-diff-view-for-PublicTxt-Remotes](../blog/2026/20261204-A-git-style-diff-view-for-PublicTxt-Remotes.md)
 - [20261204](../blog/2026/20261204.md)
+- [20261223](../blog/2026/20261223.md)
 - [Agora](../wiki/Projects/PublicTxt/related/Agora.md)
 - [CuratedCommons](../wiki/Projects/PublicTxt/projects/CuratedCommons.md)
 - [Obsidian Plugins for PublicTxt](../wiki/Projects/PublicTxt/projects/obsidian-plugins/Obsidian%20Plugins%20for%20PublicTxt.md)

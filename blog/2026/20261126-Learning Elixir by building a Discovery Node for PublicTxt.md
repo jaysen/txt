@@ -7,16 +7,16 @@ tags:
   - publictxt-web
   - design
   - dev/planned
-  - sticky
   - learning
 rating: "4"
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=blog%2F2026%2F20261126-Learning%20Elixir%20by%20building%20a%20Discovery%20Node%20for%20PublicTxt.md
 fork_path: blog/2026/20261126-Learning Elixir by building a Discovery Node for PublicTxt.md
 fork_branch: main
-fork_commit: c28d29841742d989bfbf9281214298ed5cd0d1e7
-fork_blob: aa0fd963ab2250b4548d5ef6b262fa539397d8d3
-fork_date: 2026-12-22T16:42:22+02:00
+fork_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+fork_blob: bb124b854d9d094594522bf479036ad83044eb5c
+fork_date: 2026-12-23T14:01:20+02:00
 ---
 # 20261126-Learning Elixir by building a Discovery Node for PublicTxt
 ## Why Elixir now

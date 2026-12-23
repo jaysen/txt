@@ -4,9 +4,9 @@ mirror_repo: https://github.com/publictxt/publictext
 mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Ffork.md
 mirror_path: community/publictxt-remotes/docs/features/fork.md
 mirror_branch: main
-mirror_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
-mirror_blob: f33d78a42b96262895b91c21948f0ed39a5651d6
-mirror_date: 2026-12-22T16:56:26+02:00
+mirror_commit: 4deb830e6a4b5de3911662f3ccb8a6d3ba603211
+mirror_blob: 8eac57fd9d26dbdd94ab8cd59dd0423c8b54e05d
+mirror_date: 2026-12-23T12:45:27+02:00
 ---
 # Fork
 
@@ -21,6 +21,7 @@ Flat front matter keys, so Properties can show them. Upstream front matter is ke
 |---|---|
 | `fork_remote` | The source's remote name |
 | `fork_repo` | Canonical repo URL; hosted sources only |
+| `fork_source` | [Obsidian link to the local file](local.md#links-to-local-pages), when **Link to local vault** is on |
 | `fork_path` | Repo-relative path forked |
 | `fork_branch` | Branch forked from |
 | `fork_commit` | Head commit at fork time |

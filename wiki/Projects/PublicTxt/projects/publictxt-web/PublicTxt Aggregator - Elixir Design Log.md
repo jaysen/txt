@@ -5,14 +5,14 @@ tags:
   - elixir
   - design
   - web/app
-  - sticky
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-web%2FPublicTxt%20Aggregator%20-%20Elixir%20Design%20Log.md
 fork_path: wiki/publictxt/projects/publictxt-web/PublicTxt Aggregator - Elixir Design Log.md
 fork_branch: main
-fork_commit: cc9552d262da71b827aba806c6ba24a251174d16
-fork_blob: b99c48f1cb3cb7dc10b87a1e0d157771e7f07a1e
-fork_date: 2026-12-12T14:05:18+02:00
+fork_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+fork_blob: 2e47b488fca417c9c8ae4b1526d280c38a9e75c0
+fork_date: 2026-12-23T14:04:51+02:00
 ---
 # PublicTxt Aggregator - Elixir Design Log
 ## Context

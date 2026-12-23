@@ -4,9 +4,9 @@ mirror_repo: https://github.com/publictxt/publictext
 mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Fmirror.md
 mirror_path: community/publictxt-remotes/docs/features/mirror.md
 mirror_branch: main
-mirror_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
-mirror_blob: 77a574c388992d4d98da87464bd2cf31d19663de
-mirror_date: 2026-12-22T16:56:26+02:00
+mirror_commit: 4deb830e6a4b5de3911662f3ccb8a6d3ba603211
+mirror_blob: 7305f1a44825dbeec6ec573211dfbf2205a9ff9f
+mirror_date: 2026-12-23T12:45:27+02:00
 ---
 # Mirror
 
@@ -15,7 +15,7 @@ in place. Not for editing: updates overwrite it.
 
 ## Provenance
 
-`mirror_remote`, `mirror_repo`, `mirror_path`, `mirror_branch`, `mirror_commit`, `mirror_blob`,
+`mirror_remote`, `mirror_repo`, `mirror_source`, `mirror_path`, `mirror_branch`, `mirror_commit`, `mirror_blob`,
 `mirror_date`: as their `fork_*` namesakes ([fork.md](fork.md)), for the version held. No
 `mirror_seen`: an update overwrites.
 
@@ -80,7 +80,7 @@ A notice line says how many were copied and updated; one left or failed makes it
 
 ## Update
 
-**Update** on a file, or **Update mirrors (n)**, overwrites with upstream at the head the check
+**Update** on a file, **Update mirrors (n)**, or **Update selected mirrors (n)** (those ticked), overwrites with upstream at the head the check
 saw and rewrites `mirror_*`, then copies its attachments. The new versions are checked first
 ([copy-safety.md](copy-safety.md)). **Compare** on the check view's row or the Preview view (**Compare mirror** when a fork's
 **Compare** is offered too) shows a version beside
@@ -89,7 +89,7 @@ since the check is updated where it is.
 
 A mirror isn't overwritten unasked (`mirrorState()`) when it is edited
 ([fork-update.md](fork-update.md)), or when that can't be told (its version can't be read).
-**Update** asks, saying which, and suggests forking; **Update mirrors** skips and names it. A note
+**Update** asks, saying which, and suggests forking; **Update mirrors** and **Update selected mirrors** skip and name it. A note
 that changes while it is being updated is left and reported. A file whose mirrors are all gone
 leaves the list.
 

@@ -4,9 +4,9 @@ mirror_repo: https://github.com/publictxt/publictext
 mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Fintent.md
 mirror_path: community/publictxt-remotes/docs/intent.md
 mirror_branch: main
-mirror_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
-mirror_blob: 68bc806068bea9149788606a9ef93bdc5fb904b7
-mirror_date: 2026-12-22T16:56:26+02:00
+mirror_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+mirror_blob: e5de2c53df70d6dda8e6506bfadea136b975aa99
+mirror_date: 2026-12-23T14:02:50+02:00
 ---
 # Intent
 
@@ -83,6 +83,8 @@ make some my own; see when those change upstream.
 
 ## Later
 
+- **Check in context**: a command, **Check this note's source**, from an open mirror, fork or
+  follow note, without going through the check view
 - Merge a fork (`git merge-file` on `fork_blob`)
 - propose changes upstream (converting links back)
 - offer to fork or mirror the notes dangling links name

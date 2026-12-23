@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-pages%2Fdocs%2FSPEC.md
 mirror_path: community/publictxt-pages/docs/SPEC.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: 7c8c0262b7bf9c9d535bc6327353f053065c349d
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+mirror_blob: 7b15c5618f27e2dc69f718085b3435bedd4e4ddd
+mirror_date: 2026-12-23T14:01:58+02:00
 ---
 # Spec
 
@@ -52,11 +53,12 @@ Items marked **(TBD)** are not built.
   - Sort by Date, Recency, Alphabetical, Rating, Source rating (only where there are forks). Sort by Source/Author (TBD).
   - Community filters: Source, Source rating — see Sources.
   - Filters: Collection, Category, Tag, Rating (`rating:` 1–5, minimum), and Year/month picked from the timeline.
+  - Tags past the first 20 fold behind "more"; a button by the heading opens a box that finds among all of them by part of the name.
   - Compact toggle for one-line cards.
   - Sticky pages (tagged `#sticky`, `stickyTag`) top a list under its default sort and the newest-first date sorts (Newest, Recently updated), with a pin on their cards; other sorts ignore it — oldest-first, title and rating ask a question a pin doesn't answer. Search shows the pin but doesn't sort on it.
 - Search
   - Full-text search via Pagefind.
-  - Same facets and sorts as browse lists, usable without a query. Tags past the first 20 fold behind "more", as in lists. Date ranges (TBD).
+  - Same facets and sorts as browse lists, usable without a query. Tags past the first 20 fold behind "more", with a find box, as in lists. Date ranges (TBD).
 - Breadcrumbs on all pages but home, from folder names.
 - Content licence: `[params.license]` (the site's own, e.g. CC BY-SA) — a footer link and `<link rel="license">` on every page. A mirror shows its source's instead: its own `license:`, else its follow's, else none — never the site's. A fork keeps the site's; per-page licences on own pages (a quoted note) (TBD).
 - Bookmarks

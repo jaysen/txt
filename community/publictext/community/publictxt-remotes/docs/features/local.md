@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Flocal.md
 mirror_path: community/publictxt-remotes/docs/features/local.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: e028321e7f141f87102a4812326120023dac4347
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+mirror_blob: f2c0906bcecd4be1b6dd6dda5abe6e65af16ad5e
+mirror_date: 2026-12-23T14:02:50+02:00
 ---
 # Local sources and local copies
 
@@ -42,7 +43,7 @@ shows and the source isn't added; adding again finds an empty repo and warns.
 ### Snapshot
 
 **Snapshot** in the check view commits everything changed in the folder; a notice gives the
-outcome, and sources are rechecked if it committed. `snapshot()` refuses (`bad-input`) when:
+outcome, and that source is checked again if it committed. `snapshot()` refuses (`bad-input`) when:
 
 1. The folder isn't the top of a working repo (in a subfolder, `add -A` would stage the
    enclosing repo).
@@ -57,14 +58,13 @@ leaves changes staged.
 
 A hosted source can also have a working copy here (say, the user's own other vault). Still one
 source: the note is the hosted one's and says nothing of the copy, so key, clone, `fork_repo`
-and `mirror_repo` stay the hosted URL. The copy's folder in `localPaths` only changes where git
-fetches from.
+and `mirror_repo` stay the hosted URL. The copy's folder in `localPaths` can supply both the git fetch location and a link to the local page.
 
 - **Setting it**: **Local path** beside the **Repo URL** in the source form. Must be a working
   repo's top with a remote whose canonical URL is the source's (`hasRemote()`, `copyProblem()`);
   never made a repo. The settings row says `local copy: /path`.
 - **Local or remote**: chosen in the check view, saved in `checkFrom`; until chosen, **Local**.
-  **Check now**, mirrors and forks use the current choice.
+  Checks, mirrors and forks use the current choice.
 - **Missing folder is an error**: git's own, naming the folder. The network is never used
   instead; the user selects **Remote**.
 - **Snapshot**: offered while **Local** is chosen. A copy that's no longer a repo is an error,
@@ -73,6 +73,21 @@ fetches from.
   commit isn't an ancestor of head. The reason says the two likely differ.
 - **Ahead of origin**: a mirror or fork made from an unpushed commit records a commit the host
   lacks until pushed. Not warned of yet.
+
+## Links to local pages
+
+In **Add source** or **Edit source**, enter a **Local path** and enable **Link to local vault**.
+This setting is off by default and saved separately for each source on this computer.
+Turning it off removes the link the next time the plugin rewrites the copy.
+
+With the setting on, creating or updating a mirror or fork writes an [Obsidian URI](https://help.obsidian.md/Extending+Obsidian/Obsidian+URI)
+in `mirror_source` or `fork_source` when the source has a local folder. This includes a hosted
+source with a local copy, even when checking **Remote**. The link opens the working file,
+which may differ from the recorded commit. Existing notes get the link on their next rewrite.
+
+For example, `obsidian://open?vault=My%20Notes&file=wiki%2Fx.md` opens `wiki/x.md` in
+**My Notes**. The repo root must be a vault registered with Obsidian under its folder name.
+The link exposes that name if shared, but leaves out the parent directory.
 
 ## Code
 

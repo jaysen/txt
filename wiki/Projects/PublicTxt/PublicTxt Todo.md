@@ -11,9 +11,9 @@ fork_repo: https://github.com/publictxt/publictext
 fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt%20Todo.md
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
-fork_blob: 46a244aa586917a60be04186cf69dc7c5ba2a89d
-fork_date: 2026-12-22T16:53:11+02:00
+fork_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+fork_blob: 1ac09ac9431d1920514ce70101f4588bc3fbb03d
+fork_date: 2026-12-23T14:04:51+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
@@ -22,6 +22,7 @@ fork_date: 2026-12-22T16:53:11+02:00
 ## [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 
 ### Features
+- [x] Filter Tags by name
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [Subscribe to Tags via RSS](projects/PublicTxt-Pages/Subscribe%20to%20Tags%20via%20RSS.md)
 - [ ] [PublicTxt-Pages Process WikiLinks](PublicTxt-Pages%20Process%20WikiLinks.md)
@@ -39,6 +40,7 @@ fork_date: 2026-12-22T16:53:11+02:00
 ## [Obsidian PublicTxt Facets Plugin](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md)
 
 ### Features
+- [ ] [Facets Search across Remotes](projects/obsidian-plugins/Facets%20Search%20across%20Remotes.md)
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
 - [ ] [PublicTxt Facets Community Features](PublicTxt%20Facets%20Community%20Features.md)
 	- [ ] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
@@ -53,21 +55,22 @@ fork_date: 2026-12-22T16:53:11+02:00
 - [x] Upstream font size doesn't match - so harder to compare than required
 
 ### Features
+- [x] Check View Update UI/UX
+- [x] Filter by filename . behind a button, with filter by Tag behind a button too
 - [ ] [Custom schema](docs/schemas/Repo%20Layout%20Schema.md)
-- [ ] Filter by filename 
 - [ ] Fork folder per remote
 - [ ] Option to exclude remote's community folder
 - [ ] Mirror/Fork all pages linked on a page
+- [x] Select all changed Forks/Mirrors 
 - [x] Collapse Check View Sections
 - [x] Proper Diff Compares (?)
 - [x] Preview Remote pages
-- [ ] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
+- [x] Fork and Mirrors from local vaults can have [Obsidian](../../Computer-Science/Software/Obsidian/Obsidian.md) links to the page in that vault
 	- [ ] this will need [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) ignore rule for this attribute - or we'll publish local folder details to web
 - [ ] Remote Tag features
 	- [x] Tag Filters
 	- [x] Tag Subscriptions
 	- [ ] Tag Ratings 
-- [ ] Check View Update UI/UX
 - [x] Check View - Filter by Forked/Mirrored
 - [x] [PublicTxt Community Mirrors](PublicTxt%20Community%20Mirrors.md)
 - [x] [PublicTxt Remotes Local Copies](projects/obsidian-plugins/publictxt-remotes/PublicTxt%20Remotes%20Local%20Copies.md)

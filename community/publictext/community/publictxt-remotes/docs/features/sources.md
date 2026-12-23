@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Fsources.md
 mirror_path: community/publictxt-remotes/docs/features/sources.md
 mirror_branch: main
-mirror_commit: b4360161cab36821af6d6390534b3452bb1acbb6
-mirror_blob: e20cabf2823cdfc4562cac75cc1d345b39608040
-mirror_date: 2026-12-21T23:09:35+02:00
+mirror_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+mirror_blob: bcd2de1cd161ce68b2cc0214479ad47643175756
+mirror_date: 2026-12-23T14:02:50+02:00
 ---
 # Sources and data
 
@@ -21,6 +22,7 @@ mirror_date: 2026-12-21T23:09:35+02:00
 | `clonesFolder` | `.clones` | Holds the clones; never empty |
 | `gitPath` | `git` | The git executable, for when Obsidian lacks the shell's PATH (macOS from Finder) |
 | `localPaths` | `{}` | Remote name → absolute folder: a local source's, or a hosted source's local copy. Never in a note |
+| `sourceLinks` | `{}` | Remote names with **Link to local vault** enabled. Only kept for sources with a local path. |
 | `checkFrom` | `{}` | Remote name → `local` / `remote` for a hosted source with a local copy. Absent: `local`. Kept only for names in `localPaths` |
 | `diffLayout` | `inline` | How the Upstream view lays out **Changes**: `inline` or `split` (**Side by side**), as last chosen there |
 | `state` | `{}` | Source key → cache (below) |
@@ -32,7 +34,7 @@ no backslash, so nothing goes outside the vault. One that isn't takes the defaul
 ### State
 
 A cache per source key; safe to delete (at worst everything shows as new). Dropped for
-sources no longer followed at the next check.
+sources no longer followed at the next check of any source.
 
 | Field | Meaning |
 |---|---|

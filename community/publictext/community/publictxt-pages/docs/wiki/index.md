@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-pages%2Fdocs%2Fwiki%2Findex.md
 mirror_path: community/publictxt-pages/docs/wiki/index.md
 mirror_branch: main
-mirror_commit: cc9552d262da71b827aba806c6ba24a251174d16
-mirror_blob: e93678b351feb567c4da1ecc8590223d60ec0c5e
-mirror_date: 2026-12-12T14:03:28+02:00
+mirror_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+mirror_blob: 88f0a56460f7a3af4043f96e793dd670e566e08d
+mirror_date: 2026-12-23T14:01:58+02:00
 ---
 # Map
 
@@ -152,7 +153,7 @@ assets/js/sorts.js        the sort vocabulary, ?sort= spellings; stickyFirst()
 assets/js/cards.js        the one card renderer (a sticky card's pin); rating filter value; density toggle
 assets/js/page-size.js    lists' page size: the reader's remembered pick, its choices
 assets/js/facets.js       chip facets from config; include, exclude, match any/all; rating
-                          chips; remembered section folds — shared by lists and search
+                          chips; a long facet's "more" and find box; remembered section folds — shared by lists and search
 assets/js/list.js         browse list: state<->URL, facets, paging
 assets/js/timeline.js     the timeline: pages by year/month; picks the date filter, or archive links + titles
 assets/js/page-timeline.js  a page's archive timeline, the page marked; collection chips when shared

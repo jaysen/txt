@@ -8,11 +8,12 @@ tags:
 aliases:
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fobsidian-plugins%2FObsidian%20Plugins%20for%20PublicTxt.md
 fork_path: wiki/publictxt/projects/obsidian-plugins/Obsidian Plugins for PublicTxt.md
 fork_branch: main
-fork_commit: b4360161cab36821af6d6390534b3452bb1acbb6
-fork_blob: bf338b03579b6c51f01aa0f3138b21c2da1877c0
-fork_date: 2026-12-21T23:15:22+02:00
+fork_commit: 55204b4c1e1b3ce7811bab210a563da176652467
+fork_blob: 3ba7cea462436fa113c4c427b444af5bceaa8a60
+fork_date: 2026-12-23T14:04:51+02:00
 ---
 [Obsidian](../../../../Computer-Science/Software/Obsidian/Obsidian.md) is a very popular Markdown note taking and [personal wiki](https://publictxt.github.io/publictext/wiki/computer-science/knowledge-management/personal-wiki-software/) application, that works on all popular Desktop and Mobile operating systems.
 
@@ -31,6 +32,9 @@ Developing them: [Obsidian Plugin Development](../../../Obsidian%20Plugins/Obsid
 
 ## Combined Plugin - Planned
 - [Obsidian PublicTxt Complete Plugin](Obsidian%20PublicTxt%20Complete%20Plugin.md)
+
+## Working together - Proposed
+- [Facets Search across Remotes](Facets%20Search%20across%20Remotes.md): browse followed repos' pages in Facets when Remotes is installed
 
 
 
