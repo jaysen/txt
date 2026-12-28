@@ -1,11 +1,12 @@
 ---
 mirror_remote: publictext
 mirror_repo: https://github.com/publictxt/publictext
+mirror_source: obsidian://open?vault=publictext&file=blog%2F2026%2F20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath.md
 mirror_path: blog/2026/20261102-Fix-PublicTxt-Pages-for-sites-served-from-subpath.md
 mirror_branch: main
-mirror_commit: 2321fc0fbcf84d882e51899e3e514890f8ca5450
-mirror_blob: 899a169d9ac8b6c38c72a8f49941d4938a46dabf
-mirror_date: 2026-11-30T19:44:35+02:00
+mirror_commit: 9d1e8ed4e810e17e815b4b3d0c695211e088dced
+mirror_blob: 82fb86ae02e00f9c65edca5e8ef6ba31e2a4f5ac
+mirror_date: 2026-12-28T19:14:15+02:00
 ---
 # Fix to publictxt-pages: search on sites served from a subpath
 #publictxt #bugfix #search #publictxt-pages

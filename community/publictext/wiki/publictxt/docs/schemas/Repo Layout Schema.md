@@ -19,7 +19,7 @@ mirror_date: 2026-12-23T19:42:06+02:00
 ---
 # Repo Layout Schema
 
-Describes how a repo organises its folders, dates, bookmarks and attribute names, so a Reader can process it unchanged. This is the "custom schema per repo" in the [Roadmap](../../../../../../wiki/Projects/PublicTxt/Roadmap.md#next). Part of [PublicTxt Schemas](PublicTxt%20Schemas.md).
+Describes how a repo organises its folders, dates, bookmarks and attribute names, so a Reader can process it unchanged. This is the "custom schema per repo" in the [PublicTxt Roadmap](../../../../../../wiki/Projects/PublicTxt/PublicTxt%20Roadmap.md#next). Part of [PublicTxt Schemas](PublicTxt%20Schemas.md).
 
 **Status:** design only. **Needed for** the polished Obsidian plugin releases.
 

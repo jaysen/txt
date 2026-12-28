@@ -8,9 +8,9 @@ fork_repo: https://github.com/publictxt/publictext
 fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FRoadmap.md
 fork_path: wiki/publictxt/Roadmap.md
 fork_branch: main
-fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
-fork_blob: 5af84f9a3b794aa80d67682be1706d1fd18fc029
-fork_date: 2026-12-22T17:07:07+02:00
+fork_commit: 9d1e8ed4e810e17e815b4b3d0c695211e088dced
+fork_blob: 3faa7bf9e34a6bbbb1e78e9630ed9816c7322519
+fork_date: 2026-12-28T19:16:21+02:00
 ---
 # Roadmap
 
@@ -20,7 +20,7 @@ fork_date: 2026-12-22T17:07:07+02:00
 |---|---|
 | [Obsidian PublicTxt Facets](projects/obsidian-plugins/publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md) | v1.0 released |
 | [Obsidian Markdown Remotes](projects/obsidian-plugins/publictxt-remotes/Obsidian%20Markdown%20Remotes%20Plugin.md) | In progress — follow repos, mirror and fork pages (desktop) |
-| [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) | Working — this site, [publictxt.github.io/publictext](https://publictxt.github.io/publictxt/) |
+| [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md) | Working — this site, [publictxt.net](https://publictxt.net/) |
 | Format specification | Draft; the [working layout](Repository-Structure.md) follows PublicTxt-Pages |
 | [WikiTool](projects/WikiTool.md) | In progress |
 | [PublicTxt.net](projects/PublicTxt.net.md) | In progress |

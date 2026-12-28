@@ -11,13 +11,16 @@ fork_repo: https://github.com/publictxt/publictext
 fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt%20Todo.md
 fork_path: wiki/publictxt/PublicTxt Todo.md
 fork_branch: main
-fork_commit: 2b821c9e1e6c8a0d4df5a0a3ddc0a80713f84d8a
-fork_blob: d8f8336b785df13b98603d01f3761035ff3b0668
-fork_date: 2026-12-24T00:04:35+02:00
+fork_commit: 45c37d166bb13a86dbef446b1c79d3da4d98b1f8
+fork_blob: 4b7062eddbd9b25850e506f20ef18fda02c11b2d
+fork_date: 2026-12-28T20:04:28+02:00
 ---
 [PublicTxt](PublicTxt.md) Tasks #publictxt #project 
 
 #task-publictxt
+
+- [x] Rename main repo to PublicTxt
+- [x] Use Custom domain publictxt.net for project home / main repo
 
 ## [PublicTxt Pages](projects/PublicTxt-Pages/PublicTxt%20Pages.md)
 

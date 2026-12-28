@@ -9,7 +9,7 @@ mirror_date: 2026-12-04T21:15:10+02:00
 ---
 # PublicTxt format specification
 
-The project overview, status and components are in the [root README](../../../../README.md).
+The project overview, status and components are in the [root README](../../../../PublicTxt%20README.md).
 
 | File                                   | What                                                                    |
 | -------------------------------------- | ----------------------------------------------------------------------- |

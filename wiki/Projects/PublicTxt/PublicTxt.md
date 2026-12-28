@@ -9,11 +9,13 @@ fork_repo: https://github.com/publictxt/publictxt
 fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2FPublicTxt.md
 fork_path: wiki/publictxt/PublicTxt.md
 fork_branch: main
-fork_commit: 92c7bf9282d02678e484b80b0702c9722b47db70
-fork_blob: 44980ea258c7c226333b75d00c5cb1486d03b8dc
-fork_date: 2026-12-22T17:07:07+02:00
+fork_commit: 9d1e8ed4e810e17e815b4b3d0c695211e088dced
+fork_blob: 3fcfa01c038b431cb229966a01788b48ee55515b
+fork_date: 2026-12-28T19:16:49+02:00
 ---
-PublicTxt is an experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. By using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without a centralised platform or paid infrastructure.
+# Overview
+
+is an experiment in using Git repositories as an interoperability layer and online storage for public and community knowledge. By using free Git hosting and plain-text Markdown, individuals and communities can share, curate and collaborate on content without a centralised platform or paid infrastructure.
 
 Desktop and web tools sync between local working copies and one or more Git repositories, **selectively aggregate content from other people's repositories**, and publish to the web with static site generation - all on plain Markdown that outlives the tooling.
 

@@ -53,7 +53,7 @@ Three schemas let tools follow, read and index Git repos that are organised diff
 
 ## Order of work
 
-- [D] Schema reading ships with the polished Obsidian plugin releases ([Roadmap](../../../../../../wiki/Projects/PublicTxt/Roadmap.md#next)), scoped to the test gardens.
+- [D] Schema reading ships with the polished Obsidian plugin releases ([PublicTxt Roadmap](../../../../../../wiki/Projects/PublicTxt/PublicTxt%20Roadmap.md#next)), scoped to the test gardens.
 - [P] Layout first: follows already work, and the index depends on it. This replaces the 16 December order (subscription, layout, index).
 
 ## Open questions across schemas

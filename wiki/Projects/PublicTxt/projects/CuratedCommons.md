@@ -43,7 +43,7 @@ For the actual format, I'm using PublicTxt's plain Markdown files - plaintext, G
 
 The natural place to see curation is next to the thing being curated. So a CuratedCommons browser extension is planned for later: open a web page, and it shows the notes and bookmarks about that page from the repos you follow. The notes stay in Git, in their authors' own repos. The extension is just another way to read them.
 
-It's waiting until following works well across several real repos, since an overlay with nobody's notes in it isn't much use. It's in the [Roadmap](../Roadmap.md#later) and [IDEAS.md](../../../../community/obsidian-wikitrails/docs/ideas.md).
+It's waiting until following works well across several real repos, since an overlay with nobody's notes in it isn't much use. It's in the [PublicTxt Roadmap](../PublicTxt%20Roadmap.md#later) and [IDEAS.md](../../../../community/obsidian-wikitrails/docs/ideas.md).
 
 ## Zero-Cost, Open Infrastructure
 

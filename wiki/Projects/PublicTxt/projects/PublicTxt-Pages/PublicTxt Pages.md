@@ -6,11 +6,12 @@ tags:
   - docs
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-pages%2FPublicTxt%20Pages.md
 fork_path: wiki/publictxt/projects/publictxt-pages/PublicTxt Pages.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: e29793999134f7b1a30e814036d1859eabf58c35
-fork_date: 2026-11-30T23:38:35+02:00
+fork_commit: 9d1e8ed4e810e17e815b4b3d0c695211e088dced
+fork_blob: 876c5608639740e5332d63bb5ab66f7ddf7b52a1
+fork_date: 2026-12-28T19:16:21+02:00
 ---
 A zero-backend static site for browsing and searching a PublicTxt repository, or any Obsidian / Markdown vault. Formerly Txt-Hugo. This site is built with it — see [Publishing](Publishing.md).
 
@@ -60,4 +61,4 @@ Upstream list: [docs/wiki/issues.md](https://github.com/publictxt/publictxt-page
 ## Links
 
 - [Repository](https://github.com/publictxt/publictxt-pages)
-- Live: this site, [publictxt.github.io/publictext](https://publictxt.github.io/publictxt/)
+- Live: this site, [publictxt.net](https://publictxt.net/)

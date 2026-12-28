@@ -12,4 +12,4 @@ mirror_date: 2026-12-04T20:14:53+02:00
 # Wiki
 
 - [PublicTxt project documentation](../../../wiki/Projects/PublicTxt/PublicTxt%20Project%20home.md)
-- [Project README](../README.md)
+- [Project README](../PublicTxt%20README.md)

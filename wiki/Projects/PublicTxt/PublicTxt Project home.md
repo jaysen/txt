@@ -20,7 +20,7 @@ Start with the [overview](PublicTxt.md).
 ## The project
 
 - [Overview](PublicTxt.md) — what PublicTxt is, and isn't, for now
-- [Roadmap](Roadmap.md) — v1 focus, component status, later phases
+- [PublicTxt Roadmap](PublicTxt%20Roadmap.md) — v1 focus, component status, later phases
 - [Repository structure](Repository-Structure.md) — how a PublicTxt repository is laid out
 - [Publishing a PublicTxt site](projects/PublicTxt-Pages/Publishing.md) — from a repository to a live site, as this one is built
 - [Related projects and tools](related/Related-Projects.md) — Agora, Solid, FedWiki, and what PublicTxt builds on

@@ -5,11 +5,12 @@ tags:
   - publictxt-pages
 fork_remote: publictext
 fork_repo: https://github.com/publictxt/publictext
+fork_source: obsidian://open?vault=publictext&file=wiki%2Fpublictxt%2Fprojects%2Fpublictxt-pages%2FPublishing.md
 fork_path: wiki/publictxt/projects/publictxt-pages/Publishing.md
 fork_branch: main
-fork_commit: 037f9b7903f70ad60237470f6e99f1493c0a9843
-fork_blob: 6b5edfdedc2c3c0fb134d05dd5570ff1c55fc6b2
-fork_date: 2026-11-30T23:42:26+02:00
+fork_commit: 9d1e8ed4e810e17e815b4b3d0c695211e088dced
+fork_blob: bfcfaccdc045866d6be11a27692050e6cc427fc2
+fork_date: 2026-12-28T19:17:00+02:00
 ---
 # Publishing a PublicTxt site
 
@@ -41,12 +42,12 @@ Every push to the publishing branch republishes. **Actions → Publish site → 
 
 ## This repository
 
-- Workflow: [`.github/workflows/publish.yml`](https://github.com/publictxt/publictext/blob/main/.github/workflows/publish.yml), publishing from `main`
-- Settings: [`settings/site.toml`](https://github.com/publictxt/publictext/blob/main/settings/site.toml)
+- Workflow: [`.github/workflows/publish.yml`](https://github.com/publictxt/publictxt/blob/main/.github/workflows/publish.yml), publishing from `main`
+- Settings: [`settings/site.toml`](https://github.com/publictxt/publictxt/blob/main/settings/site.toml)
 
 ## Custom domain
 
-This site is served at `https://publictxt.github.io/publictxt/` for now. To move it to `https://publictxt.net/`:
+This site is served at `https://publictxt.net/` for now. To move it to `https://publictxt.net/`:
 
 1. At the DNS provider, point the domain at GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
 2. Repo → **Settings → Pages → Custom domain**: `publictxt.net`; tick *Enforce HTTPS* once offered.
