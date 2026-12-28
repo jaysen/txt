@@ -46,7 +46,7 @@ Every push to the publishing branch republishes. **Actions → Publish site → 
 
 ## Custom domain
 
-This site is served at `https://publictxt.github.io/publictext/` for now. To move it to `https://publictxt.net/`:
+This site is served at `https://publictxt.github.io/publictxt/` for now. To move it to `https://publictxt.net/`:
 
 1. At the DNS provider, point the domain at GitHub Pages ([GitHub's guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site)).
 2. Repo → **Settings → Pages → Custom domain**: `publictxt.net`; tick *Enforce HTTPS* once offered.

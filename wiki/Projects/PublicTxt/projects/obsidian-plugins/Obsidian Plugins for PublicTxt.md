@@ -15,7 +15,7 @@ fork_commit: 55204b4c1e1b3ce7811bab210a563da176652467
 fork_blob: 3ba7cea462436fa113c4c427b444af5bceaa8a60
 fork_date: 2026-12-23T14:04:51+02:00
 ---
-[Obsidian](../../../../Computer-Science/Software/Obsidian/Obsidian.md) is a very popular Markdown note taking and [personal wiki](https://publictxt.github.io/publictext/wiki/computer-science/knowledge-management/personal-wiki-software/) application, that works on all popular Desktop and Mobile operating systems.
+[Obsidian](../../../../Computer-Science/Software/Obsidian/Obsidian.md) is a very popular Markdown note taking and [personal wiki](https://publictxt.github.io/publictxt/wiki/computer-science/knowledge-management/personal-wiki-software/) application, that works on all popular Desktop and Mobile operating systems.
 
 ## PublicTxt plugins
 - [Obsidian PublicTxt Facets](publictxt-facets/Obsidian%20PublicTxt%20Facets%20Plugin.md): ***An Obsidian plugin that brings [PublicTxt Pages](../PublicTxt-Pages/PublicTxt%20Pages.md)' faceted search and browsing into Obsidian. Works in any vault: nothing requires PublicTxt conventions.***
