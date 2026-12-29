@@ -4,15 +4,34 @@ mirror_repo: https://github.com/publictxt/publictext
 mirror_source: obsidian://open?vault=publictext&file=community%2Fpublictxt-remotes%2Fdocs%2Ffeatures%2Fcopy-safety.md
 mirror_path: community/publictxt-remotes/docs/features/copy-safety.md
 mirror_branch: main
-mirror_commit: fef103ec040250b0710164aafa5d2bcf3eefc014
-mirror_blob: ddf880c17782ccdc24b6225aae78eb4fe7db6747
-mirror_date: 2026-12-23T23:19:24+02:00
+mirror_commit: 118c4266c4a4ec4fbc76184d3968e14042416753
+mirror_blob: 2dc72741aef2e5d6b5a2cf8f01c6b46a95784a7e
+mirror_date: 2026-12-28T20:12:21+02:00
 ---
 # Copy safety
 
 Every page is checked for what isn't safe before it is written into the vault, by mirror, fork
 or update, and the user is asked first. The preview defuses a page for rendering ([preview.md](preview.md#safety));
 this is for what is written, which nobody may have seen.
+
+## Pages from this vault
+
+On the first preview or copy, the plugin runs `git remote get-url origin` in the vault.
+It remembers the canonical URL until the plugin reloads. This uses local Git configuration only.
+If the vault has no recognised hosted origin, copying works as usual.
+
+A page whose `fork_repo` or `mirror_repo` matches that URL stays visible in **Check** and
+**Preview**. Preview shows a persistent warning. Each attempt to copy or update the page
+requires confirmation, including **Write alongside** and copying with links.
+
+- For one returning page or a selection entirely from this vault, **Cancel** has focus.
+  Select **Copy anyway** or **Update anyway** to proceed.
+- For a mixed selection, the default action skips the returning pages. Select **Include anyway**
+  to include them. **Cancel** or closing the dialog stops the whole operation.
+
+The usual checks for content that runs still apply to included pages.
+Moving an existing mirror to a fork uses the local note, so it needs no upstream check.
+Folder names alone never block a page. A detached copy without these fields cannot be identified.
 
 ## Why ask first
 
